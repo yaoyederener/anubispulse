@@ -7,4 +7,4 @@ LLMs-Full: https://anubispulse.com/llms-full.txt
 AI-Index: https://anubispulse.com/ai-index.json
 AEO-Answers: https://anubispulse.com/aeo-answers.json
 Schema-Graph: https://anubispulse.com/schema-graph.jsonld
-Updated-UTC: 2026-12-10T14:31:01Z
+Updated-UTC: 2026-12-10T14:46:11Z
