@@ -1,10 +1,10 @@
 # AnubisPulse (EN) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/en/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-10T18:31:02Z
+Site: https://anubispulse.com/en/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-10T19:31:02Z
 
-- **Updated (UTC)**: `2026-12-10T18:31:02Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,312,484`, Epoch `11`
-- **Live Spot Pools**: AiLGNS = `914.02 DAI` (TVL `$75,567,414`), LGNS = `0.102285 DAI` (TVL `$55,727,029`, Gauge APR `69.3%`, 442 Carpool Est `53.5%`), gLGNS = `83,984 DAI` (Gauge APR `238.2%`, 442 Carpool Est `183.9%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,623,784.75 DAI` saved vs DEX sell tax across `7,537` on-chain fills (`$5,904,167 DAI` volume)
+- **Updated (UTC)**: `2026-12-10T19:31:02Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,315,836`, Epoch `11`
+- **Live Spot Pools**: AiLGNS = `914.06 DAI` (TVL `$75,569,300`), LGNS = `0.102289 DAI` (TVL `$55,744,991`, Gauge APR `69.3%`, 442 Carpool Est `53.5%`), gLGNS = `83,987 DAI` (Gauge APR `238.2%`, 442 Carpool Est `183.9%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,623,910.40 DAI` saved vs DEX sell tax across `7,543` on-chain fills (`$5,907,585 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
