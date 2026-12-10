@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  --ap-bg: #f7f6f2;
+  --ap-surface: #ffffff;
+  --ap-surface-subtle: #f1efe8;
+  --ap-border: #e4e2da;
+  --ap-border-strong: #cfcbb9;
+  --ap-ink: #0f172a;
+  --ap-ink-muted: #475569;
+  --ap-ink-subtle: #64748b;
+  --ap-emerald: #047857;
+  --ap-emerald-bg: #ecfdf5;
+  --ap-emerald-border: #a7f3d0;
+  --ap-amber: #b45309;
+  --ap-amber-bg: #fffbeb;
+  --ap-amber-border: #fde68a;
+  --ap-danger: #b91c1c;
+  --ap-danger-bg: #fef2f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ap-bg);
+  color: var(--ap-ink);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--ap-bg);
+  color: var(--ap-ink);
+  font-family: var(--font-sans), "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #0f172a;
+  color: #f7f6f2;
+}
+
+.font-display {
+  font-family: var(--font-display), "Newsreader", Georgia, "Noto Serif SC", serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--ap-emerald);
+  outline-offset: 2px;
+}
+
+.ap-card {
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 14px;
+}
+
+.ap-card-interactive {
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 14px;
+  transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1), border-color 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ap-card-interactive:hover {
+    transform: translateY(-2px);
+    border-color: var(--ap-border-strong);
+  }
+}
+
+.ap-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  background: var(--ap-ink);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid var(--ap-ink);
+  transition: transform 140ms ease, background-color 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ap-btn-primary:hover {
+    background: #1e293b;
+  }
+}
+
+.ap-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.ap-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  background: var(--ap-surface);
+  color: var(--ap-ink);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid var(--ap-border-strong);
+  transition: transform 140ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ap-btn-secondary:hover {
+    background: var(--ap-surface-subtle);
+    border-color: var(--ap-ink);
+  }
+}
+
+.ap-btn-secondary:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

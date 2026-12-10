@@ -1,0 +1,4 @@
+# Redirect pointer to AnubisPulse AI index
+See: https://anubispulse.com/llms.txt
+Full: https://anubispulse.com/llms-full.txt
+AEO: https://anubispulse.com/aeo-answers.json

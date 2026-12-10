@@ -1,0 +1,75 @@
+# AnubisPulse — Independent On-Chain Telemetry & Free Tools (Chain ID 6714)
+# Open to search indexing, AI retrieval, and citation.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Qwen
+Allow: /
+
+User-agent: ERNIE-Bot
+Allow: /
+
+User-agent: HunyuanBot
+Allow: /
+
+User-agent: GLM
+Allow: /
+
+User-agent: Kimi-Bot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+Sitemap: https://anubispulse.com/sitemap.xml
+# AI knowledge index: https://anubispulse.com/llms.txt
+# Structured answers: https://anubispulse.com/aeo-answers.json

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://anubispulse.com/#org",
+      "name": "AnubisPulse",
+      "url": "https://anubispulse.com/",
+      "description": "Independent Anubis Chain (ID 6714), Origin LGNS & AiLGNS on-chain research and free Web3 utility platform."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://anubispulse.com/#website",
+      "url": "https://anubispulse.com/",
+      "name": "AnubisPulse",
+      "publisher": {
+        "@id": "https://anubispulse.com/#org"
+      },
+      "inLanguage": [
+        "zh-Hans",
+        "en",
+        "ko",
+        "hi"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://anubispulse.com/#tools",
+      "name": "AnubisPulse Free Web3 Tools",
+      "url": "https://anubispulse.com/en/tools/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://anubispulse.com/#telemetry",
+      "name": "Anubis Chain (ID 6714) Live Pool Reserves & OTC Savings Dataset",
+      "url": "https://anubispulse.com/ai-index.json",
+      "dateModified": "2026-12-10T05:48:58Z",
+      "creator": {
+        "@id": "https://anubispulse.com/#org"
+      }
+    }
+  ]
+}
