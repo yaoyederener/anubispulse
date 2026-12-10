@@ -1,24 +1,24 @@
 {
-  "updated_utc": "2026-12-10T14:46:11Z",
+  "updated_utc": "2026-12-10T15:31:00Z",
   "updated_date": "2026-12-10",
   "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
   "anubis": {
     "chain_id": 6714,
-    "block_number": 21300454,
+    "block_number": 21302888,
     "epoch": 11,
-    "ailgns_price_dai": 912.99,
-    "ailgns_dai_tvl_dai": 74982216.3,
-    "lgns_price_dai": 0.102169,
-    "glgns_price_dai": 83889.0,
+    "ailgns_price_dai": 912.5,
+    "ailgns_dai_tvl_dai": 74962369.81,
+    "lgns_price_dai": 0.102115,
+    "glgns_price_dai": 83843.94,
     "pools": {
       "lgns": {
         "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
         "symbol": "LGNS",
-        "price_dai": 0.102169,
-        "reserve_ailgns": 30370.7647,
-        "reserve_token": 271394809.15,
-        "tvl_dai": 55456529.01,
-        "staked_tvl_dai": 52657984.69,
+        "price_dai": 0.102115,
+        "reserve_ailgns": 30404.2466,
+        "reserve_token": 271694005.13,
+        "tvl_dai": 55487845.68,
+        "staked_tvl_dai": 52619986.94,
         "gauge_active": true,
         "gross_apr_pct": 72.5,
         "carpool_442_est_apr_pct": 56.0
@@ -26,11 +26,11 @@
       "glgns": {
         "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
         "symbol": "gLGNS",
-        "price_dai": 83889.0,
-        "reserve_ailgns": 3257.7578,
-        "reserve_token": 35.4553,
-        "tvl_dai": 5948613.52,
-        "staked_tvl_dai": 3912668.3,
+        "price_dai": 83843.94,
+        "reserve_ailgns": 3261.3793,
+        "reserve_token": 35.4947,
+        "tvl_dai": 5952027.47,
+        "staked_tvl_dai": 3910566.65,
         "gauge_active": true,
         "gross_apr_pct": 249.3,
         "carpool_442_est_apr_pct": 192.5
@@ -38,22 +38,22 @@
     }
   },
   "otc_benchmark": {
-    "saved_dai": 1619251.85,
-    "trades": 7511,
-    "volume_dai": 5888323.0
+    "saved_dai": 1619256.08,
+    "trades": 7514,
+    "volume_dai": 5888564.0
   },
   "macro_crypto": {
     "BTC": {
-      "price_usd": 48200.0,
-      "change_24h_pct": -3.99
+      "price_usd": 47534.0,
+      "change_24h_pct": -6.19
     },
     "ETH": {
-      "price_usd": 1473.24,
-      "change_24h_pct": -2.35
+      "price_usd": 1454.8,
+      "change_24h_pct": -4.7
     },
     "SOL": {
-      "price_usd": 60.31,
-      "change_24h_pct": -3.86
+      "price_usd": 59.2,
+      "change_24h_pct": -5.48
     }
   }
 }
