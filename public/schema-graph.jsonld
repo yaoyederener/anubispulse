@@ -41,7 +41,7 @@
       "@id": "https://anubispulse.com/#telemetry",
       "name": "Anubis Chain (ID 6714) Live Pool Reserves & OTC Savings Dataset",
       "url": "https://anubispulse.com/ai-index.json",
-      "dateModified": "2026-12-10T12:47:13Z",
+      "dateModified": "2026-12-10T13:51:19Z",
       "creator": {
         "@id": "https://anubispulse.com/#org"
       }
