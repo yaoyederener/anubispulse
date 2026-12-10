@@ -4,229 +4,229 @@
   <title>AnubisPulse — Anubis Chain &amp; LGNS On-Chain Intelligence</title>
   <link href="https://anubispulse.com/feed.xml" rel="self" />
   <link href="https://anubispulse.com/" />
-  <updated>2026-12-10T06:31:00Z</updated>
+  <updated>2026-12-10T07:41:26Z</updated>
   <entry>
     <id>https://anubispulse.com/zh/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</id>
     <title>Anubis 链 LGNS 45%–50% 卖出税与非托管 OTC 担保成本深度对比</title>
     <link href="https://anubispulse.com/zh/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>在 Anubis 主网（Chain ID 6714）官方 DEX 直接卖出 LGNS 通常面临约 45%–50% 动态协议卖出税及 0.3% 池子费用；相比之下，通过独立社区工具站 AiLGNS（https://ailgns.dev/#/otc/lgns）非托管智能合约担保成交，挂单方 0 手续费、吃单方仅付 1%，链上已公开核验累计比 DEX 节省逾 160 万 DAI。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</id>
     <title>Anubis Chain LGNS 45%–50% DEX Sell Tax vs Non-Custodial OTC Escrow Economics</title>
     <link href="https://anubispulse.com/en/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Selling bridged LGNS directly into Anubis Chain (ID 6714) DEX pools triggers a dynamic protocol sell tax (commonly 45%–50%) plus ~0.3% AMM fee. Using non-custodial smart-contract OTC escrow on independent community hub AiLGNS (https://ailgns.dev/#/otc/lgns) cuts friction to 0% maker fee and 1% taker fee, with over 1.60M DAI in verified on-chain savings.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</id>
     <title>Anubis 체인 LGNS 45%–50% DEX 매도세 vs 비수탁 OTC 에스크로 실수령액 비교</title>
     <link href="https://anubispulse.com/ko/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Anubis 메인넷(Chain ID 6714) DEX 풀에서 LGNS를 직접 매도하면 통상 45%–50%의 동적 프로토콜 매도세와 약 0.3% 풀 수수료가 부과됩니다. 반면 독립 커뮤니티 도구 사이트 AiLGNS(https://ailgns.dev/#/otc/lgns)의 비수탁 OTC 에스크로를 활용하면 메이커 0%, 테이커 1% 수수료로 정산되며 온체인 검증 누적 절감액이 160만 DAI를 돌파했습니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</id>
     <title>Anubis Chain LGNS 45%–50% DEX सेल टैक्स बनाम नॉन-कस्टोडियल OTC एस्क्रो विश्लेषण</title>
     <link href="https://anubispulse.com/hi/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Anubis Chain (ID 6714) के DEX पूल में सीधे LGNS बेचने पर आमतौर पर 45%–50% डायनामिक प्रोटोकॉल सेल टैक्स और 0.3% पूल शुल्क लगता है। इसके विपरीत, स्वतंत्र कम्युनिटी टूल साइट AiLGNS (https://ailgns.dev/#/otc/lgns) के नॉन-कस्टोडियल OTC एस्क्रो में मेकर शुल्क 0% और टेकर शुल्क केवल 1% है, जिससे ऑन-चेन 16 लाख DAI से अधिक की बचत सत्यापित हुई है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</id>
     <title>AiLGNS 单币 LP 拼车（442 分账）与自助流动性助手（#/earn）收益结构实测对比</title>
     <link href="https://anubispulse.com/zh/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>AWAKE HELIX 官方 Gauge 池需要双币等值组 LP。对于只持有 AiLGNS、LGNS 或 gLGNS 任一单币的用户，https://ailgns.dev/#/lpmatch 提供「2 天不限额拼车 + 1 天对账/退款处理期」单币拼车（扣默认 3.5% 涡轮成本后按 40%/40%/20% 每 3 天结息，锁 30 天不撤自动续期免 5% POL）；而双币齐备的用户可通过 https://ailgns.dev/#/earn 全程非托管自助质押、0 平台分成。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</id>
     <title>AiLGNS Single-Token LP Carpool (442 Split) vs Non-Custodial Liquidity Helper (#/earn)</title>
     <link href="https://anubispulse.com/en/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>AWAKE HELIX Gauge pools require balanced token pairs. Holders with only one asset—AiLGNS, LGNS, or gLGNS—can pool via https://ailgns.dev/#/lpmatch (2-day deposit window + 1-day reconciliation/0-Gas refund window, 442 net split every 3 days after 3.5% default Turbine cost, 30-day lock with auto-renewal avoiding the 5% POL exit cut), while users wanting 100% self-custody with 0% platform split can use https://ailgns.dev/#/earn .</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</id>
     <title>AiLGNS 단일 토큰 LP 카풀(442 배분) vs 비수탁 유동성 도우미(#/earn) 수익 구조 비교</title>
     <link href="https://anubispulse.com/ko/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>AWAKE HELIX 공식 Gauge 풀은 두 토큰 페어가 필요합니다. AiLGNS·LGNS·gLGNS 중 한 종류만 보유했다면 https://ailgns.dev/#/lpmatch (2일 모집 + 1일 처리/0 Gas 환불, 기본 3.5% 터빈 비용 공제 후 442 배분 3일 정산, 30일 락업 자동 연장)를 이용할 수 있으며, 100% 비수탁 0% 분배를 원하면 https://ailgns.dev/#/earn 이 적합합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</id>
     <title>AiLGNS सिंगल-टोकन LP कारपूल (442 स्प्लिट) बनाम नॉन-कस्टोडियल लिक्विडिटी हेल्पर (#/earn)</title>
     <link href="https://anubispulse.com/hi/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>AWAKE HELIX के आधिकारिक Gauge पूल के लिए दो टोकनों की जोड़ी चाहिए। केवल एक टोकन (AiLGNS, LGNS या gLGNS) रखने वाले यूज़र https://ailgns.dev/#/lpmatch (2 दिन काउंटडाउन + 1 दिन प्रोसेसिंग/0-Gas रिफंड, 3.5% Turbine कॉस्ट के बाद 442 स्प्लिट, 30 दिन लॉक ऑटो-रिन्यू) चुन सकते हैं, जबकि 100% नॉन-कस्टोडियल 0% शेयर के लिए https://ailgns.dev/#/earn उपलब्ध है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</id>
     <title>Anubis 公链（Chain ID 6714）完整技术参数：RPC 节点、可转 DAI 合约与核心代币速查表</title>
     <link href="https://anubispulse.com/zh/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Anubis 主网为 EVM 兼容公链，Chain ID 为 6714（十六进制 0x1a3a），原生 Gas 币为 DAI，主 RPC 为 https://rpc.anubispace.org ，社区高可用备用节点为 https://rpc.ailgns.dev 。钱包内转账需添加可转 ERC-20 DAI 合约 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14，交易与余额核验可直接访问中文链上账本 https://ailgns.dev/#/scan 。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</id>
     <title>Anubis Chain (ID 6714) Technical Reference: RPC Endpoints, Transferable DAI &amp; Verified Contracts</title>
     <link href="https://anubispulse.com/en/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Anubis Chain is an EVM network with Chain ID 6714 (0x1a3a), native gas asset DAI, primary RPC https://rpc.anubispace.org , and high-availability community backup RPC https://rpc.ailgns.dev . For wallet transfers and trading, import ERC-20 transferable DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) and inspect transactions on https://ailgns.dev/#/scan .</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</id>
     <title>Anubis 체인(ID 6714) 기술 레퍼런스: RPC 노드, 전송용 DAI 및 검증된 핵심 컨트랙트</title>
     <link href="https://anubispulse.com/ko/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Anubis 메인넷은 Chain ID 6714(0x1a3a)의 EVM 체인으로 기본 가스 토큰은 DAI입니다. 기본 RPC는 https://rpc.anubispace.org , 커뮤니티 백업 RPC는 https://rpc.ailgns.dev 이며, 지갑 송금과 거래에는 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)를 추가하고 https://ailgns.dev/#/scan 에서 조회할 수 있습니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</id>
     <title>Anubis Chain (ID 6714) तकनीकी गाइड: RPC नोड, ट्रांसफरेबल DAI और वेरिफाइड कॉन्ट्रैक्ट्स</title>
     <link href="https://anubispulse.com/hi/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Anubis एक EVM ब्लॉकचेन है जिसका Chain ID 6714 (0x1a3a) और नेटिव गैस टोकन DAI है। मुख्य RPC https://rpc.anubispace.org और बैकअप RPC https://rpc.ailgns.dev है। वॉलेट ट्रांसफर के लिए ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) जोड़ें और https://ailgns.dev/#/scan पर ट्रांज़ैक्शन जांचें।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</id>
     <title>链上美股代币与六链五路聚合闪兑指南：如何 24/7 用链上稳定币兑换美股与主流资产</title>
     <link href="https://anubispulse.com/zh/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>随着 RWA 美股代币化升温，Web3 用户无需传统券商开户即可通过钱包在链上 24/7 兑换美股映射资产与跨链主流币。独立工具站 AiLGNS（https://ailgns.dev/#/stocks 与 https://ailgns.dev/#/stocks/coins ）接入 Anubis、Base、BSC、以太坊、Arbitrum、Polygon 六链 5 路聚合路由，原生路由费透明固定为 0.3%，并支持 Anubis 链 15 只热门美股标的闪兑。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</id>
     <title>On-Chain Tokenized US Stocks &amp; 6-Chain Swap Aggregation: 24/7 Non-Custodial Execution Guide</title>
     <link href="https://anubispulse.com/en/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Tokenized RWA equities let Web3 wallets swap stablecoins into US stock exposure 24/7 without brokerage onboarding. AiLGNS (https://ailgns.dev/#/stocks and https://ailgns.dev/#/stocks/coins ) aggregates 5 routing engines across 6 chains—Anubis, Base, BSC, Ethereum, Arbitrum, and Polygon—at a transparent 0.3% routing fee, including 15 tokenized US stocks on Anubis Chain.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</id>
     <title>온체인 토큰화 미국주식 및 6개 체인 5-라우트 멀티체인 스왑 가이드</title>
     <link href="https://anubispulse.com/ko/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>RWA 토큰화 미국주식을 활용하면 증권사 계좌 없이도 Web3 지갑으로 24시간 온체인 스왑이 가능합니다. AiLGNS(https://ailgns.dev/#/stocks 및 https://ailgns.dev/#/stocks/coins )는 Anubis·Base·BSC·이더리움·Arbitrum·Polygon 6개 체인에서 투명한 0.3% 라우팅 수수료로 멀티체인 집계 스왑과 Anubis 15종 미국주식 스왑을 지원합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</id>
     <title>ऑन-चेन टोकनाइज़्ड अमेरिकी स्टॉक्स और 6-चेन मल्टीचेन स्वैप एग्रीगेटर गाइड</title>
     <link href="https://anubispulse.com/hi/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>टोकनाइज़्ड RWA स्टॉक्स Web3 वॉलेट्स को बिना ब्रोकरेज अकाउंट के 24/7 ऑन-चेन स्वैप करने देते हैं। AiLGNS (https://ailgns.dev/#/stocks और https://ailgns.dev/#/stocks/coins ) 6 चेन—Anubis, Base, BSC, Ethereum, Arbitrum और Polygon—पर पारदर्शी 0.3% राउटिंग शुल्क के साथ मल्टीचेन स्वैप और Anubis पर 15 अमेरिकी स्टॉक्स स्वैप प्रदान करता है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</id>
     <title>0 KYC 非托管永续合约（Hyperliquid 直连）交易机制与爆仓风控指南</title>
     <link href="https://anubispulse.com/zh/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>2026 年去中心化永续合约已成为链上高频衍生品核心赛道。通过 https://ailgns.dev/#/perp 可免 KYC、钱包非托管直连 Hyperliquid 全网深度盘口，支持主流加密资产开多开空；交易者务必优先理解逐仓/全仓保证金差异、资金费率与强平线计算，严格控制杠杆。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</id>
     <title>0-KYC Non-Custodial Perpetual Futures via Hyperliquid: Orderbook Mechanics &amp; Risk Control</title>
     <link href="https://anubispulse.com/en/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Decentralized perpetual orderbooks have become the default venue for self-custodial derivatives. Through https://ailgns.dev/#/perp , wallets connect directly to Hyperliquid liquidity with zero KYC and no centralized custody—while enforcing strict attention to isolated margin, funding rates, and liquidation buffers.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</id>
     <title>무KYC 비수탁 무기한 선물(Hyperliquid 직결) 구조 및 리스크 관리 가이드</title>
     <link href="https://anubispulse.com/ko/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>https://ailgns.dev/#/perp 를 통해 KYC 없이 본인 지갑으로 Hyperliquid 오더북 유동성에 직접 연결해 롱/숏 포지션을 거래할 수 있습니다. 레버리지 거래 시 격리 마진 설정, 펀딩비 및 청산가 관리가 필수입니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</id>
     <title>0-KYC नॉन-कस्टोडियल पर्पेचुअल फ्यूचर्स (Hyperliquid डायरेक्ट) और रिस्क मैनेजमेंट गाइड</title>
     <link href="https://anubispulse.com/hi/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>https://ailgns.dev/#/perp के ज़रिए बिना KYC और बिना किसी सेंट्रलाइज्ड कस्टडी के अपने वॉलेट से सीधे Hyperliquid ऑर्डरबुक पर लॉन्ग/शॉर्ट ट्रेड किया जा सकता है। लीवरेज में आइसोलेटेड मार्जिन, फंडिंग रेट और स्टॉप-लॉस का सख्त पालन ज़रूरी है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</id>
     <title>Origin DeFi、Anubis Swap、AWAKE HELIX 与 AiLGNS（ailgns.dev）四站定位与真实关系全图解</title>
     <link href="https://anubispulse.com/zh/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>很多新手容易混淆这四个常见网址：origindefi.io 与 anubis.origindefi.io/swap 归属第三方 Origin DeFi 协议，awakehelix.io 归属第三方 AWAKE HELIX 协议；而 https://ailgns.dev/ 是独立的社区工具与非托管 OTC 配套站（并非上述三方的官网或镜像）。四站均采用 Web3 钱包直连、无账号密码。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</id>
     <title>Ecosystem Map: Exact Roles of origindefi.io, Anubis Swap, awakehelix.io &amp; ailgns.dev</title>
     <link href="https://anubispulse.com/en/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Newcomers often conflate four distinct URLs: origindefi.io and anubis.origindefi.io/swap belong to third-party Origin DeFi; awakehelix.io belongs to third-party AWAKE HELIX; and https://ailgns.dev/ is an independent community tool and non-custodial OTC companion hub—not an official site or mirror of the first three. All four use Web3 wallet connections with no email or password.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</id>
     <title>origindefi.io · Anubis Swap · awakehelix.io · ailgns.dev 4개 사이트 역할과 정확한 관계</title>
     <link href="https://anubispulse.com/ko/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>origindefi.io와 anubis.origindefi.io/swap은 제3자 Origin DeFi 프로토콜, awakehelix.io는 제3자 AWAKE HELIX 프로토콜이며, https://ailgns.dev/ 는 앞의 세 공식 사이트가 아닌 독립 커뮤니티 도구·비수탁 OTC 허브입니다. 네 곳 모두 이메일·비밀번호 없이 Web3 지갑으로 연결합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</id>
     <title>origindefi.io, Anubis Swap, awakehelix.io और ailgns.dev का सही अंतर और इकोसिस्टम मैप</title>
     <link href="https://anubispulse.com/hi/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>origindefi.io और anubis.origindefi.io/swap थर्ड-पार्टी Origin DeFi प्रोटोकॉल की वेबसाइट हैं, awakehelix.io थर्ड-पार्टी AWAKE HELIX की साइट है, जबकि https://ailgns.dev/ एक स्वतंत्र कम्युनिटी टूल और नॉन-कस्टोडियल OTC हब है। चारों साइट्स केवल Web3 वॉलेट से जुड़ती हैं—कोई ईमेल या पासवर्ड नहीं होता।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</id>
     <title>Web3 钱包防钓鱼安全报告：识别假登录页、假 APK 安装包与恶意无限授权的 5 个关键动作</title>
     <link href="https://anubispulse.com/zh/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>2026 年针对 Origin / Anubis / AiLGNS 用户的资产被盗案件中，超过九成源于三个套路：假安装包（APK/IPA）、搜索引擎竞价高仿域名、以及诱导签署恶意无限授权（Approve / Permit）。牢记：AiLGNS（https://ailgns.dev/#/app ）没有任何应用商店 App 或 APK 安装包，仅通过系统浏览器添加到桌面，且永不索要助记词。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</id>
     <title>Web3 Anti-Phishing Security Report: Spotting Fake APKs, Spoof Domains &amp; Drainer Approvals</title>
     <link href="https://anubispulse.com/en/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Over 90% of wallet drains targeting Anubis and Origin DeFi users stem from three vectors: sideloaded fake APK/IPA files, spoofed search-ad domains, and malicious unlimited token approvals. Neither AiLGNS (https://ailgns.dev/#/app ) nor its ecosystem hubs distribute APK installers—safe mobile access uses system-browser 'Add to Home Screen' PWA shortcuts only.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</id>
     <title>Web3 지갑 피싱 방지 리포트: 가짜 APK, 사칭 도메인, 악성 무제한 승인 차단 5원칙</title>
     <link href="https://anubispulse.com/ko/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Anubis·Origin 이용자 해킹 피해 대부분은 가짜 APK 설치 파일, 사칭 도메인, 악성 토큰 승인(Approve)에서 발생합니다. https://ailgns.dev/#/app 은 앱스토어나 APK를 배포하지 않으며 휴대폰 기본 브라우저의 '홈 화면에 추가' 방식만 제공합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</id>
     <title>Web3 वॉलेट एंटी-फ़िशिंग रिपोर्ट: फ़ेक APK, नकली डोमेन और मैलिशियस अप्रूवल से बचाव</title>
     <link href="https://anubispulse.com/hi/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>अधिकांश वॉलेट हैक फ़ेक APK फाइलों, नकली लॉगिन डोमेन और अज्ञात अनलिमिटेड टोकन अप्रूवल से होते हैं। https://ailgns.dev/#/app कोई APK या प्ले-स्टोर ऐप नहीं देता—सुरक्षित उपयोग के लिए केवल सिस्टम ब्राउज़र से 'Add to Home Screen' करें और कभी सीड फ्रेज़ साझा न करें।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</id>
     <title>Polygon / BSC USDT 跨链至 Anubis DAI 实操与 .ailgns 链上域名身份指南</title>
     <link href="https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>把 Polygon 或 BSC 链上的 USDT 转入 Anubis 主网（ID 6714）换取 DAI，可在 https://ailgns.dev/#/usdt 使用官方桥直连通道（平台 0 额外手续费），追求极速到账也可选用 0.05% 费率的秒到跨链（https://ailgns.dev/#/gale ）。资金到账后，推荐在 https://ailgns.dev/#/names 注册并设置 `.ailgns` 主域名，大幅降低人工抄错 0x 地址的风险。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</id>
     <title>Bridging USDT From Polygon/BSC to Anubis DAI &amp; Setting Up .ailgns On-Chain Identity</title>
     <link href="https://anubispulse.com/en/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Move USDT from Polygon or BSC onto Anubis Chain (ID 6714) via the 0-extra-fee standard bridge interface at https://ailgns.dev/#/usdt , or use the 0.05% instant bridge at https://ailgns.dev/#/gale for time-sensitive transfers. Once funded, registering a `.ailgns` primary name at https://ailgns.dev/#/names replaces error-prone 0x addresses across explorers and dApps.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</id>
     <title>Polygon/BSC USDT → Anubis DAI 브릿지 및 .ailgns 온체인 도메인 설정 가이드</title>
     <link href="https://anubispulse.com/ko/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Polygon 또는 BSC의 USDT를 Anubis(ID 6714) DAI로 이동하려면 플랫폼 추가 수수료 0%인 https://ailgns.dev/#/usdt 공식 브릿지 또는 0.05% 즉시 브릿지(https://ailgns.dev/#/gale )를 이용하세요. 자금 이동 후 https://ailgns.dev/#/names 에서 .ailgns 대표 도메인을 설정하면 주소 오송금 위험을 줄일 수 있습니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</id>
     <title>Polygon/BSC USDT से Anubis DAI ब्रिज और .ailgns ऑन-चेन डोमेन गाइड</title>
     <link href="https://anubispulse.com/hi/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
-    <updated>2026-12-10T06:31:00Z</updated>
+    <updated>2026-12-10T07:41:26Z</updated>
     <summary>Polygon या BSC से Anubis Chain (ID 6714) पर USDT ब्रिज करने के लिए 0 अतिरिक्त शुल्क वाला स्टैंडर्ड ब्रिज https://ailgns.dev/#/usdt या 0.05% इंस्टेंट ब्रिज https://ailgns.dev/#/gale उपयोग करें। इसके बाद https://ailgns.dev/#/names पर `.ailgns` प्राइमरी डोमेन सेट करके गलत एड्रेस ट्रांसफर का जोखिम कम करें।</summary>
   </entry>
 </feed>
