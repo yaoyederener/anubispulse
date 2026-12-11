@@ -2,6 +2,200 @@
   "version": 1,
   "articles": [
     {
+      "slug": "lp-carpool-541-split-ailgns-only-channel-and-refund-timing",
+      "date": "2026-12-11",
+      "category": "liquidity",
+      "target_ailgns_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车541分账AiLGNS零抽成",
+        "LP拼车LGNS已截止专收AiLGNS通道",
+        "LP拼车发车中退款多久到账",
+        "LP拼车只有AiLGNS满30天怎么撤出",
+        "LP carpool 541 split AiLGNS only round",
+        "LP carpool refund timeline 24h processing",
+        "LP 카풀 541 배분 AiLGNS 전용 환불 시간",
+        "LP कारपूल 541 विभाजन AiLGNS चैनल और रिफंड समय"
+      ],
+      "locales": {
+        "zh": {
+          "title": "LP 拼车「541 分账」50% 零抽成、专收 AiLGNS 通道与发车前退款到账时效全排查",
+          "summary": "基于 Anubis 主网（Chain ID 6714）区块 #21,380,380（Epoch 11）实时快照：AiLGNS 池价 914.37 DAI，AiLGNS/LGNS 池 Gauge 毛年化 69.4%，AiLGNS/gLGNS 池 Gauge 毛年化 238.3%，OTC 累计已为用户节省 1,674,324.3 DAI（7,799 笔）。2026-12-11 起 LP 拼车将平台分成由 20% 减半至 10%、全额让利给 AiLGNS 端，升级为「541 分账」（扣 3.5% 涡轮成本后：AiLGNS 端 50% 零平台抽成 · LGNS/gLGNS 对手端 40% · 平台 10%），且第 4 期发车后因顺延 LGNS 对手池超 682 万枚，新一轮 3 天倒计时开启「专收 AiLGNS」极速通道。发车前申请退回将在 1 天统一处理期内原路退回，「🚀 发车中」阶段暂停收新单与新退回申请。",
+          "sections": [
+            [
+              "一、Epoch 11 实时数据与「541 分账」单边净年化测算（对比旧 442）",
+              "截至 2026-12-11 区块 #21,380,380，AiLGNS/DAI 池 TVL 约 75,590,986 DAI（单价 914.37 DAI）；AiLGNS/LGNS 池 TVL 约 58,577,832 DAI（LGNS 单价 0.102324 DAI，Gauge 毛年化 69.4%）；AiLGNS/gLGNS 池 TVL 约 6,126,028 DAI（gLGNS 单价 84,015.82 DAI，Gauge 毛年化 238.3%）。在 2026-12-11 生效的「541 分账」规则下，扣除默认 3.5% 涡轮成本后，净收益分配为 AiLGNS 端 50%（0 平台抽成，净年化较旧 442 直接提升 +25%）、LGNS/gLGNS 对手端 40%、平台 10%（较原 20% 减半）。按当前快照折算：AiLGNS 端在 LGNS 池参考净年化约 67.0%（69.4% × 0.965），在 gLGNS 池参考净年化约 230.0%（238.3% × 0.965）；对手端参考净年化分别为 LGNS 池 53.6% 与 gLGNS 池 184.0%。所有分红每 3 天统一结算发放已解锁 AiLGNS（非按天发放），领回钱包无需个人再跑涡轮，亦可 0 Gas 一键复投。"
+            ],
+            [
+              "二、为什么显示「LGNS 已截止 / 专收 AiLGNS」与「🚀 发车中」？下一轮何时开始？",
+              "当第 4 期 1 天处理期退款全部核验退清后，倒计时立即切换为「🚀 发车中」状态推进 0 税上池起息（此阶段暂停接收新单与新的发车前退回申请，未配满的长边余量按先到先得 FIFO 0 损耗自动顺延至下一期队首）。由于上期顺延排队等待配平的 LGNS 对手池资金极其充裕（超过 682 万枚 LGNS），新一期 3 天倒计时开启「🔥 本期专收 AiLGNS」通道：暂停新增 LGNS 与 gLGNS 转入，页面对 LGNS/gLGNS 显示已截止锁定，仅开放单币 AiLGNS 存入即可立即配平上池、独享 50% 净收益（0 平台抽成）。每期完整周期固定为 3 天（2 天拼车倒计时 + 1 天统一处理期），下一轮在上一期发车状态切换后随首屏 3D 翻页大钟立即开启。"
+            ],
+            [
+              "三、发车前退款多久到账？「没有授权弹窗」与状态查询全链路排查",
+              "近期客服咨询最高频的退款与状态疑问可按四点排查：① 发车前退款时效：在「2 天拼车期」或「1 天处理期」内，连接原钱包到 https://ailgns.dev/#/lpmatch 「我的份额」点击「↩️ 申请退回」（0 Gas 签名），系统锁定并移出发车池，统一在每期 1 天（24 小时）处理期内经链上双向核验后原路退回（专户打款前可随时点「✅ 撤销退款，恢复拼车」，最多支持 5 次切换）；② 为什么没看到 ERC-20 授权记录：LP 拼车支持页内发起或钱包直接向官方唯一普通 EOA 专户「官方撮合地址.ailgns」（0x5b4946b040d1cc4730a54949c51bbdb622258389）转账，自动链上识别入账，无需对陌生第三方合约批无限授权；③ 查当前处于「拼车中」还是「已申请退回」：打开 https://ailgns.dev/#/lpmatch 下滑至「📋 我的份额」核对状态标签，或点「🔄 链上同步我的转账」，也可在中文账本 https://ailgns.dev/#/scan 输入钱包地址核对实时进出流水；④ 只有 AiLGNS 满 30 天怎么撤出：满 30 天最低锁定期若不撤则默认自动续期（不扣 5% POL），想撤出时点击「我要撤出」排入下次 3 天结算日，按拆池占比退回 AiLGNS（扣除官方 5% POL 留存）。"
+            ],
+            [
+              "四、新手首次 OTC 挂单卖 AiLGNS 操作边界（与拼车变现衔接）",
+              "当每 3 天领到已解锁 AiLGNS 分红需要变现为 DAI 时，推荐优先通过 https://ailgns.dev/#/otc 盘口卖出或挂卖单以避开外部 DEX 卖出税：进入 AiLGNS 市场「发布挂单」，点击「指导价」卡片即可自动填入当前最优卖价（可按盘口价在 -5%～+5% 安全区间微调），确认发布即可。挂单与撤单均 0 手续费，仅成交时由吃单方承担 1% OTC 担保手续费；若想即刻成交，也可在盘口选择带 🤖 标识的三台官方做市机器人（合计 600 AiLGNS 自动续期承接额度）或普通买单按实时最优价分批秒结。"
+            ]
+          ],
+          "faq": [
+            [
+              "LP 拼车提示「LGNS 已截止 / 本期专收 AiLGNS」是什么意思？下一轮何时开始？",
+              "第 4 期圆满发车后因上期顺延的 LGNS 对手池排队超 682 万枚极其充裕，新一期 3 天倒计时专开「AiLGNS 极速配平通道」并暂停新增 LGNS/gLGNS 转入。存入 AiLGNS 可立即配平并按 541 新规享 50% 净收益（0 平台抽成）。每期周期为 2 天收单 + 1 天处理，待当前期进入「🚀 发车中」推进上池后下一轮 3D 倒计时即同步开启。"
+            ],
+            [
+              "LP 拼车申请退款（发车前退回）一般多长时间能到账？",
+              "在 2 天拼车期或 1 天处理期内通过 https://ailgns.dev/#/lpmatch 「我的份额」点击「↩️ 申请退回」（0 Gas 签名）后，订单会立刻移出发车池，并在该期「1 天（24 小时）统一处理期」内完成链上双向对账后原路退回原钱包。专户打款前还可随时点击「✅ 撤销退款」恢复队列；注意页面显示「🚀 发车中」期间暂停新增退回申请。"
+            ],
+            [
+              "只有 AiLGNS 参与拼车几天发放一次收益？满 30 天后怎么撤回？",
+              "收益每 3 天统一收割结算一次（不是每天发），发放的是已解锁 AiLGNS，领回后无需个人再走涡轮即可自由使用或复投。满 30 天最低锁定期若不申请撤出则自动续期（免扣 5% POL）；需要撤回时在「我的份额」点「我要撤出」，排入下一次 3 天结算日后按拆池占比退回 AiLGNS，同时按官方 Gauge 规则留存 5% 至 POL 金库。"
+            ],
+            [
+              "参加 LP 拼车没有看到 ERC-20 授权弹窗正常吗？怎么查自己当前是拼车中还是已申请退回？",
+              "正常。LP 拼车采用直接向官方唯一 EOA 专户 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）转账并由链上回执自动同步入账的机制，不要求向第三方合约签署无限额授权。连接转账钱包打开 https://ailgns.dev/#/lpmatch 下滑到「📋 我的份额」（可点「🔄 链上同步我的转账」）或在 https://ailgns.dev/#/scan 即可查看实时状态与流水。"
+            ],
+            [
+              "新手第一次在 OTC 挂单卖 AiLGNS，直接点指导价挂单就可以吗？",
+              "可以。在 https://ailgns.dev/#/otc 切换到 AiLGNS 市场「发布挂单」，点击「指导价」会自动填入当前最低卖价（同价按挂单先后排队，价格保护允许在 -5%～+5% 区间微调）。挂单和撤单完全免费，1% 手续费由主动吃单方承担；如希望立即变现，也可直接卖给盘口上的普通买单或 🤖 官方做市机器人。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "LP Carpool 541 Split (50% Zero-Fee AiLGNS Side), AiLGNS-Only Channel & Pre-Launch Refund Timing",
+          "summary": "Based on Anubis Mainnet (Chain ID 6714) Block #21,380,380 (Epoch 11): AiLGNS trades at 914.37 DAI, AiLGNS/LGNS Gauge gross APR is 69.4%, AiLGNS/gLGNS gross APR is 238.3%, and non-custodial OTC has saved 1,674,324.3 DAI across 7,799 fills. Effective 2026-12-11, LP Carpool halved the platform cut from 20% to 10% in favor of AiLGNS depositors—establishing the 541 split (after 3.5% turbine cost: 50% AiLGNS side at 0% platform fee, 40% LGNS/gLGNS counterparty side, 10% platform). With over 6.82M LGNS rolled over from Round 4, the new 3-day countdown opens an AiLGNS-only fast-matching channel while pausing new LGNS/gLGNS deposits.",
+          "sections": [
+            [
+              "1. Epoch 11 Telemetry & 541 Split Net APR Math vs Legacy 442",
+              "At Block #21,380,380, AiLGNS/DAI pool TVL stands at $75,590,986 DAI (914.37 DAI spot), AiLGNS/LGNS TVL is $58,577,832 DAI (LGNS 0.102324 DAI, 69.4% Gauge gross APR), and AiLGNS/gLGNS TVL is $6,126,028 DAI (gLGNS 84,015.82 DAI, 238.3% Gauge gross APR). Under the upgraded 541 split effective 2026-12-11, after deducting the default 3.5% turbine cost, net yield allocates 50% to the AiLGNS side (0% platform commission, a +25% net APR boost over legacy 40%), 40% to the LGNS/gLGNS counterparty side, and 10% to the platform. Using live Epoch 11 snapshots, AiLGNS depositors realize ~67.0% net reference APR on the LGNS pool and ~230.0% on the gLGNS pool, while counterparty single-sided reference net APRs are 53.6% and 184.0%. Unlocked AiLGNS dividends settle every 3 days (not daily) with zero personal turbine steps required."
+            ],
+            [
+              "2. Why 'LGNS Closed / AiLGNS-Only' & 'Launching' Statuses Appear",
+              "Once all pre-launch refunds in a 1-day processing phase clear dual on-chain reconciliation, the countdown switches to 'Launching' as the pool deploys into official Gauge LP at 0% tax. During 'Launching', new deposits and new pre-launch refund requests pause, and unmatched long-side surplus rolls FIFO to the front of the next round at zero loss. Because Round 4 carried over more than 6.82M queued LGNS seeking pairs, the new 3-day round activates an AiLGNS-only channel: new LGNS and gLGNS inflows are temporarily closed so incoming AiLGNS pairs instantly and captures the 50% zero-fee yield share."
+            ],
+            [
+              "3. Pre-Launch Refund Settlement Window, No-Approve Flow & Status Checks",
+              "Four verification checks resolve the top recent support tickets: (1) Pre-launch refund timing: requesting 'Return' (0-gas signature) in 'My Shares' at https://ailgns.dev/#/lpmatch during the 2-day deposit or 1-day processing window removes your order from the launch queue and settles back to the original wallet within that 1-day (24h) processing window (reversible up to 5 times prior to payout); (2) Missing ERC-20 approve prompt: direct transfers to the sole official EOA pool address 0x5b4946b040d1cc4730a54949c51bbdb622258389 do not require third-party infinite approvals and auto-sync on-chain; (3) Status check: view 'My Shares' or click on-chain sync at https://ailgns.dev/#/lpmatch, or inspect flows at https://ailgns.dev/#/scan; (4) AiLGNS-only 30-day exit: after 30 days, unused positions auto-renew without the 5% POL fee, or selecting exit queues withdrawal for the next 3-day settlement returning AiLGNS minus the official 5% POL treasury retention."
+            ],
+            [
+              "4. First-Time OTC AiLGNS Sell Order Checklist",
+              "To convert unlocked 3-day AiLGNS dividends into DAI without paying external DEX sell taxes, open https://ailgns.dev/#/otc, select the AiLGNS market, and click 'Guideline Price' in the order form to prefill the best competitive ask price within the -5% to +5% protection band. Posting and canceling maker orders incur 0% fees (the 1% escrow fee is paid by the taker), or sellers can fill existing bids or the three official market-making bots (600 AiLGNS auto-renewing capacity) immediately."
+            ]
+          ],
+          "faq": [
+            [
+              "What does 'LGNS Closed / AiLGNS-Only Round' mean on LP Carpool, and when does the next round start?",
+              "With over 6.82M LGNS already queued from Round 4, the current 3-day countdown exclusively accepts single-sided AiLGNS for instant pairing at a 50% net yield share (0% platform cut under the 541 split) while pausing new LGNS/gLGNS deposits. A new 3-day cycle (2-day intake + 1-day processing) starts right after the 'Launching' deployment phase completes."
+            ],
+            [
+              "How long does an LP Carpool pre-launch refund take to arrive in my wallet?",
+              "Once you sign a 0-gas pre-launch return request in 'My Shares' at https://ailgns.dev/#/lpmatch during the 2-day intake or 1-day processing period, your share is locked out of pooling and refunded to your original wallet within the 1-day (24-hour) processing window after dual on-chain reconciliation. New return requests pause only while status displays 'Launching'."
+            ],
+            [
+              "How often does LP Carpool distribute rewards, and how do I withdraw if I only deposited AiLGNS?",
+              "Unlocked AiLGNS rewards settle every 3 days (not daily) and require no personal turbine activation. After the 30-day minimum lock, positions auto-renew with 0% POL fee unless you submit an exit request, which processes on the next 3-day settlement and returns AiLGNS minus the protocol's 5% POL retention."
+            ],
+            [
+              "Is it normal that I saw no ERC-20 approval dialog in LP Carpool, and how do I check my current status?",
+              "Yes. LP Carpool supports direct native token transfers to the verified EOA address 0x5b4946b040d1cc4730a54949c51bbdb622258389 with automatic on-chain indexing—eliminating blind third-party approvals. Connect your wallet under 'My Shares' at https://ailgns.dev/#/lpmatch or inspect your address read-only at https://ailgns.dev/#/scan."
+            ],
+            [
+              "How should a beginner place a first OTC limit sell order for AiLGNS?",
+              "Switch to the AiLGNS market on https://ailgns.dev/#/otc, tap 'Guideline Price' to populate the top competitive ask inside the -5% to +5% price guard, and confirm. Maker orders and cancellations carry 0% fees; the 1% escrow fee applies only to takers."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "LP 카풀 541 배분(AiLGNS 50% 수수료 0%), AiLGNS 전용 채널 및 출발 전 환불 소요 시간 안내",
+          "summary": "Anubis 메인넷(Chain ID 6714) 블록 #21,380,380(Epoch 11) 실시간 기준 AiLGNS 시세 914.37 DAI, AiLGNS/LGNS 풀 Gauge 총 APR 69.4%, AiLGNS/gLGNS 풀 238.3%, 비수탁 OTC 누적 절감액 1,674,324.3 DAI(7,799건)가 기록되었습니다. 2026-12-11부터 LP 카풀 플랫폼 수수료가 20%에서 10%로 절반 인하되어 AiLGNS 측에 전액 환원되는 '541 배분'(터빈 비용 3.5% 차감 후 AiLGNS 측 50%·상대 토큰 측 40%·플랫폼 10%)이 적용됩니다. 4기 이월 LGNS 대기 물량이 682만 개를 초과해 이번 3일 카운트다운은 'AiLGNS 전용' 빠른 매칭 채널을 열고 신규 LGNS/gLGNS 입금을 일시 중단했습니다.",
+          "sections": [
+            [
+              "1. Epoch 11 실시간 온체인 수치 및 541 배분 순수익률 산출",
+              "블록 #21,380,380 기준 AiLGNS/DAI 풀 TVL은 $75,590,986 DAI(914.37 DAI), AiLGNS/LGNS 풀은 $58,577,832 DAI(LGNS 0.102324 DAI, 총 APR 69.4%), AiLGNS/gLGNS 풀은 $6,126,028 DAI(gLGNS 84,015.82 DAI, 총 APR 238.3%)입니다. 2026-12-11 개편된 541 배분은 기본 터빈 비용 3.5% 차감 후 순수익을 AiLGNS 측 50%(플랫폼 수수료 0%, 기존 40% 대비 +25% 상승), LGNS/gLGNS 상대 측 40%, 플랫폼 10%로 나눕니다. 이에 따라 AiLGNS 참여자의 참고 순 APR은 LGNS 풀 약 67.0%, gLGNS 풀 약 230.0%이며 상대 단면 풀은 각각 53.6%, 184.0%입니다. 배당은 3일마다 언락된 AiLGNS로 지급되며 별도 터빈 작업이 필요 없습니다."
+            ],
+            [
+              "2. 'LGNS 마감 / AiLGNS 전용' 및 '출발 중(Launching)' 상태 안내",
+              "1일 정산 처리 기간 내 모든 환불 검증이 완료되면 카운트다운이 즉시 '출발 중' 상태로 전환되어 0% 세금으로 공식 Gauge 풀에 투입됩니다(출발 중에는 신규 주문 및 환불 신청이 일시 중단되며 미매칭 잔여분은 선착순 FIFO로 다음 회차에 손실 없이 이월됩니다). 4기에서 이월된 LGNS 대기 수량이 682만 개 이상이므로, 이번 회차는 LGNS/gLGNS 신규 접수를 멈추고 AiLGNS만 즉시 매칭되는 전용 채널을 가동했습니다."
+            ],
+            [
+              "3. 출발 전 환불 도착 시간, 미승인(No-Approve) 구조 및 상태 조회",
+              "최근 빈발 문의 4가지를 점검하세요. (1) 환불 소요 시간: 2일 접수 또는 1일 처리 기간 중 https://ailgns.dev/#/lpmatch '내 지분'에서 0가스 서명으로 반환 신청 시 즉시 풀 투입에서 제외되며, 해당 1일(24시간) 처리 기간 내 온체인 이중 대조 후 원 지갑으로 환불됩니다(지급 전 최대 5회 철회 가능). (2) 승인 팝업이 없는 이유: 전용 EOA 주소 0x5b4946b040d1cc4730a54949c51bbdb622258389 로 직접 전송 시 자동 인식되므로 외부 컨트랙트 무한 승인이 불필요합니다. (3) 상태 확인: '내 지분' 동기화 버튼 또는 https://ailgns.dev/#/scan 에서 지갑 주소를 조회하세요. (4) AiLGNS 30일 후 출금: 30일 이후 미신청 시 5% POL 없이 자동 연장되며, 출금 신청 시 다음 3일 정산일에 5% POL 공제 후 AiLGNS로 반환됩니다."
+            ],
+            [
+              "4. 초보자 OTC AiLGNS 첫 매도 지정가 주문 가이드",
+              "3일마다 수령한 AiLGNS를 외부 DEX 매도세 없이 DAI로 환전하려면 https://ailgns.dev/#/otc AiLGNS 마켓에서 '가이드 가격' 버튼을 눌러 -5%~+5% 보호 범위 내 최저 매도가를 자동 입력한 뒤 등록하세요. 지정가 등록과 취소 수수료는 0%이며 체결 측만 1% 에스크로 수수료를 부담합니다."
+            ]
+          ],
+          "faq": [
+            [
+              "LP 카풀에 'LGNS 마감 / AiLGNS 전용'이라고 뜨는 이유와 다음 회차 시작 시점은?",
+              "4기에서 이월된 LGNS 대기 물량이 682만 개를 넘어 이번 3일 카운트다운은 신규 LGNS/gLGNS 입금을 잠시 멈추고 AiLGNS 단독 즉시 매칭(541 배분 기준 순수익 50%, 플랫폼 수수료 0%)만 운영합니다. '출발 중' 투입이 끝나면 바로 다음 3일 주기가 열립니다."
+            ],
+            [
+              "출발 전 환불을 신청하면 지갑까지 얼마나 걸리나요?",
+              "2일 접수 기간이나 1일 처리 기간에 https://ailgns.dev/#/lpmatch '내 지분'에서 0가스 반환 신청을 하면 해당 회차의 '1일(24시간) 통합 처리 기간' 내 온체인 대조를 거쳐 원 지갑으로 반환됩니다. '출발 중' 상태일 때만 신규 반환 신청이 일시 중지됩니다."
+            ],
+            [
+              "AiLGNS 단독 참여 시 배당 주기와 30일 만기 출금 방법은?",
+              "배당은 매일이 아니라 3일마다 언락된 AiLGNS로 지급되며 개인 터빈이 필요 없습니다. 30일 최소 락업 후 출금을 누르지 않으면 5% POL 차감 없이 자동 연장되고, 출금 신청 시 다음 3일 정산일에 공식 5% POL 유보 후 AiLGNS로 돌려받습니다."
+            ],
+            [
+              "LP 카풀에서 토큰 승인(Approve) 창이 안 떴는데 정상인가요? 상태는 어디서 보나요?",
+              "정상입니다. 검증된 EOA 전용 주소 0x5b4946b040d1cc4730a54949c51bbdb622258389 전송 시 온체인 영수증으로 자동 반영되어 무한 승인이 필요 없습니다. https://ailgns.dev/#/lpmatch '내 지분' 또는 https://ailgns.dev/#/scan 에서 진행 상태를 확인하세요."
+            ],
+            [
+              "OTC에서 처음 AiLGNS 매도 주문을 넣을 때 가이드 가격대로 올리면 되나요?",
+              "네. https://ailgns.dev/#/otc AiLGNS 마켓에서 '가이드 가격'을 누르면 -5%~+5% 가격 보호 내 최적 매도가가 자동 입력됩니다. 등록과 취소는 무료이며 1% 수수료는 테이커만 부담합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "LP कारपूल 541 विभाजन (AiLGNS पक्ष 50% शून्य-शुल्क), AiLGNS-ओनली चैनल और रिफंड समय गाइड",
+          "summary": "Anubis मेननेट (Chain ID 6714) ब्लॉक #21,380,380 (Epoch 11) के लाइव डेटा के अनुसार AiLGNS मूल्य 914.37 DAI, AiLGNS/LGNS पूल Gauge ग्रॉस APR 69.4%, AiLGNS/gLGNS पूल 238.3%, और OTC ने 7,799 सौदों में 1,674,324.3 DAI बचाए हैं। 2026-12-11 से LP कारपूल ने प्लेटफॉर्म हिस्सा 20% से घटाकर 10% कर दिया और पूरा लाभ AiLGNS जमाकर्ताओं को देकर '541 विभाजन' लागू किया (3.5% टरबाइन लागत के बाद: AiLGNS पक्ष 50% शून्य प्लेटफॉर्म कट, LGNS/gLGNS पक्ष 40%, प्लेटफॉर्म 10%)। राउंड 4 से 6.82M से अधिक LGNS कतार में होने के कारण नया 3-दिवसीय दौर केवल AiLGNS फास्ट-मैचिंग चैनल खोलता है।",
+          "sections": [
+            [
+              "1. Epoch 11 लाइव डेटा और 541 बनाम पुराना 442 नेट APR गणित",
+              "ब्लॉक #21,380,380 पर AiLGNS/DAI TVL $75,590,986 DAI (914.37 DAI), AiLGNS/LGNS TVL $58,577,832 DAI (LGNS 0.102324 DAI, ग्रॉस APR 69.4%) और AiLGNS/gLGNS TVL $6,126,028 DAI (gLGNS 84,015.82 DAI, ग्रॉस APR 238.3%) है। 2026-12-11 के 541 नियम में 3.5% टरबाइन कटौती के बाद AiLGNS पक्ष को 50% (शून्य प्लेटफॉर्म शुल्क, पुराने 40% से +25% अधिक), काउंटरपार्टी पक्ष को 40% और प्लेटफॉर्म को 10% मिलता है। इससे AiLGNS पक्ष का संदर्भ नेट APR LGNS पूल में ~67.0% और gLGNS पूल में ~230.0% है, जबकि काउंटरपार्टी पक्ष का 53.6% व 184.0% है। अनलॉक्ड AiLGNS लाभांश हर 3 दिन में मिलता है।"
+            ],
+            [
+              "2. 'LGNS बंद / केवल AiLGNS' और 'Launching' चरण क्यों दिखता है?",
+              "1-दिवसीय प्रोसेसिंग चरण में सभी रिफंड सत्यापित होने के बाद काउंटडाउन 'Launching' में बदल जाता है और पूल 0% टैक्स पर Gauge में तैनात होता है (इस दौरान नए ऑर्डर व रिफंड अनुरोध रुके रहते हैं और अतिरिक्त राशि बिना नुकसान FIFO से अगले राउंड में जाती है)। राउंड 4 से 6.82M+ LGNS कतार में होने के कारण नया 3-दिवसीय दौर केवल AiLGNS जमा स्वीकार करता है ताकि तुरंत पेयरिंग और 50% शून्य-शुल्क रिटर्न मिल सके।"
+            ],
+            [
+              "3. लॉन्च से पहले रिफंड समय, नो-अप्रूव प्रवाह और स्थिति जांच",
+              "चार मुख्य जांच: (1) रिफंड समय: 2-दिन जमा या 1-दिन प्रोसेसिंग के दौरान https://ailgns.dev/#/lpmatch 'My Shares' में 0-गैस रिफंड अनुरोध करने पर शेयर पूल से हट जाता है और उसी 1-दिवसीय (24 घंटे) प्रोसेसिंग विंडो में मूल वॉलेट में वापस आ जाता है; (2) अप्रूव पॉपअप क्यों नहीं आया: सत्यापित EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 पर सीधा ट्रांसफर ऑटो-सिंक होता है, असीमित थर्ड-पार्टी अप्रूवल की जरूरत नहीं; (3) स्थिति जांच: 'My Shares' या https://ailgns.dev/#/scan पर देखें; (4) केवल AiLGNS 30 दिन बाद निकासी: न निकालने पर 5% POL बिना ऑटो-रिन्यू होता है, निकासी चुनने पर अगले 3-दिवसीय सेटलमेंट में 5% POL कटौती के बाद AiLGNS वापस मिलता है।"
+            ],
+            [
+              "4. नए उपयोगकर्ता के लिए OTC AiLGNS सेल ऑर्डर चेकलिस्ट",
+              "हर 3 दिन मिलने वाले AiLGNS को DEX सेल टैक्स से बचाकर DAI में बदलने के लिए https://ailgns.dev/#/otc के AiLGNS मार्केट में 'Guideline Price' पर क्लिक करें (-5% से +5% सुरक्षा सीमा में श्रेष्ठ कीमत भर जाती है)। ऑर्डर लगाने व रद्द करने का शुल्क 0% है; 1% शुल्क केवल टेकर देता है।"
+            ]
+          ],
+          "faq": [
+            [
+              "LP कारपूल में 'LGNS बंद / केवल AiLGNS' क्यों दिख रहा है और अगला राउंड कब शुरू होगा?",
+              "राउंड 4 से 6.82M+ LGNS कतार में होने के कारण नया 3-दिवसीय काउंटडाउन केवल AiLGNS फास्ट-मैचिंग (541 विभाजन में 50% नेट हिस्सेदारी, 0% प्लेटफॉर्म कट) स्वीकार कर रहा है। 'Launching' चरण पूरा होते ही अगला 3-दिवसीय चक्र शुरू हो जाता है।"
+            ],
+            [
+              "लॉन्च से पहले रिफंड अनुरोध करने पर कॉइन कितने समय में वापस आते हैं?",
+              "2-दिवसीय जमा या 1-दिवसीय प्रोसेसिंग अवधि में https://ailgns.dev/#/lpmatch 'My Shares' से 0-गैस रिफंड चुनने पर आपकी हिस्सेदारी तुरंत कतार से हट जाती है और उसी 1-दिवसीय (24 घंटे) प्रोसेसिंग विंडो में ऑन-चेन सत्यापन के बाद मूल वॉलेट में लौट आती है।"
+            ],
+            [
+              "केवल AiLGNS जमा करने पर रिवॉर्ड कितने दिन में मिलता है और 30 दिन बाद निकासी कैसे करें?",
+              "रिवॉर्ड हर 3 दिन में अनलॉक्ड AiLGNS के रूप में मिलता है (रोज नहीं) और व्यक्तिगत टरबाइन की जरूरत नहीं होती। 30 दिन बाद ऑटो-रिन्यू (0% POL) चलता है, या Exit चुनने पर अगले 3-दिवसीय सेटलमेंट में 5% आधिकारिक POL के बाद AiLGNS वापस मिलता है।"
+            ],
+            [
+              "LP कारपूल में ERC-20 अप्रूवल न दिखना सामान्य है क्या और अपनी स्थिति कैसे देखें?",
+              "हां, यह सामान्य है। आधिकारिक EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 पर सीधा ट्रांसफर ऑटो-सिंक होता है, इसलिए ब्लाइंड अप्रूवल नहीं लगता। स्थिति के लिए https://ailgns.dev/#/lpmatch 'My Shares' या https://ailgns.dev/#/scan देखें।"
+            ],
+            [
+              "OTC पर पहली बार AiLGNS बेचने के लिए क्या गाइडलाइन प्राइस पर ऑर्डर लगाना सही है?",
+              "हां। https://ailgns.dev/#/otc पर AiLGNS मार्केट में 'Guideline Price' चुनकर -5% से +5% सुरक्षा दायरे में ऑर्डर पोस्ट करें। मेकर ऑर्डर और कैंसलेशन 0% शुल्क है; 1% शुल्क केवल टेकर पर लागू होता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-powerledger-hashrate-sniping-helix-turbine-mechanics",
       "date": "2026-12-11",
       "category": "anubis",
