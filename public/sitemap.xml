@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://anubispulse.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/" />
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/" />
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/" />
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/" />
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/tools/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/tools/" />
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/tools/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/tools/" />
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/tools/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/tools/" />
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/tools/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/tools/" />
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/" />
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/" />
@@ -112,7 +112,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/" />
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/" />
@@ -131,8 +131,48 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/intel/" />
   </url>
   <url>
+    <loc>https://anubispulse.com/zh/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
+  </url>
+  <url>
     <loc>https://anubispulse.com/zh/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
@@ -142,7 +182,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
@@ -152,7 +192,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
@@ -162,7 +202,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
@@ -172,7 +212,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
@@ -182,7 +222,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
@@ -192,7 +232,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
@@ -202,7 +242,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
@@ -212,7 +252,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/" />
@@ -222,7 +262,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/" />
@@ -232,7 +272,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/bridge-rpc-balance-delay-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/" />
@@ -242,7 +282,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/bridge-rpc-balance-delay-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/" />
@@ -252,7 +292,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
@@ -262,7 +302,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
@@ -272,7 +312,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/ailgns-otc-glgns-sell-order-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
@@ -282,7 +322,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/ailgns-otc-glgns-sell-order-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/" />
@@ -292,7 +332,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
@@ -302,7 +342,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
@@ -312,7 +352,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
@@ -322,7 +362,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/" />
@@ -332,7 +372,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
@@ -342,7 +382,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
@@ -352,7 +392,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
@@ -362,7 +402,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-lgns-dex-sell-tax-vs-otc-economics/" />
@@ -372,7 +412,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
@@ -382,7 +422,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
@@ -392,7 +432,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
@@ -402,7 +442,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/ailgns-lp-carpool-442-vs-self-managed-gauge-yield/" />
@@ -412,7 +452,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
@@ -422,7 +462,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
@@ -432,7 +472,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
@@ -442,7 +482,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/anubis-chain-6714-rpc-dai-gas-contract-registry/" />
@@ -452,7 +492,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
@@ -462,7 +502,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
@@ -472,7 +512,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
@@ -482,7 +522,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/onchain-us-tokenized-stocks-and-multichain-swap-2026/" />
@@ -492,7 +532,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
@@ -502,7 +542,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
@@ -512,7 +552,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
@@ -522,7 +562,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/zero-kyc-decentralized-perpetuals-hyperliquid-routing/" />
@@ -532,7 +572,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
@@ -542,7 +582,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
@@ -552,7 +592,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
@@ -562,7 +602,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/origin-defi-anubis-awake-helix-ailgns-ecosystem-map/" />
@@ -572,7 +612,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
@@ -582,7 +622,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
@@ -592,7 +632,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
@@ -602,7 +642,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/web3-wallet-anti-phishing-fake-apk-approval-audit/" />
@@ -612,7 +652,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
@@ -622,7 +662,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/en/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
@@ -632,7 +672,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/ko/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
@@ -642,7 +682,7 @@
   </url>
   <url>
     <loc>https://anubispulse.com/hi/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/" />
