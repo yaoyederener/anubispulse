@@ -1,11 +1,53 @@
 {
   "version": 1,
   "site": "https://anubispulse.com",
-  "updated_utc": "2026-12-13T04:30:16Z",
+  "updated_utc": "2026-12-13T14:46:24Z",
   "companion_hub": "https://ailgns.dev/",
   "community_invite_url": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322",
-  "total_answers": 292,
+  "total_answers": 316,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "LP 拼车设定 30 天后如何手动开启「自动续期 30 天」？最少多少币能参加？",
+      "answer": "不需要也不存在手动设定按钮。#/lpmatch 单笔最低约 10 DAI 等值起（约 0.0109 AiLGNS 或 97.4 LGNS）；一旦当期结束处理期进入「🚀 发车中」上池，系统自动按 30 天最少锁定期锁定；满 30 天后只要不点击「我要撤出」，即默认以 0% POL 损耗自动续期继续按每 3 天结算收益。",
+      "source_url": "https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么拼车第 4 天还没看到分红收益？投入 1 枚 AiLGNS 一个月大概多少？",
+      "answer": "拼车每期含「2 天倒计时 + 1 天集中处理期」后才发车上池，发车后每 3 天收割一次排放并经 Helix 涡轮解锁 24 小时后发放，因此第 4 天仍在发车或首轮涡轮解锁周期内属正常节奏。按 2026-12-13 快照（AiLGNS = 917.65 DAI）测算，541 分账扣 3.5% 涡轮成本后 AiLGNS 端享 50% 零抽成：AiLGNS/gLGNS 池（净年化约 213.3%）1 枚 AiLGNS 30 天约分 160.9 DAI（约 0.1753 AiLGNS）；AiLGNS/LGNS 池（净年化约 61.5%）30 天约分 46.4 DAI（约 0.0505 AiLGNS），随实时 TVL 与权重浮动。",
+      "source_url": "https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "正在挂单的 OTC 订单快到期了，能否直接续期延长时间？",
+      "answer": "不能原单续期。非托管 OTC 托管合约与域名市场合约单笔最长有效期写死为 30 天，无管理员延长时间接口。您只需连接原钱包在「我的挂单」点击「撤单」（0 平台手续费，代币秒退钱包），再按新价格或新 30 天有效期重新挂单即可。",
+      "source_url": "https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "挂单卖 7,033 个 LGNS 成交 6,000 多个后，剩下的怎么在盘口看不见了？借贷单看不到怎么办？",
+      "answer": "先检查两处：① 部分成交后若剩余价值低于 1 DAI（按当前 0.102691 DAI 约 9.7 LGNS 以下），系统会自动从公开盘口隐藏防碎单，币仍在合约中，可在对应市场「我的挂单」0 费取回；若剩余大于 1 DAI，请在 https://ailgns.dev/#/scan「全部」标签核对是否已全部成交；② 借贷单看不到请确认 #/lend 顶部切对了 AiLGNS / LGNS / gLGNS 独立抵押标签，并展开默认折叠的「借款中」列表。",
+      "source_url": "https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "在哪里查看「三条直推线」各自的团队业绩与 AiLGNS 涡轮激活明细？",
+      "answer": "在 https://ailgns.dev/#/member（会员中心，OTC 单笔成交满 50 DAI 即免费送初级 VIP）顶部进入「团队新增业绩（#/growth）」与「🌀 新生态涡轮业绩（#/tgrowth）」。页面会按直推线与一区/二区/三区汇总今天、昨天、近 7 天的团队入金、实付 DAI、净买盘 DAI 与激活 AiLGNS，高级 VIP 支持导出全部明细 CSV。",
+      "source_url": "https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "1 枚 AiLGNS 月分红实测、LP 拼车免设 30 天自动续期、挂单部分成交排查与三条直推线涡轮业绩追踪",
+      "answer": "依据 Anubis 主网（Chain ID 6714）区块 #21,546,928（Epoch 11，2026-12-13 UTC）链上快照：AiLGNS 现价 917.65 DAI，LGNS 现价 0.102691 DAI，gLGNS 现价 84,316.88 DAI；AiLGNS/LGNS 池 TVL 62,243,905.48 DAI（毛年化 63.7%），AiLGNS/gLGNS 池 TVL 6,420,015.92 DAI（毛年化 221.0%），非托管 OTC 累计成交 8,122 笔、省费 1,721,560.36 DAI。针对近期高频实操提问，本文给出 1 枚 AiLGNS 在 541 分账下的分池月分红测算、为何「拼车第 4 天无收益」与免手动设置 30 天机制、OTC 挂单 30 天上限不可直接续期与 7,033 LGNS 部分成交剩单隐藏排障，以及如何在会员中心按三条直推线核对团队与新生态涡轮业绩（#/tgrowth）。",
+      "source_url": "https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
     {
       "lang": "zh",
       "question": "在 ailgns.dev/#/lend 抵押 AiLGNS、LGNS 或 gLGNS 借 DAI，币价下跌会被自动爆仓吗？",
@@ -516,6 +558,48 @@
       "answer": "把 Polygon 或 BSC 链上的 USDT 转入 Anubis 主网（ID 6714）换取 DAI，可在 https://ailgns.dev/#/usdt 使用官方桥直连通道（平台 0 额外手续费），追求极速到账也可选用 0.05% 费率的秒到跨链（https://ailgns.dev/#/gale ）。资金到账后，推荐在 https://ailgns.dev/#/names 注册并设置 `.ailgns` 主域名，大幅降低人工抄错 0x 地址的风险。",
       "source_url": "https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/",
       "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "en",
+      "question": "How do I enable 30-day auto-renewal in LP Carpool, and what is the minimum deposit?",
+      "answer": "There is no manual toggle. Single-sided entry on #/lpmatch starts at ~10 DAI equivalent (~0.0109 AiLGNS or ~97.4 LGNS). Once a round enters active staking after its 2-day countdown and 1-day reconciliation window, every matched share automatically locks for 30 days and auto-renews with 0% POL loss unless you submit an exit request.",
+      "source_url": "https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "Why is my LP Carpool yield still 0 on Day 4, and what does 1 AiLGNS earn in 30 days?",
+      "answer": "Days 1–3 are the deposit and reconciliation window prior to pool entry, and post-launch Gauge harvests run every 3 days followed by a 24-hour Helix Turbine unlock. At the 2026-12-13 snapshot (AiLGNS = 917.65 DAI) under the 541 split (3.5% Turbine cost deducted, 50% zero-fee share for AiLGNS), 1 AiLGNS estimates ~160.9 DAI (~0.1753 AiLGNS) per 30 days in AiLGNS/gLGNS (213.3% net APR) or ~46.4 DAI (~0.0505 AiLGNS) in AiLGNS/LGNS (61.5% net APR).",
+      "source_url": "https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "Can an active OTC order near expiration be extended in-place without canceling?",
+      "answer": "No. The immutable OTC escrow contract enforces a hard 30-day limit and has no in-place extension function. Cancel the order at 0% fee in My Orders to return funds immediately, then submit a new 30-day listing.",
+      "source_url": "https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "Where did the remaining LGNS go after a 7,033 LGNS order partially filled 6,000+, or why is a #/lend order missing?",
+      "answer": "If the unfilled portion is worth under 1 DAI (~9.7 LGNS at 0.102691 DAI), the dust filter hides it from the public book while keeping it withdrawable at 0% fee in My Orders; otherwise check https://ailgns.dev/#/scan (All tab) to confirm full execution. For #/lend, confirm you switched to the right collateral tab (AiLGNS, LGNS, or gLGNS) and expanded the collapsed Active Loans list.",
+      "source_url": "https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "Where can I view team volume across my 3 direct referral lines and AiLGNS Turbine activations?",
+      "answer": "Open https://ailgns.dev/#/member (Junior VIP is free after a >= 50 DAI OTC fill) and switch between Team Growth (#/growth) and Helix Turbine Growth (#/tgrowth) to see Today/Yesterday/7D volume grouped by direct referral line, including paid DAI, net buy DAI, and activated AiLGNS.",
+      "source_url": "https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "1 AiLGNS Monthly Yield Math, Zero-Click LP 30-Day Auto-Renewal, Partial-Fill Dust Diagnostics & 3-Line Turbine Telemetry",
+      "answer": "Based on Anubis Chain (ID 6714) block #21,546,928 (Epoch 11, 2026-12-13 UTC): AiLGNS trades at 917.65 DAI, LGNS at 0.102691 DAI, and gLGNS at 84,316.88 DAI; the AiLGNS/LGNS gauge holds 62,243,905.48 DAI TVL (63.7% gross APR) and AiLGNS/gLGNS holds 6,420,015.92 DAI TVL (221.0% gross APR), while non-custodial OTC has reached 8,122 fills and 1,721,560.36 DAI saved. This data note resolves four recurring operational questions: 1-AiLGNS 541 carpool monthly estimates and Day-4 zero-yield timing, why no manual 30-day auto-renew toggle exists, why expiring OTC orders cannot be extended in-place and where sub-1-DAI partial-fill remainders go, and how to read 3-line direct-referral Helix turbine performance under #/tgrowth.",
+      "source_url": "https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
     },
     {
       "lang": "en",
@@ -1030,6 +1114,48 @@
     },
     {
       "lang": "ko",
+      "question": "LP 카풀에서 30일 자동 갱신을 어떻게 수동 설정하나요? 최소 수량은 얼마인가요?",
+      "answer": "수동 설정 버튼은 없습니다. #/lpmatch 최소 참여는 약 10 DAI 상당이며, 2일 모집+1일 처리 후 실제 풀 가동 시 자동으로 30일 락업이 적용되고 30일 이후 출금을 신청하지 않으면 0% POL 손실로 자동 연장됩니다.",
+      "source_url": "https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "카풀 4일 차인데 수익이 안 보이고, 1 AiLGNS를 넣으면 한 달에 얼마나 나오나요?",
+      "answer": "1~3일 차는 모집 및 정산 대기 기간이며 가동 후 3일 주기 수확과 24시간 터빈 해제 시간이 필요합니다. 2026-12-13 기준(AiLGNS 917.65 DAI, 541 배분 AiLGNS 50% 무수수료) 1 AiLGNS 30일 추정치는 AiLGNS/gLGNS 풀(순 APR 213.3%) 약 160.9 DAI, AiLGNS/LGNS 풀(순 APR 61.5%) 약 46.4 DAI입니다.",
+      "source_url": "https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "진행 중인 OTC 주문 만기가 다가오는데 기존 주문을 그대로 기간 연장할 수 있나요?",
+      "answer": "불가능합니다. OTC 에스크로 컨트랙트는 최대 30일 고정 만료 구조이므로 '내 주문'에서 0% 수수료로 취소 후 새 30일 주문을 다시 등록해야 합니다.",
+      "source_url": "https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "7,033 LGNS 중 6,000여 개 체결 후 남은 수량이나 #/lend 대출 주문이 안 보이는 이유는?",
+      "answer": "잔여 가치가 1 DAI 미만(약 9.7 LGNS 이하)이면 소액 주문 숨김 규칙으로 호가창에서 가려지며 '내 주문'에서 0% 수수료로 회수할 수 있습니다. 1 DAI 이상은 https://ailgns.dev/#/scan 에서 체결 내역을 확인하고, #/lend는 담보 코인 탭과 접힌 목록을 확인하세요.",
+      "source_url": "https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "3개 직추 라인별 팀 실적과 AiLGNS 터빈 활성화 내역은 어디서 보나요?",
+      "answer": "https://ailgns.dev/#/member 에 접속해 '팀 신규 실적(#/growth)' 및 '신생태 터빈 실적(#/tgrowth)'으로 이동하면 직추 라인·구역별 오늘/어제/7일 실지불 DAI와 활성화 AiLGNS를 확인할 수 있습니다.",
+      "source_url": "https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "1 AiLGNS 월 수익 계산, LP 카풀 30일 자동 갱신, 부분 체결 잔여량 및 3개 직추 라인 터빈 실적 조회",
+      "answer": "Anubis 체인(ID 6714) 블록 #21,546,928(Epoch 11, 2026-12-13 UTC) 스냅샷 기준 AiLGNS 917.65 DAI, LGNS 0.102691 DAI, gLGNS 84,316.88 DAI이며, AiLGNS/LGNS 풀 TVL 62,243,905.48 DAI(총 APR 63.7%), AiLGNS/gLGNS 풀 TVL 6,420,015.92 DAI(총 APR 221.0%), 비수탁 OTC 누적 8,122건 체결·1,721,560.36 DAI 절감을 기록했습니다. 1 AiLGNS 541 배분 월 추정치, 수동 30일 설정이 없는 이유, 4일 차 미지급 원인, 만료 임박 주문 연장 불가 및 1 DAI 미만 잔여량 숨김, 3개 직추 라인별 터빈 실적(#/tgrowth) 확인법을 정리합니다.",
+      "source_url": "https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
       "question": "ailgns.dev/#/lend 대출 중 토큰 가격이 하락하면 중간에 강제 청산되나요?",
       "answer": "아니요. AilgnsLoanEscrow는 시세 오라클을 사용하지 않으며 LTV 기반 강제 청산이 없습니다. 약속한 만기(1~90일) 내에 원금과 이자를 상환하면 담보는 전액 반환됩니다.",
       "source_url": "https://anubispulse.com/ko/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/",
@@ -1538,6 +1664,48 @@
       "answer": "Polygon 또는 BSC의 USDT를 Anubis(ID 6714) DAI로 이동하려면 플랫폼 추가 수수료 0%인 https://ailgns.dev/#/usdt 공식 브릿지 또는 0.05% 즉시 브릿지(https://ailgns.dev/#/gale )를 이용하세요. 자금 이동 후 https://ailgns.dev/#/names 에서 .ailgns 대표 도메인을 설정하면 주소 오송금 위험을 줄일 수 있습니다.",
       "source_url": "https://anubispulse.com/ko/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/",
       "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "hi",
+      "question": "LP कारपूल में 30-दिन ऑटो-रिन्यू मैन्युअल रूप से कैसे सेट करें और न्यूनतम राशि क्या है?",
+      "answer": "कोई मैन्युअल सेटिंग नहीं है। #/lpmatch पर न्यूनतम प्रवेश ~10 DAI समतुल्य है; 2-दिन काउंटडाउन व 1-दिन प्रक्रिया के बाद सक्रिय होते ही 30-दिन लॉक अपने-आप लगता है और निकासी अनुरोध न करने पर 0% POL कटौती के साथ स्वतः रिन्यू होता है।",
+      "source_url": "https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "कारपूल के चौथे दिन भी आय 0 क्यों दिख रही है और 1 AiLGNS की मासिक आय कितनी होती है?",
+      "answer": "पहले 3 दिन जमा व मिलान प्रक्रिया में जाते हैं और लॉन्च के बाद हर 3 दिन में हार्वेस्ट होकर 24-घंटे टर्बाइन अनलॉक पूरा होने पर भुगतान दिखता है। 2026-12-13 डेटा पर (541 स्प्लिट में AiLGNS को 50% शुद्ध हिस्सा) 1 AiLGNS से 30 दिन में AiLGNS/gLGNS पूल (213.3% शुद्ध APR) में ~160.9 DAI या AiLGNS/LGNS पूल (61.5% शुद्ध APR) में ~46.4 DAI अनुमानित हैं।",
+      "source_url": "https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या सक्रिय OTC ऑर्डर की समाप्ति अवधि सीधे बढ़ाई जा सकती है?",
+      "answer": "नहीं। अपरिवर्तनीय OTC कॉन्ट्रैक्ट 30 दिन की कठोर सीमा लागू करता है; My Orders में 0% शुल्क पर रद्द करके नया 30-दिन ऑर्डर बनाना होगा।",
+      "source_url": "https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "7,033 LGNS ऑर्डर के आंशिक भरने के बाद शेष टोकन या #/lend ऑर्डर क्यों नहीं दिख रहा?",
+      "answer": "यदि शेष मूल्य 1 DAI (~9.7 LGNS) से कम है तो डस्ट नियम से वह सार्वजनिक बुक से छिप जाता है और My Orders से 0% शुल्क पर वापस लिया जा सकता है; अन्यथा https://ailgns.dev/#/scan पर पूर्ण निष्पादन और #/lend पर सही कोलैटरल टैब जांचें।",
+      "source_url": "https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "तीनों डायरेक्ट रेफरल लाइनों का प्रदर्शन और AiLGNS टर्बाइन डेटा कहाँ देखें?",
+      "answer": "https://ailgns.dev/#/member में जाकर #/growth और #/tgrowth खोलें; वहाँ प्रत्येक डायरेक्ट लाइन के अनुसार आज, कल और 7 दिनों का पेड DAI और सक्रिय AiLGNS दिखता है।",
+      "source_url": "https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "1 AiLGNS मासिक आय गणित, LP कारपूल 30-दिन ऑटो-रिन्यू, आंशिक ऑर्डर डस्ट जांच और 3-लाइन टर्बाइन टेलीमेट्री",
+      "answer": "Anubis चेन (ID 6714) ब्लॉक #21,546,928 (Epoch 11, 2026-12-13 UTC) के अनुसार AiLGNS कीमत 917.65 DAI, LGNS 0.102691 DAI और gLGNS 84,316.88 DAI है; AiLGNS/LGNS पूल TVL 62,243,905.48 DAI (63.7% ग्रॉस APR) तथा AiLGNS/gLGNS पूल TVL 6,420,015.92 DAI (221.0% ग्रॉस APR) पर है, जबकि नॉन-कस्टोडियल OTC ने 8,122 ट्रेडों में 1,721,560.36 DAI बचाए हैं। यह नोट 1 AiLGNS की 541 मासिक आय, चौथे दिन शून्य आय व ऑटो-रिन्यू नियम, एक्सपायरी ऑर्डर एक्सटेंशन और 3-लाइन टर्बाइन प्रदर्शन (#/tgrowth) स्पष्ट करता है।",
+      "source_url": "https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
     },
     {
       "lang": "hi",
