@@ -2,6 +2,168 @@
   "version": 1,
   "articles": [
     {
+      "slug": "anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry",
+      "date": "2026-12-13",
+      "category": "otc",
+      "target_ailgns_url": "https://ailgns.dev/#/lend",
+      "keywords": [
+        "Anubis链抵押借DAI免爆仓",
+        "AilgnsLoanEscrow合约地址与利率",
+        "LGNS抵押净值扣税折算",
+        "AiLGNS OTC突破8000笔省费169万DAI",
+        "Anubis Chain P2P collateralized DAI lending",
+        "AilgnsLoanEscrow zero liquidation risk LGNS tax",
+        "Anubis 체인 무청산 P2P DAI 담보 대출",
+        "Anubis चेन पीयर-टू-पीयर DAI कोलैटरल लेंडिंग"
+      ],
+      "locales": {
+        "zh": {
+          "title": "不卖币如何拿 DAI 流动资金？Anubis 链固定期限 P2P 抵押借贷（无预言机强平）、LGNS 扣税估值与 OTC 破 8,000 笔数据复盘",
+          "summary": "据独立情报站 anubispulse.com 直连 Anubis 主网（Chain ID 6714）区块 #21,510,771（Epoch 11，2026-12-13 UTC）实测：AiLGNS 现价 917.44 DAI（AiLGNS/DAI 池 TVL $76,816,545），LGNS 现价 0.102667 DAI（池 TVL $61,215,172、Gauge 毛年化 63.7%），gLGNS 现价 84,297.54 DAI（池 TVL $6,374,098、毛年化 221.0%）；同期非托管 OTC 累计成交突破 8,059 笔、成交额 6,173,549 DAI、累计替用户省下 1,697,979.90 DAI 卖税（宏观基准 BTC $47,938.00 / ETH $1,471.14 / SOL $57.69）。对于不想触发 DEX 高卖税也不愿贱卖筹码的持币者，独立社区执行工具站 ailgns.dev 提供固定期限双向 P2P 抵押借 DAI 合约（#/lend），本文拆解其无价格预言机强平机制、三币隔离合约与 LGNS 抵押扣税估值模型。",
+          "sections": [
+            [
+              "一、为什么固定期限 P2P 抵押借 DAI 不设价格预言机强平？",
+              "传统流动池借贷依赖外部价格预言机，遇到插针行情会触发链上强平。社区工具站 https://ailgns.dev/#/lend 部署的 AilgnsLoanEscrow 双向点对点托管合约采用「固定期限 + 期限违约接管」逻辑：合约完全不读取实时币价，也不设跌破抵押率自动清算。借款人质押 AiLGNS、LGNS 或 gLGNS 借出 ERC-20 可转账 DAI（0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14），双方自由约定 1 至 90 天期限（支持 1 / 3 / 7 / 15 / 30 / 60 / 90 天七档）：只要在截止时间（due）前还清本息，抵押代币原路自动解锁退回；只有逾期未还，出借人才能领取抵押品。双向盘口既支持「借款人押币挂单求借」，也支持「出借人预存 DAI 挂出借单等抵押接单」，未成交前随时 0 平台费撤单。"
+            ],
+            [
+              "二、三币隔离合约地址、1% 费用结构与指导参考参数核对",
+              "三个抵押市场在链上物理隔离、互不串池，并在 https://ailgns.dev/#/scan 可逐笔核验：① AiLGNS 抵押市场（#/lend）：借贷合约 0x242ab392571d325d814a48892ac16115a6d285dc，对应代币 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB（18 位精度）；② LGNS 抵押市场（#/lend/lgns）：借贷合约 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b，对应 Anubis 跨链 LGNS 0x4D1D808a081FdAc440703b3765FC61f8028C06B8（9 位精度）；③ gLGNS 抵押市场（#/lend/glgns）：借贷合约 0x00e674bb1559557966a6c2244c36d12a63218a5f，对应代币 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c（18 位精度）。费用方面，挂单与撤单均 0 平台手续费（仅付网络 DAI Gas），仅在出借人接单/放款时由出借人额外支付本金的 1%（FEE_BPS = 100）协议费。前端给出的非强制指导参考为：利息按月息 5% 按天折算且最低 2% 保底（覆盖出借人 1% 成本，如 7 天按 2%、30 天按 5%、90 天按 15% 参考，实际由挂单方自定）；参考超额抵押率按期限波动设为 1–7 天 130%、8–30 天 150%、31–90 天 200%。"
+            ],
+            [
+              "三、LGNS 抵押的「卖税后净值」风控与 OTC 破 8,000 笔协同选择",
+              "出借人评估 LGNS 抵押单时，绝不能直接用池面价（0.102667 DAI）乘以数量当成违约可回收价值：Anubis 链 LGNS 直卖进 DEX 会触发动态协议卖出税（常见约 50%）与 0.3% AMM 手续费，因此前端风控按「市价 × (1 - 实时卖税) × 0.997」折算其极端兜底变现净值，防止出借人高估抵押覆盖率。截至 2026-12-13 UTC，https://ailgns.dev/#/otc/lgns（托管合约 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）已累计完成 8,059 笔非托管点对点交易、省下 1,697,979.90 DAI 卖税（挂单 0%、吃单 1%）。因此实操上可形成互补：短期需要 DAI 周转且仍看好后续行情或 Gauge/涡轮收益的持币者优先走 #/lend 固定期限借贷；确定需要落袋兑现 DAI 时再走 #/otc，避免向 DEX 支付高额卖出税。"
+            ]
+          ],
+          "faq": [
+            [
+              "在 ailgns.dev/#/lend 抵押 AiLGNS、LGNS 或 gLGNS 借 DAI，币价下跌会被自动爆仓吗？",
+              "不会。AilgnsLoanEscrow 合约不接入任何价格预言机，也不以实时抵押率触发强平；违约与否仅取决于双方约定的固定还款截止时间（1–90 天），到期前还清本息即自动退回抵押币。"
+            ],
+            [
+              "P2P 抵押借贷的手续费由谁承担？未成交撤单收费吗？",
+              "挂单和未成交前撤单均为 0% 平台手续费（仅消耗极少 Anubis 链 DAI Gas）。仅当借款成交时，出借人需在出借本金之外另付 1%（100 bps）协议手续费。"
+            ],
+            [
+              "为什么 LGNS 抵押页面显示的抵押物估值只有 DEX 表面市价的一半左右？",
+              "因为 Anubis 链 LGNS（0x4D1D808a081FdAc440703b3765FC61f8028C06B8）卖出进 DEX 池需扣约 50% 动态卖出税及 0.3% 池费。前端按扣税后可即时变现净值（市价 × (1 - 卖税) × 0.997）做风控参考，避免出借人误判风险；违约接管后的 LGNS 也可通过 #/otc/lgns 以 0% 挂单费点对点出货。"
+            ],
+            [
+              "应该选择「#/lend 抵押借 DAI」还是「#/otc 担保卖出」？",
+              "若只是短期用 DAI 周转且希望保留 AiLGNS / gLGNS / LGNS 本位敞口，适合使用 https://ailgns.dev/#/lend（1–90 天自定利率）；若确认减仓兑现 DAI，使用 https://ailgns.dev/#/otc（挂单 0% / 吃单 1%）可免除 DEX 高卖税。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Zero-Liquidation P2P Collateralized DAI Lending on Anubis Chain, LGNS Sell-Tax Valuation & 8,059+ OTC Fills Telemetry",
+          "summary": "Live telemetry queried by independent research hub anubispulse.com from Anubis Mainnet (Chain ID 6714) Block #21,510,771 (Epoch 11, 2026-12-13 UTC) shows AiLGNS at 917.44 DAI (AiLGNS/DAI TVL $76,816,545), LGNS at 0.102667 DAI (TVL $61,215,172, Gauge gross APR 63.7%), and gLGNS at 84,297.54 DAI (TVL $6,374,098, Gauge gross APR 221.0%), alongside BTC $47,938.00, ETH $1,471.14, and SOL $57.69. Meanwhile, non-custodial OTC escrow on independent community hub ailgns.dev has crossed 8,059 fills ($6,173,549 DAI volume; 1,697,979.90 DAI saved vs DEX sell tax). This brief documents the fixed-term P2P DAI lending contracts (#/lend), zero price-oracle liquidation rules, and sell-tax-adjusted LGNS collateral math.",
+          "sections": [
+            [
+              "1. Fixed-Term P2P Escrow Without Price-Oracle Liquidations",
+              "Unlike variable-rate money markets that liquidate positions during transient wicks, the AilgnsLoanEscrow contracts on https://ailgns.dev/#/lend run strictly on fixed maturities (1, 3, 7, 15, 30, 60, or 90 days) with zero price-oracle triggers. Borrowers lock AiLGNS, LGNS, or gLGNS to receive ERC-20 transferable DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14). Repaying principal plus agreed interest any time before the maturity timestamp returns the collateral automatically; only an overdue default allows the lender to claim the locked tokens. The two-way order book accepts both collateralized borrow requests and pre-funded DAI lending offers, with 0% platform fee to post or cancel unfilled orders."
+            ],
+            [
+              "2. Isolated Market Contracts, 1% Fee Mechanics & Non-Binding Reference Guides",
+              "Each collateral asset uses an isolated, non-upgradeable escrow contract verifiable on https://ailgns.dev/#/scan: (1) AiLGNS Market (#/lend): loan contract 0x242ab392571d325d814a48892ac16115a6d285dc for token 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB (18 decimals); (2) LGNS Market (#/lend/lgns): loan contract 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b for Anubis-bridged LGNS 0x4D1D808a081FdAc440703b3765FC61f8028C06B8 (9 decimals); (3) gLGNS Market (#/lend/glgns): loan contract 0x00e674bb1559557966a6c2244c36d12a63218a5f for token 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c (18 decimals). Posting or canceling an unfilled order charges 0% platform fee (network DAI gas only); upon matching, the lender pays a 1% protocol fee (100 bps) on top of principal. Non-binding UI reference guides suggest 5% monthly interest prorated daily with a 2% minimum floor (to clear the lender's 1% fee on short terms like 7 days) and over-collateralization ratios of 130% (1-7d), 150% (8-30d), and 200% (31-90d)."
+            ],
+            [
+              "3. Sell-Tax-Adjusted LGNS Collateral Valuation & Pairing With OTC Escrow",
+              "Lenders evaluating LGNS collateral cannot rely on raw DEX spot value (0.102667 DAI/LGNS) alone because selling bridged Anubis LGNS into an AMM pool triggers a dynamic protocol sell tax (commonly ~50%) plus 0.3% swap fee. To prevent overstating recovery value, #/lend/lgns computes conservative liquidation value as spot x (1 - liveSellTax) x 0.997. At the same time, https://ailgns.dev/#/otc/lgns (escrow 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) has now settled 8,059 non-custodial trades and saved 1,697,979.90 DAI at 0% maker / 1% taker fees. Together, holders use #/lend for temporary DAI liquidity while retaining token upside, and #/otc when permanently exiting into DAI."
+            ]
+          ],
+          "faq": [
+            [
+              "Can a borrower get liquidated mid-term if AiLGNS or LGNS price drops on #/lend?",
+              "No. AilgnsLoanEscrow does not read price oracles or execute LTV-based liquidations. Default occurs only if principal plus agreed interest is unpaid past the fixed maturity timestamp (1-90 days)."
+            ],
+            [
+              "Who pays the protocol fee on Anubis P2P DAI loans?",
+              "Makers pay 0% platform fee to create or cancel unfilled orders (DAI gas only). When a loan matches, the lender pays a 1% protocol fee (100 bps) separately from the principal transferred to the borrower."
+            ],
+            [
+              "Why does the LGNS lending UI discount collateral value by roughly 50% vs DEX spot?",
+              "Selling Anubis LGNS (0x4D1D808a081FdAc440703b3765FC61f8028C06B8) directly on a DEX incurs an ~50% dynamic protocol sell tax plus 0.3% pool fee, so the UI surfaces net after-tax liquidity value for lender safety. Defaulted LGNS can still be listed at 0% maker fee via https://ailgns.dev/#/otc/lgns."
+            ],
+            [
+              "When should holders choose #/lend vs #/otc on ailgns.dev?",
+              "Use https://ailgns.dev/#/lend when you want short-term DAI liquidity without giving up long-term token exposure; use https://ailgns.dev/#/otc when permanently selling into DAI while avoiding DEX sell taxes."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 체인 무청산 P2P DAI 담보 대출, LGNS 매도세 차감 가치평가 및 OTC 누적 8,059건 돌파 분석",
+          "summary": "독립 온체인 정보 사이트 anubispulse.com이 Anubis 메인넷(Chain ID 6714) 블록 #21,510,771(Epoch 11, 2026-12-13 UTC)을 직접 조회한 결과 AiLGNS 917.44 DAI(AiLGNS/DAI 풀 TVL $76,816,545), LGNS 0.102667 DAI(TVL $61,215,172, Gauge 총 APR 63.7%), gLGNS 84,297.54 DAI(TVL $6,374,098, 총 APR 221.0%)를 기록했습니다(거시 시세 BTC $47,938.00 / ETH $1,471.14 / SOL $57.69). 동시에 독립 커뮤니티 도구 사이트 ailgns.dev의 비수탁 OTC 에스크로는 누적 8,059건(거래량 6,173,549 DAI)을 돌파하며 총 1,697,979.90 DAI의 매도세를 절감했습니다. 본 리포트는 #/lend 고정만기 P2P DAI 대출의 무청산 구조와 세후 담보 평가 공식을 정리합니다.",
+          "sections": [
+            [
+              "1. 가격 오라클 강제 청산이 없는 고정만기 P2P 에스크로 구조",
+              "실시간 시세 급락 시 포지션을 강제 청산하는 일반 대출 풀과 달리, https://ailgns.dev/#/lend 의 AilgnsLoanEscrow 계약은 '고정 만기(1·3·7·15·30·60·90일) + 만기 미상환 시 담보 귀속' 규칙으로만 작동합니다. 계약 내부에서 시세 오라클을 참조하지 않으므로 만기 전 가격 변동만으로 강제 청산되지 않습니다. 차입자는 AiLGNS·LGNS·gLGNS를 담보로 ERC-20 전송 가능 DAI(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14)를 조달하며, 만기(due) 이전 원리금 상환 시 담보가 즉시 반환됩니다. 양방향 호가창에서 차입 요청과 DAI 대출 제안을 모두 등록할 수 있고, 체결 전 주문 취소는 플랫폼 수수료 0%입니다."
+            ],
+            [
+              "2. 3개 자산별 격리 계약 주소, 1% 수수료 및 권장 가이드 기준",
+              "세 담보 시장은 온체인에서 완전히 분리되어 있으며 https://ailgns.dev/#/scan 에서 검증할 수 있습니다: ① AiLGNS 시장(#/lend): 대출 계약 0x242ab392571d325d814a48892ac16115a6d285dc (토큰 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB, 18자리); ② LGNS 시장(#/lend/lgns): 대출 계약 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b (토큰 0x4D1D808a081FdAc440703b3765FC61f8028C06B8, 9자리); ③ gLGNS 시장(#/lend/glgns): 대출 계약 0x00e674bb1559557966a6c2244c36d12a63218a5f (토큰 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18자리). 주문 등록·취소 수수료는 0%이며, 대출 체결 시 대여자가 원금의 1%(100 bps) 프로토콜 수수료를 별도 부담합니다. 화면의 비강제 참고 가이드는 월 5% 일할 계산(최소 2% 하한 적용으로 대여자 1% 수수료 보전) 및 기간별 담보비율 130%(1~7일)·150%(8~30일)·200%(31~90일)입니다."
+            ],
+            [
+              "3. LGNS 담보 '매도세 차감 순가치' 리스크 관리와 OTC 8,059건 시너지",
+              "Anubis 브리지 LGNS를 DEX 풀에 즉시 매도하면 약 50% 수준의 동적 매도세와 0.3% 스왑 수수료가 차감되므로, 대여자가 표면 현물가(0.102667 DAI)만으로 담보를 계산하면 회수 가치를 과대평가하게 됩니다. 이를 막기 위해 #/lend/lgns 화면은 '현물가 × (1 - 실시간 매도세) × 0.997' 기준으로 보수적 청산 가치를 안내합니다. 한편 https://ailgns.dev/#/otc/lgns (에스크로 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818)는 누적 8,059건 체결로 1,697,979.90 DAI의 매도세를 절감했습니다. 단기 DAI 유동성이 필요하면 #/lend를, 보유 물량을 DAI로 확정 매도할 때는 메이커 0%·테이커 1%의 #/otc를 활용하는 것이 효율적입니다."
+            ]
+          ],
+          "faq": [
+            [
+              "ailgns.dev/#/lend 대출 중 토큰 가격이 하락하면 중간에 강제 청산되나요?",
+              "아니요. AilgnsLoanEscrow는 시세 오라클을 사용하지 않으며 LTV 기반 강제 청산이 없습니다. 약속한 만기(1~90일) 내에 원금과 이자를 상환하면 담보는 전액 반환됩니다."
+            ],
+            [
+              "P2P DAI 담보 대출의 1% 수수료는 누가 부담하나요?",
+              "주문 등록과 미체결 취소는 0% 무료(네트워크 DAI 가스만 발생)이며, 대출이 실제 체결될 때 대여자가 원금 외 1%(100 bps)를 프로토콜 수수료로 추가 납부합니다."
+            ],
+            [
+              "LGNS 담보 평가액이 DEX 표시 가격의 절반 수준으로 표시되는 이유는 무엇인가요?",
+              "Anubis 체인 LGNS(0x4D1D808a081FdAc440703b3765FC61f8028C06B8)는 DEX 매도 시 약 50% 동적 매도세와 0.3% 풀 수수료가 부과되기 때문에 세후 순회수 가치를 기준으로 안전 마진을 표시합니다. 연체 수령한 LGNS도 https://ailgns.dev/#/otc/lgns 에서 메이커 0%로 매도할 수 있습니다."
+            ],
+            [
+              "#/lend 담보 대출과 #/otc 매도 중 어떤 도구를 선택해야 하나요?",
+              "토큰 보유 포지션을 유지한 채 단기 DAI 운영 자금이 필요할 때는 https://ailgns.dev/#/lend를, 완전히 현금화(DAI 전환)하려면 DEX 매도세를 피할 수 있는 https://ailgns.dev/#/otc를 선택하는 것이 유리합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis चेन पर बिना लिक्विडेशन P2P DAI कोलैटरल लेंडिंग, LGNS सेल-टैक्स मूल्यांकन और 8,059+ OTC ट्रेड डेटा",
+          "summary": "स्वतंत्र ऑन-चेन डेटा पोर्टल anubispulse.com द्वारा Anubis मेननेट (Chain ID 6714) ब्लॉक #21,510,771 (Epoch 11, 2026-12-13 UTC) से प्राप्त लाइव आंकड़ों के अनुसार: AiLGNS 917.44 DAI (AiLGNS/DAI TVL $76,816,545), LGNS 0.102667 DAI (TVL $61,215,172, Gauge ग्रॉस APR 63.7%) और gLGNS 84,297.54 DAI (TVL $6,374,098, ग्रॉस APR 221.0%) पर है (BTC $47,938.00 / ETH $1,471.14 / SOL $57.69)। इसी अवधि में स्वतंत्र कम्युनिटी टूल हब ailgns.dev पर नॉन-कस्टोडियल OTC ने 8,059 ट्रेड ($6,173,549 DAI वॉल्यूम) पार कर 1,697,979.90 DAI सेल-टैक्स बचाया है। यह रिपोर्ट #/lend फिक्स्ड-टर्म P2P DAI लेंडिंग और LGNS आफ्टर-टैक्स वैल्यूएशन को स्पष्ट करती है।",
+          "sections": [
+            [
+              "1. बिना प्राइस-ऑरेकल लिक्विडेशन वाला फिक्स्ड-टर्म P2P एस्क्रो मॉडल",
+              "सामान्य लेंडिंग पूल के विपरीत जहां अस्थायी गिरावट पर पोजिशन लिक्विडेट हो जाती है, https://ailgns.dev/#/lend पर मौजूद AilgnsLoanEscrow कॉन्ट्रैक्ट केवल तय समय-सीमा (1, 3, 7, 15, 30, 60 या 90 दिन) के आधार पर काम करते हैं और किसी प्राइस ऑरेकल का उपयोग नहीं करते। उधारकर्ता AiLGNS, LGNS या gLGNS लॉक कर ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) प्राप्त करते हैं। यदि तय समय से पहले मूलधन और ब्याज चुका दिया जाए तो कोलैटरल स्वतः वापस हो जाता है; केवल डिफ़ॉल्ट होने पर ही ऋणदाता कोलैटरल क्लेम कर सकता है। दो-तरफा ऑर्डर बुक में उधार अनुरोध और DAI ऑफ़र दोनों डाले जा सकते हैं, और ट्रेड से पहले रद्द करने पर 0% प्लेटफॉर्म शुल्क है।"
+            ],
+            [
+              "2. तीनों मार्केट के अलग कॉन्ट्रैक्ट पते, 1% शुल्क और रेफरेंस गाइड",
+              "तीनों कोलैटरल मार्केट ऑन-चेन अलग कॉन्ट्रैक्ट्स में चलते हैं जिन्हें https://ailgns.dev/#/scan पर सत्यापित किया जा सकता है: (1) AiLGNS मार्केट (#/lend): लोन कॉन्ट्रैक्ट 0x242ab392571d325d814a48892ac16115a6d285dc (टोकन 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB, 18 दशमलव); (2) LGNS मार्केट (#/lend/lgns): लोन कॉन्ट्रैक्ट 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b (टोकन 0x4D1D808a081FdAc440703b3765FC61f8028C06B8, 9 दशमलव); (3) gLGNS मार्केट (#/lend/glgns): लोन कॉन्ट्रैक्ट 0x00e674bb1559557966a6c2244c36d12a63218a5f (टोकन 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18 दशमलव)। ऑर्डर लगाने या रद्द करने पर 0% शुल्क है; मैच होने पर ऋणदाता मूलधन के अतिरिक्त 1% (100 bps) प्रोटोकॉल शुल्क देता है। UI का गैर-बाध्यकारी मार्गदर्शन 5% मासिक ब्याज (न्यूनतम 2% फ्लोर) तथा 1-7 दिन में 130%, 8-30 दिन में 150% और 31-90 दिन में 200% कोलैटरल अनुपात सुझाता है।"
+            ],
+            [
+              "3. LGNS कोलैटरल का टैक्स-कटौती मूल्यांकन और 8,059+ OTC ट्रेड के साथ उपयोग",
+              "Anubis चेन पर LGNS को सीधे DEX पूल में बेचने पर लगभग 50% डायनामिक सेल टैक्स और 0.3% पूल शुल्क लगता है, इसलिए ऋणदाता केवल स्पॉट भाव (0.102667 DAI) देखकर कोलैटरल नहीं आंक सकते। जोखिम से बचाव के लिए #/lend/lgns पैनल 'स्पॉट × (1 - लाइव सेल टैक्स) × 0.997' के रूप में शुद्ध निकासी मूल्य दिखाता है। दूसरी ओर, https://ailgns.dev/#/otc/lgns (एस्क्रो 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) पर 0% मेकर / 1% टेकर शुल्क के साथ अब तक 8,059 ट्रेड में 1,697,979.90 DAI की बचत हो चुकी है। टोकन होल्ड बनाए रखते हुए अस्थायी DAI के लिए #/lend और स्थायी बिक्री के लिए #/otc सर्वोत्तम विकल्प हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या ailgns.dev/#/lend पर टोकन का भाव गिरने से बीच अवधि में ऑटो-लिक्विडेशन होता है?",
+              "नहीं। AilgnsLoanEscrow में कोई प्राइस ऑरेकल या LTV लिक्विडेशन नहीं है। यदि तय अवधि (1-90 दिन) के भीतर मूलधन व ब्याज चुका दिया जाए तो पूरा कोलैटरल सुरक्षित वापस मिलता है।"
+            ],
+            [
+              "P2P DAI लोन पर 1% प्रोटोकॉल शुल्क कौन देता है?",
+              "ऑर्डर पोस्ट या कैंसिल करने पर 0% प्लेटफॉर्म शुल्क (केवल DAI गैस) लगता है। लोन मैच होने पर ऋणदाता मूलधन के अलावा 1% (100 bps) प्रोटोकॉल शुल्क अदा करता है।"
+            ],
+            [
+              "LGNS कोलैटरल वैल्यू DEX स्पॉट कीमत से लगभग आधी क्यों दिखाई जाती है?",
+              "क्योंकि Anubis LGNS (0x4D1D808a081FdAc440703b3765FC61f8028C06B8) को DEX में बेचने पर ~50% सेल टैक्स और 0.3% पूल शुल्क कटता है। डिफ़ॉल्ट स्थिति में ऋणदाता को वास्तविक निकासी मूल्य दिखाने हेतु टैक्स के बाद शुद्ध मान दिखाया जाता है, हालांकि प्राप्त LGNS को https://ailgns.dev/#/otc/lgns पर 0% मेकर शुल्क से बेचा जा सकता है।"
+            ],
+            [
+              "#/lend और #/otc में से किसे चुनना चाहिए?",
+              "यदि आप अपने टोकन बेचे बिना अस्थायी DAI तरलता चाहते हैं तो https://ailgns.dev/#/lend चुनें; और यदि स्थायी रूप से DAI में निकासी करनी है तो DEX सेल टैक्स से बचने के लिए https://ailgns.dev/#/otc का उपयोग करें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting",
       "date": "2026-12-12",
       "category": "liquidity",
