@@ -1,59 +1,59 @@
 {
-  "updated_utc": "2026-12-14T14:46:10Z",
+  "updated_utc": "2026-12-14T16:30:20Z",
   "updated_date": "2026-12-14",
   "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
   "anubis": {
     "chain_id": 6714,
-    "block_number": 21632917,
+    "block_number": 21639163,
     "epoch": 12,
-    "ailgns_price_dai": 918.86,
-    "ailgns_dai_tvl_dai": 77456072.65,
-    "lgns_price_dai": 0.102827,
-    "glgns_price_dai": 84428.49,
+    "ailgns_price_dai": 919.73,
+    "ailgns_dai_tvl_dai": 78074341.78,
+    "lgns_price_dai": 0.102923,
+    "glgns_price_dai": 84507.92,
     "pools": {
       "lgns": {
         "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
         "symbol": "LGNS",
-        "price_dai": 0.102827,
-        "reserve_ailgns": 34947.125,
-        "reserve_token": 312289414.0,
-        "tvl_dai": 64223269.41,
-        "staked_tvl_dai": 62155197.29,
+        "price_dai": 0.102923,
+        "reserve_ailgns": 34990.9988,
+        "reserve_token": 312681472.98,
+        "tvl_dai": 64364397.53,
+        "staked_tvl_dai": 63954559.93,
         "gauge_active": true,
-        "gross_apr_pct": 61.8,
-        "carpool_442_est_apr_pct": 47.7
+        "gross_apr_pct": 58.0,
+        "carpool_442_est_apr_pct": 44.8
       },
       "glgns": {
         "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
         "symbol": "gLGNS",
-        "price_dai": 84428.49,
-        "reserve_ailgns": 3561.0545,
-        "reserve_token": 38.7561,
-        "tvl_dai": 6544245.42,
-        "staked_tvl_dai": 4552341.27,
+        "price_dai": 84507.92,
+        "reserve_ailgns": 3568.6992,
+        "reserve_token": 38.8393,
+        "tvl_dai": 6564464.68,
+        "staked_tvl_dai": 4682306.04,
         "gauge_active": true,
-        "gross_apr_pct": 215.6,
-        "carpool_442_est_apr_pct": 166.5
+        "gross_apr_pct": 238.4,
+        "carpool_442_est_apr_pct": 184.1
       }
     }
   },
   "otc_benchmark": {
-    "saved_dai": 1740006.43,
-    "trades": 8271,
-    "volume_dai": 6322576.0
+    "saved_dai": 1740671.26,
+    "trades": 8280,
+    "volume_dai": 6325358.0
   },
   "macro_crypto": {
     "BTC": {
-      "price_usd": 46762.0,
-      "change_24h_pct": -2.41
+      "price_usd": 46959.0,
+      "change_24h_pct": -1.6
     },
     "ETH": {
-      "price_usd": 1455.09,
-      "change_24h_pct": -1.83
+      "price_usd": 1455.07,
+      "change_24h_pct": -1.31
     },
     "SOL": {
-      "price_usd": 57.46,
-      "change_24h_pct": -0.13
+      "price_usd": 57.48,
+      "change_24h_pct": 0.0
     }
   }
 }
