@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
 import "./globals.css";
 import { SITE_ORIGIN } from "@/lib/i18n";
+import PulseBeacon from "@/components/PulseBeacon";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -76,7 +77,10 @@ export default function RootLayout({
         <link rel="alternate" type="text/plain" hrefLang="ko" href="/llms-ko.txt" />
         <link rel="alternate" type="text/plain" hrefLang="hi" href="/llms-hi.txt" />
       </head>
-      <body className="min-h-screen flex flex-col antialiased">{children}</body>
+      <body className="min-h-screen flex flex-col antialiased">
+        {children}
+        <PulseBeacon />
+      </body>
     </html>
   );
 }
