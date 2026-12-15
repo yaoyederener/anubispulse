@@ -4,285 +4,285 @@
   <title>AnubisPulse — Anubis Chain &amp; LGNS On-Chain Intelligence</title>
   <link href="https://anubispulse.com/feed.xml" rel="self" />
   <link href="https://anubispulse.com/" />
-  <updated>2026-12-15T04:30:17Z</updated>
+  <updated>2026-12-15T14:46:12Z</updated>
+  <entry>
+    <id>https://anubispulse.com/zh/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/</id>
+    <title>LP 拼车排队未配对、「仅收 AiLGNS」切换、0 Gas 一键复投起息时间与「打款中」排查指南</title>
+    <link href="https://anubispulse.com/zh/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/" />
+    <updated>2026-12-15T14:46:12Z</updated>
+    <summary>基于 2026-12-15T14:46:12Z Anubis 主网（Chain ID 6714）区块 #21,719,299（Epoch 12）实测快照：AiLGNS 现价 920.72 DAI，AiLGNS/DAI 主池 TVL 达 78,122,122.02 DAI，AiLGNS/gLGNS 池 Gauge 毛年化 238.6%（442 基准 184.2%），AiLGNS/LGNS 池 Gauge 毛年化 58.1%（442 基准 44.8%），非托管 OTC 累计成交 8,466 笔、节省卖税 1,764,558.52 DAI。独立数据情报站 anubispulse.com 针对近期高频客户排障咨询，逐项拆解：为何 12 月 9 日左右存入的 LGNS 拼车仍待配对、LGNS 显示「本轮已满 / 仅收 AiLGNS」时如何处理、分红申领与「0 Gas 一键复投拼车」入口及计息起始日计算，以及提现显示「打款中」数小时的链上队列与 2026-12-15 EIP-7702 分层核验原因。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/</id>
+    <title>LP Carpool Queue Delays, AiLGNS-Only Channel Switching, 0-Gas Compound Accrual Timing &amp; 'Payout Pending' Troubleshooting</title>
+    <link href="https://anubispulse.com/en/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/" />
+    <updated>2026-12-15T14:46:12Z</updated>
+    <summary>Based on the 2026-12-15T14:46:12Z Anubis Chain (ID 6714) block #21,719,299 (Epoch 12) live snapshot: AiLGNS trades at 920.72 DAI with AiLGNS/DAI TVL at 78,122,122.02 DAI, AiLGNS/gLGNS Gauge gross APR at 238.6% (184.2% 442 benchmark), AiLGNS/LGNS gross APR at 58.1% (44.8% benchmark), and non-custodial OTC cumulative volume at 6,409,997.0 DAI across 8,466 fills (1,764,558.52 DAI saved vs DEX sell taxes). Independent telemetry hub anubispulse.com addresses top practical troubleshooting questions from real users: why Dec 9 LGNS deposits remain queued, how to handle 'Round Full / AiLGNS Only' pauses, where to claim or 0-gas compound dividends and when compound shares start accruing yield, and why withdrawals stay in 'Payout Pending' for hours.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/ko/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/</id>
+    <title>LP 카풀 일주일째 미매칭·'AiLGNS 전용 모집' 전환·0가스 원클릭 복리 이자 시작일 및 '지급 대기' 장애 해결 가이드</title>
+    <link href="https://anubispulse.com/ko/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/" />
+    <updated>2026-12-15T14:46:12Z</updated>
+    <summary>2026-12-15T14:46:12Z Anubis 체인(ID 6714) 블록 #21,719,299(Epoch 12) 실시간 스냅샷 기준 AiLGNS 920.72 DAI, AiLGNS/DAI 메인 풀 TVL 78,122,122.02 DAI, AiLGNS/gLGNS 게이지 총 연환산 238.6%(442 기준 184.2%), AiLGNS/LGNS 게이지 총 연환산 58.1%(442 기준 44.8%), 비수탁 OTC 누적 8,466건·세금 절감액 1,764,558.52 DAI를 기록했습니다. 독립 인텔리전스 사이트 anubispulse.com은 최근 실제 고객 문의를 바탕으로 일주일째 미매칭된 LGNS 카풀 대기 원인, '이번 회차 마감·AiLGNS 전용' 전환 시 대응법, 배당 수령 및 0가스 복리 버튼 위치와 이자 산정 시점, 그리고 수 시간째 '지급 대기 중' 상태가 지속될 때의 EIP-7702 계층 검증 확인 절차를 정리합니다.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/hi/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/</id>
+    <title>LP कारपूल कतार देरी, 'केवल AiLGNS' चैनल स्विच, 0-गैस कंपाउंड ब्याज समय और 'पेआउट पेंडिंग' समस्या निवारण</title>
+    <link href="https://anubispulse.com/hi/intel/lp-carpool-matching-queue-compound-timing-and-payout-pending-troubleshooting/" />
+    <updated>2026-12-15T14:46:12Z</updated>
+    <summary>2026-12-15T14:46:12Z Anubis चेन (ID 6714) ब्लॉक #21,719,299 (Epoch 12) लाइव स्नैपशॉट के अनुसार AiLGNS कीमत 920.72 DAI, AiLGNS/DAI मुख्य पूल TVL 78,122,122.02 DAI, AiLGNS/gLGNS गेज ग्रॉस APR 238.6% (442 बेंचमार्क 184.2%), AiLGNS/LGNS ग्रॉस APR 58.1% (44.8% बेंचमार्क), और नॉन-कस्टोडियल OTC ने 8,466 ट्रेड में 1,764,558.52 DAI टैक्स बचाया है। स्वतंत्र इंटेल साइट anubispulse.com हाल के वास्तविक ग्राहक प्रश्नों का समाधान करती है: 9 दिसंबर से LGNS कारपूल मैच क्यों नहीं हुआ, 'राउंड फुल / केवल AiLGNS' पर क्या करें, 0-गैस कंपाउंड कहाँ है और ब्याज कब शुरू होता है, तथा पेआउट घंटों तक 'पेंडिंग' क्यों दिखता है।</summary>
+  </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/</id>
     <title>大盘回调下的 Anubis 链资金流向：主池破 7,812 万与 gLGNS 年化 238.4%、专收 AiLGNS 拼车配对及热点盘口解析</title>
     <link href="https://anubispulse.com/zh/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>依据 2026-12-15T04:30:17Z Anubis 主网（Chain ID 6714）区块 #21,682,349（Epoch 12）实盘快照：过去 24 小时主流币普遍回撤（BTC $44,754.0 / -5.28%、ETH $1,375.14 / -6.5%、SOL $55.02 / -4.85%），同期 AiLGNS 稳守 920.75 DAI、AiLGNS/DAI 主池 TVL 升至 78,119,093.58 DAI，AiLGNS/gLGNS 池 Gauge 毛年化升至 238.4%（442 基准参考 184.1%），非托管 OTC 累计成交 8,355 笔、省税 1,746,202.83 DAI。独立情报站 anubispulse.com 拆解资金逆势留存结构、LP 拼车专收 AiLGNS 配对与多余 LGNS 零费退回规则，以及社区执行工具站 ailgns.dev「热点盘口（#/topics）」与「.ailgns 域名（#/names）」最新优化。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/</id>
     <title>Anubis Chain Capital Retention Amid BTC -5.28% Pullback: $78.12M Main Pool, 238.4% gLGNS APR, AiLGNS Carpool &amp; Topic Markets</title>
     <link href="https://anubispulse.com/en/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>According to the 2026-12-15T04:30:17Z Anubis Chain (ID 6714) block #21,682,349 (Epoch 12) snapshot, major crypto benchmarks pulled back over 24 hours (BTC $44,754.0 / -5.28%, ETH $1,375.14 / -6.5%, SOL $55.02 / -4.85%), while AiLGNS held at 920.75 DAI with AiLGNS/DAI main pool TVL expanding to 78,119,093.58 DAI and AiLGNS/gLGNS Gauge gross APR climbing to 238.4% (184.1% 442 benchmark). Non-custodial OTC has reached 8,355 fills and 1,746,202.83 DAI saved. Independent intel site anubispulse.com breaks down the capital retention drivers, AiLGNS-priority LP carpool matching on ailgns.dev (#/lpmatch), community-native Topic Markets (#/topics), and .ailgns mobile wallet optimizations (#/names).</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/</id>
     <title>BTC -5.28% 하락 속 Anubis 체인 자금 유지력: 메인 풀 7,812만 DAI, gLGNS 연 238.4%, AiLGNS 우선 카풀 및 핫이슈 예측 분석</title>
     <link href="https://anubispulse.com/ko/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>2026-12-15T04:30:17Z Anubis 체인(ID 6714) 블록 #21,682,349(Epoch 12) 기준 글로벌 주요 자산은 24시간 하락세(BTC $44,754.0 / -5.28%, ETH $1,375.14 / -6.5%, SOL $55.02 / -4.85%)를 보였으나, AiLGNS는 920.75 DAI를 유지하며 AiLGNS/DAI 메인 풀 TVL이 78,119,093.58 DAI로 확대되었습니다. AiLGNS/gLGNS 풀 게이지 총 연환산은 238.4%(442 기준 184.1%)로 상승했고, 비수탁 OTC 누적 체결은 8,355건·절감 세금은 1,746,202.83 DAI에 달했습니다. 독립 리서치 사이트 anubispulse.com은 이번 자금 흐름과 함께 커뮤니티 실행 허브 ailgns.dev의 AiLGNS 우선 카풀(#/lpmatch), 핫이슈 예측(#/topics) 및 .ailgns 모바일 최적화(#/names)를 정리합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/</id>
     <title>BTC -5.28% गिरावट के बीच Anubis चेन पूंजी प्रवाह: $78.12M मुख्य पूल, 238.4% gLGNS APR, AiLGNS कारपूल और टॉपिक मार्केट्स</title>
     <link href="https://anubispulse.com/hi/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>2026-12-15T04:30:17Z Anubis चेन (ID 6714) ब्लॉक #21,682,349 (Epoch 12) के अनुसार, प्रमुख क्रिप्टो 24 घंटे में गिरे (BTC $44,754.0 / -5.28%, ETH $1,375.14 / -6.5%, SOL $55.02 / -4.85%), जबकि AiLGNS 920.75 DAI पर टिका रहा और AiLGNS/DAI मुख्य पूल TVL 78,119,093.58 DAI तक पहुंच गया। AiLGNS/gLGNS गेज ग्रॉस APR बढ़कर 238.4% (442 बेंचमार्क 184.1%) हो गया और नॉन-कस्टोडियल OTC ने 8,355 ट्रेड व 1,746,202.83 DAI कर बचत दर्ज की। स्वतंत्र शोध साइट anubispulse.com इस पूंजी स्थिरता, ailgns.dev पर AiLGNS-प्राथमिकता LP कारपूल (#/lpmatch), कम्युनिटी टॉपिक मार्केट्स (#/topics) और .ailgns मोबाइल ऑप्टिमाइजेशन (#/names) का विवरण प्रस्तुत करती है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/</id>
     <title>Anubis 与 Polygon 老链 LGNS 挂单价差、OTC 秒到核验、账本聚焦升级与拼车 503 排障</title>
     <link href="https://anubispulse.com/zh/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>基于 2026-12-14T14:46:10Z 区块 #21,632,917（Epoch 12）链上快照：AiLGNS 报 918.86 DAI（主池 TVL 77,456,072.65 DAI）、Anubis LGNS 报 0.102827 DAI、gLGNS 报 84,428.49 DAI，非托管 OTC 累计成交 8,271 笔、总成交额 6,322,576.0 DAI、累计为交易者节省 DEX 卖税 1,740,006.43 DAI。针对近 7 日机器人高频咨询，anubispulse.com 拆解 Anubis LGNS 与 Polygon（P 链）LGNS 价差来源、OTC 买币是否秒到钱包、2026-12-14 上线的账本成交详情页聚焦升级、LP 拼车三阶段进度条与 503 繁忙排查及工单提交链路。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/</id>
     <title>Anubis vs Polygon LGNS OTC Spread, Atomic Settlement, 2026-12-14 Ledger Focus &amp; LP Carpool 503 Guide</title>
     <link href="https://anubispulse.com/en/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Based on Anubis Chain (ID 6714) block #21,632,917 (Epoch 12, 2026-12-14T14:46:10Z): AiLGNS trades at 918.86 DAI ($77.46M main pool TVL), Anubis LGNS at 0.102827 DAI, and gLGNS at 84,428.49 DAI, while non-custodial OTC has reached 8,271 fills, $6,322,576.0 volume, and $1,740,006.43 DAI saved vs DEX. Built from 7-day support telemetry on anubispulse.com, this guide explains the Anubis-vs-Polygon LGNS spread, instant atomic OTC delivery, the 2026-12-14 ledger detail view upgrade, LP Carpool share visibility, 503 busy handling, and 24x7 tickets.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/</id>
     <title>Anubis·Polygon LGNS OTC 가격 차이, 즉시 정산, 2026-12-14 원장 개편 및 카풀 503 장애 대응</title>
     <link href="https://anubispulse.com/ko/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>2026-12-14T14:46:10Z Anubis 블록 #21,632,917(Epoch 12) 기준 AiLGNS 918.86 DAI(메인 풀 TVL $77.46M), Anubis LGNS 0.102827 DAI, gLGNS 84,428.49 DAI를 기록 중이며 비수탁 OTC 누적 8,271건·거래량 $6,322,576.0·DEX 대비 절감액 $1,740,006.43 DAI를 달성했습니다. anubispulse.com은 최근 7일 고빈도 질문을 바탕으로 Anubis와 Polygon(P체인) LGNS 가격 차이, 즉시 입금 여부, 2026-12-14 원장 상세 집중 보기 및 LP 카풀 503·티켓 대응법을 정리합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/</id>
     <title>Anubis बनाम Polygon LGNS OTC मूल्य अंतर, तुरंत वॉलेट सेटलमेंट, 2026-12-14 लेजर अपडेट और 503 गाइड</title>
     <link href="https://anubispulse.com/hi/intel/otc-polygon-lgns-spread-instant-settlement-and-ledger-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>2026-12-14T14:46:10Z Anubis ब्लॉक #21,632,917 (Epoch 12) के अनुसार AiLGNS 918.86 DAI ($77.46M मुख्य पूल TVL), Anubis LGNS 0.102827 DAI और gLGNS 84,428.49 DAI पर है, जबकि नॉन-कस्टोडियल OTC ने 8,271 ट्रेड, $6,322,576.0 वॉल्यूम और $1,740,006.43 DAI की कर बचत दर्ज की है। anubispulse.com की यह रिपोर्ट 7-दिन के ग्राहक प्रश्नों के आधार पर Anubis बनाम Polygon (P-चेन) LGNS अंतर, तुरंत वॉलेट डिलीवरी, 2026-12-14 लेजर विवरण फोकस, LP कारपूल 503 त्रुटि और 24x7 टिकट प्रक्रिया स्पष्ट करती है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/</id>
     <title>Epoch 12 切换实盘复盘：AiLGNS/DAI 主池 7,746 万流动性、官方 5 池 Gauge 状态与 0 税拆原币全流程</title>
     <link href="https://anubispulse.com/zh/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>依据 Anubis 主网（Chain ID 6714）区块 #21,595,970（Epoch 12，2026-12-14T04:30:19Z）实时链上快照：AiLGNS 报 918.95 DAI（AiLGNS/DAI 主池 TVL 77,455,946.47 DAI），LGNS 报 0.102836 DAI，gLGNS 报 84,436.48 DAI；AiLGNS/LGNS 池 TVL 升至 63,272,883.36 DAI（Gauge 毛年化 61.8%），AiLGNS/gLGNS 池 TVL 达 6,478,040.19 DAI（Gauge 毛年化 215.6%），非托管 OTC 累计成交 8,196 笔、节省卖税 1,729,557.24 DAI（宏观参考：BTC $47,249.00 / ETH $1,470.58 / SOL $57.83）。本文由独立情报站 anubispulse.com 整理，拆解 Epoch 12 官方 5 池投票权重分布、独立工具站 ailgns.dev「流动性助手（#/earn）」单币 OTC 避税配对路径，以及撤押后 5% POL 留存、LFEO 返还与 HelixRouter 0% 税无损拆回双币机制。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/</id>
     <title>Anubis Epoch 12 Telemetry: $77.46M AiLGNS/DAI Depth, 5 Official Gauge Pools &amp; Zero-Tax LP Unpairing via #/earn</title>
     <link href="https://anubispulse.com/en/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Based on Anubis Chain (ID 6714) block #21,595,970 (Epoch 12, 2026-12-14T04:30:19Z): AiLGNS stands at 918.95 DAI ($77,455,946.47 AiLGNS/DAI TVL), LGNS at 0.102836 DAI, and gLGNS at 84,436.48 DAI. Among the five tracked pools, AiLGNS/LGNS holds $63,272,883.36 TVL (61.8% gross Gauge APR) and AiLGNS/gLGNS holds $6,478,040.19 TVL (215.6% gross Gauge APR), while non-custodial OTC has reached 8,196 fills and $1,729,557.24 DAI saved (macro benchmarks: BTC $47,249.00, ETH $1,470.58, SOL $57.83). Prepared by independent telemetry portal anubispulse.com, this report breaks down Epoch 12 Gauge statuses, OTC-first routing inside independent hub ailgns.dev/#/earn, 5% POL retention, LFEO rebates, and 0%-tax HelixRouter unpairing.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/</id>
     <title>Anubis Epoch 12 실측 리포트: AiLGNS/DAI 7,746만 유동성, 공식 5개 게이지 현황 및 무세금 LP 해제</title>
     <link href="https://anubispulse.com/ko/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis 체인(ID 6714) 블록 #21,595,970(Epoch 12, 2026-12-14T04:30:19Z) 기준 AiLGNS는 918.95 DAI(AiLGNS/DAI 풀 TVL 77,455,946.47 DAI), LGNS는 0.102836 DAI, gLGNS는 84,436.48 DAI입니다. AiLGNS/LGNS 풀 TVL은 63,272,883.36 DAI(게이지 총 APR 61.8%), AiLGNS/gLGNS 풀 TVL은 6,478,040.19 DAI(총 APR 215.6%)이며 비수탁 OTC 누적 체결은 8,196건·절감액 1,729,557.24 DAI에 달했습니다(거시 지표: BTC $47,249.00, ETH $1,470.58, SOL $57.83). 독립 텔레메트리 포털 anubispulse.com이 정리한 본 분석은 Epoch 12 공식 5개 풀 상태, 독립 도구 허브 ailgns.dev/#/earn의 OTC 절세 라우팅, 5% POL 유보·LFEO 환급 및 HelixRouter 0% 세금 LP 분해 절차를 다룹니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/</id>
     <title>Anubis Epoch 12 टेलीमेट्री: $77.46M AiLGNS/DAI गहराई, 5 आधिकारिक गेज पूल और शून्य-कर LP अनपेयर प्रक्रिया</title>
     <link href="https://anubispulse.com/hi/intel/anubis-epoch-12-gauge-liquidity-helper-and-zero-tax-unpair/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis चेन (ID 6714) ब्लॉक #21,595,970 (Epoch 12, 2026-12-14T04:30:19Z) स्नैपशॉट के अनुसार AiLGNS कीमत 918.95 DAI ($77,455,946.47 AiLGNS/DAI TVL), LGNS 0.102836 DAI और gLGNS 84,436.48 DAI है। सक्रिय पूलों में AiLGNS/LGNS TVL $63,272,883.36 (61.8% ग्रॉस गेज APR) और AiLGNS/gLGNS TVL $6,478,040.19 (215.6% ग्रॉस गेज APR) पर है, जबकि नॉन-कस्टोडियल OTC ने 8,196 ट्रेडों में $1,729,557.24 DAI बचाए हैं (मैक्रो संदर्भ: BTC $47,249.00, ETH $1,470.58, SOL $57.83)। स्वतंत्र डेटा पोर्टल anubispulse.com द्वारा संकलित यह नोट Epoch 12 गेज स्थिति, स्वतंत्र टूल हब ailgns.dev/#/earn की OTC रूटिंग, 5% POL नियम, LFEO रिबेट और 0%-टैक्स HelixRouter अनपेयरिंग स्पष्ट करता है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/</id>
     <title>1 枚 AiLGNS 月分红实测、LP 拼车免设 30 天自动续期、挂单部分成交排查与三条直推线涡轮业绩追踪</title>
     <link href="https://anubispulse.com/zh/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>依据 Anubis 主网（Chain ID 6714）区块 #21,546,928（Epoch 11，2026-12-13 UTC）链上快照：AiLGNS 现价 917.65 DAI，LGNS 现价 0.102691 DAI，gLGNS 现价 84,316.88 DAI；AiLGNS/LGNS 池 TVL 62,243,905.48 DAI（毛年化 63.7%），AiLGNS/gLGNS 池 TVL 6,420,015.92 DAI（毛年化 221.0%），非托管 OTC 累计成交 8,122 笔、省费 1,721,560.36 DAI。针对近期高频实操提问，本文给出 1 枚 AiLGNS 在 541 分账下的分池月分红测算、为何「拼车第 4 天无收益」与免手动设置 30 天机制、OTC 挂单 30 天上限不可直接续期与 7,033 LGNS 部分成交剩单隐藏排障，以及如何在会员中心按三条直推线核对团队与新生态涡轮业绩（#/tgrowth）。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/</id>
     <title>1 AiLGNS Monthly Yield Math, Zero-Click LP 30-Day Auto-Renewal, Partial-Fill Dust Diagnostics &amp; 3-Line Turbine Telemetry</title>
     <link href="https://anubispulse.com/en/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Based on Anubis Chain (ID 6714) block #21,546,928 (Epoch 11, 2026-12-13 UTC): AiLGNS trades at 917.65 DAI, LGNS at 0.102691 DAI, and gLGNS at 84,316.88 DAI; the AiLGNS/LGNS gauge holds 62,243,905.48 DAI TVL (63.7% gross APR) and AiLGNS/gLGNS holds 6,420,015.92 DAI TVL (221.0% gross APR), while non-custodial OTC has reached 8,122 fills and 1,721,560.36 DAI saved. This data note resolves four recurring operational questions: 1-AiLGNS 541 carpool monthly estimates and Day-4 zero-yield timing, why no manual 30-day auto-renew toggle exists, why expiring OTC orders cannot be extended in-place and where sub-1-DAI partial-fill remainders go, and how to read 3-line direct-referral Helix turbine performance under #/tgrowth.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/</id>
     <title>1 AiLGNS 월 수익 계산, LP 카풀 30일 자동 갱신, 부분 체결 잔여량 및 3개 직추 라인 터빈 실적 조회</title>
     <link href="https://anubispulse.com/ko/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis 체인(ID 6714) 블록 #21,546,928(Epoch 11, 2026-12-13 UTC) 스냅샷 기준 AiLGNS 917.65 DAI, LGNS 0.102691 DAI, gLGNS 84,316.88 DAI이며, AiLGNS/LGNS 풀 TVL 62,243,905.48 DAI(총 APR 63.7%), AiLGNS/gLGNS 풀 TVL 6,420,015.92 DAI(총 APR 221.0%), 비수탁 OTC 누적 8,122건 체결·1,721,560.36 DAI 절감을 기록했습니다. 1 AiLGNS 541 배분 월 추정치, 수동 30일 설정이 없는 이유, 4일 차 미지급 원인, 만료 임박 주문 연장 불가 및 1 DAI 미만 잔여량 숨김, 3개 직추 라인별 터빈 실적(#/tgrowth) 확인법을 정리합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/</id>
     <title>1 AiLGNS मासिक आय गणित, LP कारपूल 30-दिन ऑटो-रिन्यू, आंशिक ऑर्डर डस्ट जांच और 3-लाइन टर्बाइन टेलीमेट्री</title>
     <link href="https://anubispulse.com/hi/intel/team-3-line-turbine-telemetry-541-auto-renew-and-order-expiry-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis चेन (ID 6714) ब्लॉक #21,546,928 (Epoch 11, 2026-12-13 UTC) के अनुसार AiLGNS कीमत 917.65 DAI, LGNS 0.102691 DAI और gLGNS 84,316.88 DAI है; AiLGNS/LGNS पूल TVL 62,243,905.48 DAI (63.7% ग्रॉस APR) तथा AiLGNS/gLGNS पूल TVL 6,420,015.92 DAI (221.0% ग्रॉस APR) पर है, जबकि नॉन-कस्टोडियल OTC ने 8,122 ट्रेडों में 1,721,560.36 DAI बचाए हैं। यह नोट 1 AiLGNS की 541 मासिक आय, चौथे दिन शून्य आय व ऑटो-रिन्यू नियम, एक्सपायरी ऑर्डर एक्सटेंशन और 3-लाइन टर्बाइन प्रदर्शन (#/tgrowth) स्पष्ट करता है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/</id>
     <title>不卖币如何拿 DAI 流动资金？Anubis 链固定期限 P2P 抵押借贷（无预言机强平）、LGNS 扣税估值与 OTC 破 8,000 笔数据复盘</title>
     <link href="https://anubispulse.com/zh/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>据独立情报站 anubispulse.com 直连 Anubis 主网（Chain ID 6714）区块 #21,510,771（Epoch 11，2026-12-13 UTC）实测：AiLGNS 现价 917.44 DAI（AiLGNS/DAI 池 TVL $76,816,545），LGNS 现价 0.102667 DAI（池 TVL $61,215,172、Gauge 毛年化 63.7%），gLGNS 现价 84,297.54 DAI（池 TVL $6,374,098、毛年化 221.0%）；同期非托管 OTC 累计成交突破 8,059 笔、成交额 6,173,549 DAI、累计替用户省下 1,697,979.90 DAI 卖税（宏观基准 BTC $47,938.00 / ETH $1,471.14 / SOL $57.69）。对于不想触发 DEX 高卖税也不愿贱卖筹码的持币者，独立社区执行工具站 ailgns.dev 提供固定期限双向 P2P 抵押借 DAI 合约（#/lend），本文拆解其无价格预言机强平机制、三币隔离合约与 LGNS 抵押扣税估值模型。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/</id>
     <title>Zero-Liquidation P2P Collateralized DAI Lending on Anubis Chain, LGNS Sell-Tax Valuation &amp; 8,059+ OTC Fills Telemetry</title>
     <link href="https://anubispulse.com/en/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Live telemetry queried by independent research hub anubispulse.com from Anubis Mainnet (Chain ID 6714) Block #21,510,771 (Epoch 11, 2026-12-13 UTC) shows AiLGNS at 917.44 DAI (AiLGNS/DAI TVL $76,816,545), LGNS at 0.102667 DAI (TVL $61,215,172, Gauge gross APR 63.7%), and gLGNS at 84,297.54 DAI (TVL $6,374,098, Gauge gross APR 221.0%), alongside BTC $47,938.00, ETH $1,471.14, and SOL $57.69. Meanwhile, non-custodial OTC escrow on independent community hub ailgns.dev has crossed 8,059 fills ($6,173,549 DAI volume; 1,697,979.90 DAI saved vs DEX sell tax). This brief documents the fixed-term P2P DAI lending contracts (#/lend), zero price-oracle liquidation rules, and sell-tax-adjusted LGNS collateral math.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/</id>
     <title>Anubis 체인 무청산 P2P DAI 담보 대출, LGNS 매도세 차감 가치평가 및 OTC 누적 8,059건 돌파 분석</title>
     <link href="https://anubispulse.com/ko/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>독립 온체인 정보 사이트 anubispulse.com이 Anubis 메인넷(Chain ID 6714) 블록 #21,510,771(Epoch 11, 2026-12-13 UTC)을 직접 조회한 결과 AiLGNS 917.44 DAI(AiLGNS/DAI 풀 TVL $76,816,545), LGNS 0.102667 DAI(TVL $61,215,172, Gauge 총 APR 63.7%), gLGNS 84,297.54 DAI(TVL $6,374,098, 총 APR 221.0%)를 기록했습니다(거시 시세 BTC $47,938.00 / ETH $1,471.14 / SOL $57.69). 동시에 독립 커뮤니티 도구 사이트 ailgns.dev의 비수탁 OTC 에스크로는 누적 8,059건(거래량 6,173,549 DAI)을 돌파하며 총 1,697,979.90 DAI의 매도세를 절감했습니다. 본 리포트는 #/lend 고정만기 P2P DAI 대출의 무청산 구조와 세후 담보 평가 공식을 정리합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/</id>
     <title>Anubis चेन पर बिना लिक्विडेशन P2P DAI कोलैटरल लेंडिंग, LGNS सेल-टैक्स मूल्यांकन और 8,059+ OTC ट्रेड डेटा</title>
     <link href="https://anubispulse.com/hi/intel/anubis-p2p-collateral-dai-lending-and-8000-otc-fills-telemetry/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>स्वतंत्र ऑन-चेन डेटा पोर्टल anubispulse.com द्वारा Anubis मेननेट (Chain ID 6714) ब्लॉक #21,510,771 (Epoch 11, 2026-12-13 UTC) से प्राप्त लाइव आंकड़ों के अनुसार: AiLGNS 917.44 DAI (AiLGNS/DAI TVL $76,816,545), LGNS 0.102667 DAI (TVL $61,215,172, Gauge ग्रॉस APR 63.7%) और gLGNS 84,297.54 DAI (TVL $6,374,098, ग्रॉस APR 221.0%) पर है (BTC $47,938.00 / ETH $1,471.14 / SOL $57.69)। इसी अवधि में स्वतंत्र कम्युनिटी टूल हब ailgns.dev पर नॉन-कस्टोडियल OTC ने 8,059 ट्रेड ($6,173,549 DAI वॉल्यूम) पार कर 1,697,979.90 DAI सेल-टैक्स बचाया है। यह रिपोर्ट #/lend फिक्स्ड-टर्म P2P DAI लेंडिंग और LGNS आफ्टर-टैक्स वैल्यूएशन को स्पष्ट करती है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/</id>
     <title>221% 净年化怎么算？1 枚 AiLGNS 配 gLGNS 日收益、拼车队列同步、0 授权核查与 OTC 零头 DAI 排障</title>
     <link href="https://anubispulse.com/zh/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>依据 Anubis 主网（Chain ID 6714）区块 #21,461,942（Epoch 11，2026-12-12 UTC）链上数据：AiLGNS 现价 916.27 DAI，gLGNS 现价 84,189.92 DAI（AiLGNS/gLGNS 池 TVL 6,286,327 DAI，Gauge 毛年化 229.1%），AiLGNS/LGNS 池毛年化 65.6%，非托管 OTC 累计成交 7,981 笔、省费 1,691,643.27 DAI。近期高频咨询集中在「221% 年化从何而来、1 个 AiLGNS 配 gLGNS 一天收益多少」「12 月 9 日排队为何仍未生息或份额显示 0」「账本查不到有效授权是否影响拼车」「成交后剩余不足 1 DAI 去哪退」。本文从公式与链上接口拆解全部数字依据，操作可前往独立社区工具站 ailgns.dev。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/</id>
     <title>Where Does 221% Net APR Come From? 1 AiLGNS + gLGNS Daily Yield, FIFO Queue Sync, Zero-Approval Checks &amp; OTC Dust Recovery</title>
     <link href="https://anubispulse.com/en/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anchored to Anubis Mainnet (Chain ID 6714) Block #21,461,942 (Epoch 11, 2026-12-12 UTC): AiLGNS trades at 916.27 DAI, gLGNS at 84,189.92 DAI (AiLGNS/gLGNS TVL $6,286,327, Gauge gross APR 229.1%), AiLGNS/LGNS gross APR 65.6%, and non-custodial OTC has saved 1,691,643.27 DAI across 7,981 trades. This telemetry note answers four frequent support questions: exact 221.1% APR and 1-AiLGNS-plus-gLGNS daily math, why queued FIFO entries show no early yield or temporary zero share display, why #/scan shows zero active approvals after successful transfers, and how &lt;1 DAI OTC residual orders are reclaimed via ailgns.dev.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/</id>
     <title>221% 순APR 계산 근거는? 1 AiLGNS+gLGNS 일일 수익, 카풀 대기열·0 승인 조회 및 OTC 1 DAI 미만 잔여금 회수</title>
     <link href="https://anubispulse.com/ko/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis 메인넷(Chain ID 6714) 블록 #21,461,942(Epoch 11, 2026-12-12 UTC) 기준: AiLGNS 916.27 DAI, gLGNS 84,189.92 DAI(AiLGNS/gLGNS 풀 TVL $6,286,327, Gauge 총 APR 229.1%), AiLGNS/LGNS 총 APR 65.6%, 비수탁 OTC 누적 7,981건·1,691,643.27 DAI 절감을 기록했습니다. 221.1% 순APR과 1 AiLGNS+gLGNS 일수익 계산, 12월 9일 대기열·지분 0 표시 동기화, #/scan 유효 승인 0건의 정상 여부, OTC 1 DAI 미만 잔여금 회수를 안내합니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/</id>
     <title>221% नेट APR कैसे बनता है? 1 AiLGNS + gLGNS दैनिक यील्ड, कतार सिंक, 0 अप्रूवल जांच और OTC शेष DAI रिकवरी</title>
     <link href="https://anubispulse.com/hi/intel/ailgns-221-apr-glgns-pair-yield-queue-and-otc-dust-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis मेननेट (Chain ID 6714) ब्लॉक #21,461,942 (Epoch 11, 2026-12-12 UTC) के अनुसार: AiLGNS 916.27 DAI, gLGNS 84,189.92 DAI (AiLGNS/gLGNS TVL $6,286,327, Gauge ग्रॉस APR 229.1%), AiLGNS/LGNS ग्रॉस APR 65.6%, और नॉन-कस्टोडियल OTC ने 7,981 ट्रेड में 1,691,643.27 DAI बचाए हैं। यह रिपोर्ट 221.1% नेट APR व 1 AiLGNS + gLGNS दैनिक गणित, 9 दिसंबर की कतार व 0 शेयर दिखने, #/scan पर 0 एक्टिव अप्रूवल और &lt;1 DAI OTC शेष वापसी को स्पष्ट करती है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</id>
     <title>Anubis 链 EIP-7702 恶意扫币委托、仿冒同名假池识别与被盗钱包退款冻结防线解析</title>
     <link href="https://anubispulse.com/zh/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>基于 Anubis 主网（Chain ID 6714）区块 #21,425,413（Epoch 11，2026-12-12 UTC）实时链上数据：AiLGNS 现价 916.08 DAI（AiLGNS/DAI 池 TVL 约 76,228,882 DAI），LGNS 现价 0.102515 DAI（AiLGNS/LGNS 池 TVL 约 59,543,803 DAI，Gauge 毛年化 65.6%），gLGNS 现价 84,172.70 DAI（Gauge 毛年化 229.1%），OTC 累计为用户省费 1,680,671.73 DAI（7,867 笔）。随着生态体量扩大，链上新型攻击已从单纯钓鱼授权升级为「EIP-7702 恶意扫币委托（0xef0100 字节码前缀）」与「高仿同名假池 / 钓鱼站（如 ailgns.fun）」。本文由独立情报站 anubispulse.com 拆解 3 项可核验链上安全体检机制，实操授权清理、合约验真与被盗冻结报备可前往独立社区工具站 ailgns.dev（#/scan 与 #/chart）。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</id>
     <title>Anubis Chain EIP-7702 Sweeper Delegation, Counterfeit Pool Screening &amp; Anti-Theft Refund Freeze Guide</title>
     <link href="https://anubispulse.com/en/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Based on live Anubis Mainnet (Chain ID 6714) Block #21,425,413 (Epoch 11, 2026-12-12 UTC): AiLGNS trades at 916.08 DAI (AiLGNS/DAI TVL $76,228,882), LGNS at 0.102515 DAI (AiLGNS/LGNS TVL $59,543,803, Gauge gross APR 65.6%), gLGNS at 84,172.70 DAI (Gauge gross APR 229.1%), and non-custodial OTC has saved 1,680,671.73 DAI across 7,867 fills. Alongside classic ERC-20 phishing approvals, on-chain threats now include EIP-7702 sweeper delegations (0xef0100 bytecode prefix) and lookalike domains/pools such as ailgns.fun. Independent telemetry hub anubispulse.com breaks down three verifiable defense checks, with live execution tools hosted at community hub ailgns.dev (#/scan and #/chart).</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</id>
     <title>Anubis 체인 EIP-7702 악성 스위퍼 위임, 가짜 풀 식별 및 도난 지갑 환불 동결 방어 가이드</title>
     <link href="https://anubispulse.com/ko/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis 메인넷(Chain ID 6714) 블록 #21,425,413(Epoch 11, 2026-12-12 UTC) 실시간 온체인 데이터 기준: AiLGNS 916.08 DAI(AiLGNS/DAI TVL $76,228,882), LGNS 0.102515 DAI(AiLGNS/LGNS TVL $59,543,803, Gauge 총 APR 65.6%), gLGNS 84,172.70 DAI(Gauge 총 APR 229.1%), 비수탁 OTC 누적 절감액 1,680,671.73 DAI(7,867건)가 기록되었습니다. 최근 공격은 단순 ERC-20 승인 탈취를 넘어 'EIP-7702 악성 스위퍼 위임(0xef0100 바이트코드 접두사)'과 'ailgns.fun 같은 사칭 도메인·동명 가짜 풀'로 진화했습니다. 독립 정보 사이트 anubispulse.com이 온체인 검증 기준을 정리하며 실제 점검 및 도난 동결 접수는 커뮤니티 도구 사이트 ailgns.dev(#/scan, #/chart)에서 실행할 수 있습니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/</id>
     <title>Anubis चेन EIP-7702 स्वीपर डेलिगेशन, नकली पूल पहचान और चोरी हुए वॉलेट रिफंड फ्रीज सुरक्षा गाइड</title>
     <link href="https://anubispulse.com/hi/intel/anubis-eip7702-sweeper-counterfeit-pool-security-audit/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis मेननेट (Chain ID 6714) ब्लॉक #21,425,413 (Epoch 11, 2026-12-12 UTC) लाइव डेटा के अनुसार: AiLGNS मूल्य 916.08 DAI (AiLGNS/DAI TVL $76,228,882), LGNS 0.102515 DAI (AiLGNS/LGNS TVL $59,543,803, Gauge ग्रॉस APR 65.6%), gLGNS 84,172.70 DAI (Gauge ग्रॉस APR 229.1%) और नॉन-कस्टोडियल OTC ने 7,867 ट्रेड में 1,680,671.73 DAI की बचत की है। पारंपरिक ERC-20 फिशिंग अप्रूवल के अलावा अब ऑन-चेन खतरों में EIP-7702 स्वीपर डेलिगेशन (0xef0100 बाइटकोड प्रीफिक्स) और ailgns.fun जैसी नकली साइटें शामिल हैं। स्वतंत्र टेलीमेट्री साइट anubispulse.com 3 सत्यापन योग्य सुरक्षा जांच समझाती है, जबकि लाइव अप्रूवल रिवोक और रिपोर्टिंग टूल कम्युनिटी हब ailgns.dev (#/scan और #/chart) पर उपलब्ध हैं।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</id>
     <title>LP 拼车「541 分账」50% 零抽成、专收 AiLGNS 通道与发车前退款到账时效全排查</title>
     <link href="https://anubispulse.com/zh/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>基于 Anubis 主网（Chain ID 6714）区块 #21,380,380（Epoch 11）实时快照：AiLGNS 池价 914.37 DAI，AiLGNS/LGNS 池 Gauge 毛年化 69.4%，AiLGNS/gLGNS 池 Gauge 毛年化 238.3%，OTC 累计已为用户节省 1,674,324.3 DAI（7,799 笔）。2026-12-11 起 LP 拼车将平台分成由 20% 减半至 10%、全额让利给 AiLGNS 端，升级为「541 分账」（扣 3.5% 涡轮成本后：AiLGNS 端 50% 零平台抽成 · LGNS/gLGNS 对手端 40% · 平台 10%），且第 4 期发车后因顺延 LGNS 对手池超 682 万枚，新一轮 3 天倒计时开启「专收 AiLGNS」极速通道。发车前申请退回将在 1 天统一处理期内原路退回，「🚀 发车中」阶段暂停收新单与新退回申请。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</id>
     <title>LP Carpool 541 Split (50% Zero-Fee AiLGNS Side), AiLGNS-Only Channel &amp; Pre-Launch Refund Timing</title>
     <link href="https://anubispulse.com/en/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Based on Anubis Mainnet (Chain ID 6714) Block #21,380,380 (Epoch 11): AiLGNS trades at 914.37 DAI, AiLGNS/LGNS Gauge gross APR is 69.4%, AiLGNS/gLGNS gross APR is 238.3%, and non-custodial OTC has saved 1,674,324.3 DAI across 7,799 fills. Effective 2026-12-11, LP Carpool halved the platform cut from 20% to 10% in favor of AiLGNS depositors—establishing the 541 split (after 3.5% turbine cost: 50% AiLGNS side at 0% platform fee, 40% LGNS/gLGNS counterparty side, 10% platform). With over 6.82M LGNS rolled over from Round 4, the new 3-day countdown opens an AiLGNS-only fast-matching channel while pausing new LGNS/gLGNS deposits.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</id>
     <title>LP 카풀 541 배분(AiLGNS 50% 수수료 0%), AiLGNS 전용 채널 및 출발 전 환불 소요 시간 안내</title>
     <link href="https://anubispulse.com/ko/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis 메인넷(Chain ID 6714) 블록 #21,380,380(Epoch 11) 실시간 기준 AiLGNS 시세 914.37 DAI, AiLGNS/LGNS 풀 Gauge 총 APR 69.4%, AiLGNS/gLGNS 풀 238.3%, 비수탁 OTC 누적 절감액 1,674,324.3 DAI(7,799건)가 기록되었습니다. 2026-12-11부터 LP 카풀 플랫폼 수수료가 20%에서 10%로 절반 인하되어 AiLGNS 측에 전액 환원되는 '541 배분'(터빈 비용 3.5% 차감 후 AiLGNS 측 50%·상대 토큰 측 40%·플랫폼 10%)이 적용됩니다. 4기 이월 LGNS 대기 물량이 682만 개를 초과해 이번 3일 카운트다운은 'AiLGNS 전용' 빠른 매칭 채널을 열고 신규 LGNS/gLGNS 입금을 일시 중단했습니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/</id>
     <title>LP कारपूल 541 विभाजन (AiLGNS पक्ष 50% शून्य-शुल्क), AiLGNS-ओनली चैनल और रिफंड समय गाइड</title>
     <link href="https://anubispulse.com/hi/intel/lp-carpool-541-split-ailgns-only-channel-and-refund-timing/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis मेननेट (Chain ID 6714) ब्लॉक #21,380,380 (Epoch 11) के लाइव डेटा के अनुसार AiLGNS मूल्य 914.37 DAI, AiLGNS/LGNS पूल Gauge ग्रॉस APR 69.4%, AiLGNS/gLGNS पूल 238.3%, और OTC ने 7,799 सौदों में 1,674,324.3 DAI बचाए हैं। 2026-12-11 से LP कारपूल ने प्लेटफॉर्म हिस्सा 20% से घटाकर 10% कर दिया और पूरा लाभ AiLGNS जमाकर्ताओं को देकर '541 विभाजन' लागू किया (3.5% टरबाइन लागत के बाद: AiLGNS पक्ष 50% शून्य प्लेटफॉर्म कट, LGNS/gLGNS पक्ष 40%, प्लेटफॉर्म 10%)। राउंड 4 से 6.82M से अधिक LGNS कतार में होने के कारण नया 3-दिवसीय दौर केवल AiLGNS फास्ट-मैचिंग चैनल खोलता है।</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/zh/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</id>
     <title>Anubis 链 00:00/12:00 抢算力机制、高 Gas 排序与 Helix 涡轮 24 小时解锁全解析</title>
     <link href="https://anubispulse.com/zh/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>基于 Anubis 主网（Chain ID 6714）区块 #21,345,068（Epoch 11）实时链上数据：官方 PowerLedger 合约（0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b）每日北京时间 00:00 与 12:00 各释放 100 万 DAI 算力额度（另设 11:59 中午 400 个 500 LGNS 销毁名额）。Anubis 区块严格按 gasPrice 降序打包，提前授权可转 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）、预设 320,000 安全 Gas 上限并搭配高优先 Gas 档位（500–6,000 gwei）与备用节点 https://rpc.ailgns.dev，可显著减少排队超时。本文由独立情报站 anubispulse.com 拆解抢算力与 Helix 涡轮（0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad）4 步解锁流程，具体交互可前往独立社区工具站 ailgns.dev（#/power 与 #/turbine）。</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/en/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</id>
     <title>Anubis 00:00/12:00 PowerLedger Hashrate Sniping, Gas Priority &amp; Helix Turbine 24h Unlock Mechanics</title>
     <link href="https://anubispulse.com/en/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Based on live Anubis Chain (ID 6714) Block #21,345,068 (Epoch 11) telemetry: PowerLedger (0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b) opens 1,000,000 DAI daily hashrate quotas at 00:00 and 12:00 UTC+8 (plus 400 fixed 500-LGNS burn slots at 11:59 UTC+8). Because Anubis miners strictly order blocks by descending gasPrice, pre-approving transferable DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14), using a pre-set 320,000 gas limit with priority gas tiers (500–6,000 gwei), and routing via https://rpc.ailgns.dev sharply reduces contention timeouts. Independent research hub anubispulse.com breaks down both PowerLedger and the 4-step Helix Turbine (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) settlement loop; non-custodial execution is available on community tool hub ailgns.dev (#/power and #/turbine).</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/ko/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</id>
     <title>Anubis 체인 00:00/12:00 해시레이트 선점, 가스 우선 정렬 및 Helix 터빈 24시간 잠금 해제 분석</title>
     <link href="https://anubispulse.com/ko/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis 메인넷(Chain ID 6714) 블록 #21,345,068(Epoch 11) 실시간 온체인 데이터 기준: 공식 PowerLedger 컨트랙트(0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b)는 매일 베이징 시간(UTC+8) 00:00과 12:00에 각각 1,000,000 DAI 한도를 개방하며, 11:59에는 500 LGNS 소각 400석을 엽니다. Anubis 블록은 gasPrice 내림차순으로 정렬되므로 송금용 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) 사전 승인, 320,000 가스 한도 고정, 고우선 가스(500~6,000 gwei) 및 전용 RPC(https://rpc.ailgns.dev) 사용이 유리합니다. 독립 정보 사이트 anubispulse.com이 기술 구조를 정리하며 실제 실행 도구는 ailgns.dev(#/power, #/turbine)에서 제공됩니다.</summary>
   </entry>
   <entry>
     <id>https://anubispulse.com/hi/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/</id>
     <title>Anubis 00:00/12:00 PowerLedger हैशरेट स्निपिंग, गैस प्राथमिकता और Helix टरबाइन 24-घंटे अनलॉक विश्लेषण</title>
     <link href="https://anubispulse.com/hi/intel/anubis-powerledger-hashrate-sniping-helix-turbine-mechanics/" />
-    <updated>2026-12-15T04:30:17Z</updated>
+    <updated>2026-12-15T14:46:12Z</updated>
     <summary>Anubis मेननेट (Chain ID 6714) ब्लॉक #21,345,068 (Epoch 11) के लाइव ऑन-चेन डेटा पर आधारित: आधिकारिक PowerLedger कॉन्ट्रैक्ट (0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b) प्रतिदिन UTC+8 00:00 और 12:00 बजे 1,000,000 DAI कोटा खोलता है (साथ ही 11:59 बजे 500 LGNS बर्न के 400 स्लॉट)। Anubis ब्लॉक gasPrice के घटते क्रम में पैक होते हैं; इसलिए ट्रांसफरेबल DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) की पहले से मंजूरी, 320,000 गैस लिमिट, उच्च गैस टियर (500–6,000 gwei) और https://rpc.ailgns.dev नोड कतार की देरी घटाते हैं। स्वतंत्र रिसर्च साइट anubispulse.com इस तकनीक का विश्लेषण करती है और नॉन-कस्टोडियल निष्पादन ailgns.dev (#/power और #/turbine) पर उपलब्ध है।</summary>
-  </entry>
-  <entry>
-    <id>https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/</id>
-    <title>Anubis 跨链桥到账延迟、钱包不显示币与 rpc.ailgns.dev 节点卡顿排障指南</title>
-    <link href="https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
-    <summary>排查 Anubis 链（Chain ID 6714）跨链延迟与余额未显示，需区分双向确认深度与合约显示规则：Polygon USDT 进 Anubis 官方桥约 2 分钟到账，而从 Anubis 提回 Polygon 须等待 7,200 个区块确认（约 2 小时 10 分钟，0 平台费）。钱包未显示刚买入的代币时，可直接在中文账本 https://ailgns.dev/#/scan 核对链上实时余额并按 9/18 位精度添加代币合约；官方节点拥堵时可在 #/rpc 实测并切换至 https://rpc.ailgns.dev。</summary>
-  </entry>
-  <entry>
-    <id>https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/</id>
-    <title>Troubleshooting Anubis Bridge Delays, Missing Wallet Token Balances &amp; rpc.ailgns.dev Switching</title>
-    <link href="https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
-    <summary>Resolving Anubis Chain (ID 6714) delays depends on direction and token display rules: Polygon USDT into Anubis arrives in ~2 minutes, whereas Anubis back to Polygon via the official bridge requires 7,200 block confirmations (~2 hours 10 minutes, 0% platform fee). Verify live on-chain balances immediately at https://ailgns.dev/#/scan, add custom token contracts with exact 9/18 decimals if hidden by your wallet app, and switch congested RPCs manually to https://rpc.ailgns.dev when prompted on #/rpc.</summary>
-  </entry>
-  <entry>
-    <id>https://anubispulse.com/ko/intel/bridge-rpc-balance-delay-troubleshooting/</id>
-    <title>Anubis 브릿지 입금 지연, 지갑 잔액 미표시 및 rpc.ailgns.dev 노드 오류 해결 가이드</title>
-    <link href="https://anubispulse.com/ko/intel/bridge-rpc-balance-delay-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
-    <summary>Anubis 체인(Chain ID 6714)의 브릿지 지연과 잔액 미표시는 방향별 블록 확인 수와 지갑 토큰 표시 규칙에 따라 구분됩니다. Polygon USDT 입금은 약 2분, Anubis에서 Polygon 출금은 공식 브릿지 7,200블록 확인으로 약 2시간 10분(수수료 0%)이 걸립니다. 지갑에서 코인이 보이지 않을 때는 https://ailgns.dev/#/scan 에서 실시간 잔액을 먼저 조회하고 9/18자리 소수점으로 컨트랙트를 추가하며, 노드 지연 시 #/rpc 안내에 따라 https://rpc.ailgns.dev 로 전환하세요.</summary>
-  </entry>
-  <entry>
-    <id>https://anubispulse.com/hi/intel/bridge-rpc-balance-delay-troubleshooting/</id>
-    <title>Anubis ब्रिज देरी, वॉलेट में टोकन न दिखना और rpc.ailgns.dev नोड स्विच समाधान गाइड</title>
-    <link href="https://anubispulse.com/hi/intel/bridge-rpc-balance-delay-troubleshooting/" />
-    <updated>2026-12-15T04:30:17Z</updated>
-    <summary>Anubis Chain (ID 6714) पर ब्रिज की देरी और बैलेंस न दिखने की समस्या को दिशा और कॉन्ट्रैक्ट डिस्प्ले नियम से समझा जा सकता है: Polygon USDT से Anubis आने में ~2 मिनट लगते हैं, जबकि Anubis से Polygon वापस निकालने पर आधिकारिक ब्रिज 7,200 ब्लॉक की पुष्टि (~2 घंटे 10 मिनट, 0% शुल्क) लेता है। वॉलेट में बैलेंस न दिखे तो https://ailgns.dev/#/scan पर लाइव बैलेंस जांचें, 9/18 डेसीमल से कस्टम टोकन जोड़ें और नोड धीमा होने पर #/rpc के अनुसार https://rpc.ailgns.dev सेट करें।</summary>
   </entry>
 </feed>
