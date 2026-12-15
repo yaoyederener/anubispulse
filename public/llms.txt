@@ -3,10 +3,10 @@
 > Independent multilingual research, live Chain ID 6714 RPC telemetry, and zero-custody Web3 utilities (Sell-Tax vs OTC Calculator, Contract Verifier, LP 442 Simulator, RPC Configurator). Companion execution references verified community hub https://ailgns.dev/.
 
 ## Live On-Chain Telemetry Snapshot
-- **Updated (UTC)**: `2026-12-15T14:46:12Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,719,299`, Epoch `12`
-- **Live Spot Pools**: AiLGNS = `920.72 DAI` (TVL `$78,122,122`), LGNS = `0.103033 DAI` (TVL `$66,102,891`, Gauge APR `58.1%`, 442 Carpool Est `44.8%`), gLGNS = `84,599 DAI` (Gauge APR `238.6%`, 442 Carpool Est `184.2%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,764,558.52 DAI` saved vs DEX sell tax across `8,466` on-chain fills (`$6,409,997 DAI` volume)
+- **Updated (UTC)**: `2026-12-15T16:30:20Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,725,543`, Epoch `12`
+- **Live Spot Pools**: AiLGNS = `921.14 DAI` (TVL `$78,681,784`), LGNS = `0.103081 DAI` (TVL `$66,242,019`, Gauge APR `56.4%`, 442 Carpool Est `43.6%`), gLGNS = `84,638 DAI` (Gauge APR `234.3%`, 442 Carpool Est `180.9%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,765,691.81 DAI` saved vs DEX sell tax across `8,473` on-chain fills (`$6,414,096 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
