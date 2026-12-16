@@ -1,10 +1,10 @@
 # AnubisPulse (ZH) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/zh/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-16T04:30:16Z
+Site: https://anubispulse.com/zh/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-16T14:47:35Z
 
-- **Updated (UTC)**: `2026-12-16T04:30:16Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,768,723`, Epoch `12`
-- **Live Spot Pools**: AiLGNS = `922.23 DAI` (TVL `$78,735,170`), LGNS = `0.103203 DAI` (TVL `$67,120,054`, Gauge APR `56.5%`, 442 Carpool Est `43.6%`), gLGNS = `84,738 DAI` (Gauge APR `235.2%`, 442 Carpool Est `181.6%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,773,475.31 DAI` saved vs DEX sell tax across `8,529` on-chain fills (`$6,439,099 DAI` volume)
+- **Updated (UTC)**: `2026-12-16T14:47:35Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,805,758`, Epoch `12`
+- **Live Spot Pools**: AiLGNS = `922.13 DAI` (TVL `$78,735,184`), LGNS = `0.103192 DAI` (TVL `$68,112,979`, Gauge APR `56.5%`, 442 Carpool Est `43.6%`), gLGNS = `84,729 DAI` (Gauge APR `235.2%`, 442 Carpool Est `181.6%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,795,010.30 DAI` saved vs DEX sell tax across `8,648` on-chain fills (`$6,511,923 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -62,6 +62,12 @@ A: 从本期正式发车上池的起息时刻开始计算。点击 0 Gas 一键�
 
 Q: 为什么 LP 拼车分红提现或退款一直显示「打款中」好几个小时没到账？
 A: 一方面是因为提现与退款由管理员核对链上流水后通过 AilgnsBatchTransferV2 批量队列集中直发，打款前处于「待打款」锁定状态；另一方面请检查 https://ailgns.dev/#/lpmatch 「我的份额」顶部是否弹出未知 EIP-7702 委托黄色预警——若绑定了未知智能委托需先签 0 Gas 自担声明或提交工单核验安全后才会放行打款。
+
+Q: 为什么 LP 拼车页面显示的 30 天预估分红和实际发到手的 AiLGNS 有差异？
+A: 主要有三项链上计算口径差异：① 2026-12-15 起升级为「单池独立核算 + 在池时长毫秒加权」——LGNS 池（截至 2026-12-16 14:47 UTC 质押 TVL 6,584.47 万 DAI、442 参考年化 43.6%）与 gLGNS 池（质押 TVL 475.88 万 DAI、442 参考年化 181.6%）完全隔离结算，且每轮仅按领息时间窗内实际在池时长（LP × 毫秒）加权，新发车期次只从自身实际发车起息时刻计息；② 垫付涡轮先扣默认 3.5%，剩余净收益按 541 分账（AiLGNS 端 50% / 对手币 40% / 平台 10%）；③ 官方 Gauge 排放与全池 TVL 实时浮动，分红每 3 天集中结息直发一次而非按天发币。
+
+Q: 发车前在「我的份额」申请退回部分或全部币，为什么几天还没到账？满 30 天后怎么撤出？
+A: LP 拼车每期固定 3 天周期（2 天拼车倒计时 + 1 天集中处理期）。在发车前点「↩️ 申请退回」（0 Gas 签名）后，份额会立即移出发车队列绝不上池，并统一在当期 1 天处理期内由官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）经双向链上核验后通过 AilgnsBatchTransferV2 0% 手续费原路退回；若页面正处于「🚀 发车中」或出现部分未配对余量顺延，请先在「📋 我的份额」核对状态并在 https://ailgns.dev/#/scan 查验是否被 EIP-7702 风险风控拦截（如有问题可提交工单）。满 30 天后，若不撤出将自动续期（免扣 5% POL），想退出可在「我的份额」点「我要撤出」排入下个 3 天结算日按协议规则扣 5% POL 拆回原单币。
 
 ## 大盘回调下的 Anubis 链资金流向：主池破 7,812 万与 gLGNS 年化 238.4%、专收 AiLGNS 拼车配对及热点盘口解析
 URL: https://anubispulse.com/zh/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/
@@ -315,6 +321,9 @@ A: 激活涡轮支付 DAI 后，买到的等值 AiLGNS 立即到账，排放部�
 Q: 投入算力的 DAI 以后还能退回本金吗？
 A: 不能。通过 PowerLedger 投入算力的 DAI 属于不可逆转的算力激活成本，无法作为本金撤回；仅当因额度已满或滑点保护导致交易失败时，未成交的资金才保留在个人钱包中。所有历史记录可在 https://ailgns.dev/#/scan 链上账本核验。
 
+Q: 参与抢算力或用 LGNS 销毁抢算力，手续费（Gas）大概多少？抢失败了手续费会退吗？
+A: ① 本站工具零收费，仅付 Anubis 链上 Gas：在 https://ailgns.dev/#/power 抢每日 00:00 / 12:00（北京时间）各 100 万 DAI 算力额度时，页面默认「👑 最高必抢 6,000 gwei」单笔实付约 1.38 DAI Gas（支持 500 / 1,500 / 2,800 / 6,000 gwei 档位，备用专线 https://rpc.ailgns.dev 放开单笔最高 20 DAI Gas 上限）；另有每日 11:59 全网仅 400 个名额的 500 LGNS 固定销毁抢算力通道。② 失败不扣本金但 Gas 不退：若额度 1～2 秒被抢光导致链上交易失败，你要投入的 DAI 或 500 LGNS 100% 留在钱包不会被扣除；但链上出块网络已消耗的 Gas 费归网络验证者所有、无法退回，可在 https://ailgns.dev/#/scan 输入交易哈希核对是否成功与实际消耗 Gas。
+
 ## Anubis 跨链桥到账延迟、钱包不显示币与 rpc.ailgns.dev 节点卡顿排障指南
 URL: https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/
 Execution Link: https://ailgns.dev/#/usdt
@@ -340,6 +349,9 @@ A: 请先将钱包地址粘贴到 https://ailgns.dev/#/scan 核对链上实时�
 
 Q: Anubis 节点卡顿、点了一键切换私人节点还是没反应怎么办？
 A: 请访问 https://ailgns.dev/#/rpc 查看钱包后台真实 RPC 指纹。因 MetaMask、OKX、TokenPocket 等钱包禁止网页静默覆盖已保存的 6714 网络，需按页面展开的 3 步指引在钱包网络设置中手动将 RPC 改为 https://rpc.ailgns.dev 并保存，切回网页后会自动复测变绿。
+
+Q: 点击「确认」或「支付」时提示「网络异常」或「一直显示钱包余额不足」是什么原因？
+A: ① 「钱包余额不足」三大排查：Anubis 链以原生 DAI 付 Gas，即便用 AiLGNS / LGNS / gLGNS 或 DAI 下单，系统都会自动预留 Gas（普通交易留 0.05 DAI，抢算力 6,000 gwei 需留 0.5～2.5 DAI），若余额不足以覆盖「支付数 + 预留 Gas」就会报余额不足；另外请确认钱包里不是 Polygon 老链 LGNS、且连对了持币地址；若要把钱包里的 DAI 转给别人，需添加 ERC-20 DAI 自定义代币（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）。② 「网络异常」常见于公共 RPC 拥堵或手机钱包切链异常：请打开 https://ailgns.dev/#/rpc 测速并切换至高速私人节点 https://rpc.ailgns.dev（Chain ID 6714、货币符号 DAI、浏览器 https://ailgns.dev），确保在普通 EVM 钱包内置浏览器打开而非 AA 智能账户后重试。
 
 ## AiLGNS / LGNS / gLGNS 卖币未收到 DAI、挂单撤单费与 SLIPPAGE 合约拒绝排障指南
 URL: https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/
@@ -372,6 +384,9 @@ A: 通常是该笔订单刚被他人抢先成交或撤单、授权额度不足�
 
 Q: OTC 盘口交易和闪兑哪一个性价比更高？
 A: AiLGNS / LGNS 不急成交时在 OTC 盘口挂单最划算（0% 手续费）；追求秒成走 OTC 闪兑/扫单（1% 吃单费，远低于 DEX 12%–50% 卖税）；其他多链币和美股映射代币走六链聚合闪兑（0.3% 路由费）。
+
+Q: 怎么自己挂单买入 LGNS？为什么已经买卖很多次，账本或订单里却看不到记录？
+A: ① 自助挂买单：打开 https://ailgns.dev/#/otc 后先在顶部切换到「LGNS」市场标签，点「发布挂单」（挂单 0 手续费），填入数量与单价（默认预填最快成交 1 档推荐价；注意买单若低于 DEX 卖出净价 5% 以上会被公开盘口隐藏防误点，但可在「我的挂单」看到并随时撤单）；② 找不到交易记录常见有三个原因：当前停留在 AiLGNS 或 gLGNS 市场标签下只显示该币种挂单、钱包连接切换了地址、或此前使用了闪兑/不同业务模块。请直接打开 https://ailgns.dev/#/scan 输入钱包地址或 .ailgns 域名，把「在本站的事」筛选设为「全部」，即可完整查看所有市场历史成交、撤单与托管状态。
 
 ## 1万枚 LGNS 参与 LP 拼车 30 天收益测算、撤回 5% POL 归属与「记录不显示」全链路排查
 URL: https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/

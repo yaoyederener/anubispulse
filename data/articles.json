@@ -218,6 +218,14 @@
             [
               "为什么 LP 拼车分红提现或退款一直显示「打款中」好几个小时没到账？",
               "一方面是因为提现与退款由管理员核对链上流水后通过 AilgnsBatchTransferV2 批量队列集中直发，打款前处于「待打款」锁定状态；另一方面请检查 https://ailgns.dev/#/lpmatch 「我的份额」顶部是否弹出未知 EIP-7702 委托黄色预警——若绑定了未知智能委托需先签 0 Gas 自担声明或提交工单核验安全后才会放行打款。"
+            ],
+            [
+              "为什么 LP 拼车页面显示的 30 天预估分红和实际发到手的 AiLGNS 有差异？",
+              "主要有三项链上计算口径差异：① 2026-12-15 起升级为「单池独立核算 + 在池时长毫秒加权」——LGNS 池（截至 2026-12-16 14:47 UTC 质押 TVL 6,584.47 万 DAI、442 参考年化 43.6%）与 gLGNS 池（质押 TVL 475.88 万 DAI、442 参考年化 181.6%）完全隔离结算，且每轮仅按领息时间窗内实际在池时长（LP × 毫秒）加权，新发车期次只从自身实际发车起息时刻计息；② 垫付涡轮先扣默认 3.5%，剩余净收益按 541 分账（AiLGNS 端 50% / 对手币 40% / 平台 10%）；③ 官方 Gauge 排放与全池 TVL 实时浮动，分红每 3 天集中结息直发一次而非按天发币。"
+            ],
+            [
+              "发车前在「我的份额」申请退回部分或全部币，为什么几天还没到账？满 30 天后怎么撤出？",
+              "LP 拼车每期固定 3 天周期（2 天拼车倒计时 + 1 天集中处理期）。在发车前点「↩️ 申请退回」（0 Gas 签名）后，份额会立即移出发车队列绝不上池，并统一在当期 1 天处理期内由官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）经双向链上核验后通过 AilgnsBatchTransferV2 0% 手续费原路退回；若页面正处于「🚀 发车中」或出现部分未配对余量顺延，请先在「📋 我的份额」核对状态并在 https://ailgns.dev/#/scan 查验是否被 EIP-7702 风险风控拦截（如有问题可提交工单）。满 30 天后，若不撤出将自动续期（免扣 5% POL），想退出可在「我的份额」点「我要撤出」排入下个 3 天结算日按协议规则扣 5% POL 拆回原单币。"
             ]
           ]
         },
@@ -258,6 +266,14 @@
             [
               "Why does my LP Carpool dividend payout or refund show 'Payout Pending' for several hours?",
               "First, payouts and refunds are reconciled and batch-dispatched via AilgnsBatchTransferV2 during processing/batch cycles; second, check the top of 'My Shares' on https://ailgns.dev/#/lpmatch for any unknown EIP-7702 delegation warning banner, which pauses automatic release until you sign a 0-gas self-risk acknowledgment or submit a ticket to switch to a safe wallet."
+            ],
+            [
+              "Why can actual LP Carpool AiLGNS payouts differ from the 30-day page estimate?",
+              "Three live accounting mechanics explain the gap: (1) Under the 2026-12-15 single-pool millisecond-weighted settlement, the LGNS pool ($65.84M staked TVL, ~43.6% 442 benchmark as of 2026-12-16T14:47Z) and gLGNS pool ($4.76M staked TVL, ~181.6% benchmark) are isolated, and each 3-day harvest weights batches strictly by actual in-pool duration (LP x milliseconds)—newly launched batches accrue only from their exact launch timestamp; (2) A default 3.5% Turbine cost is deducted before the 541 split (50% AiLGNS / 40% counterpart / 10% platform); (3) Official Gauge emissions and pool TVL fluctuate continuously, with payouts batched every 3 days via AilgnsBatchTransferV2 rather than daily."
+            ],
+            [
+              "Why might a pre-launch refund request wait before arriving, and how do I withdraw after 30 days?",
+              "Each LP Carpool cycle runs 3 days (2-day countdown + 1-day unified processing window). Clicking 0-gas 'Request Refund' immediately locks your share out of deployment, and dedicated pool address 0x5b4946b040d1cc4730a54949c51bbdb622258389 executes 0%-fee bidirectional reconciliation and AilgnsBatchTransferV2 batch refunds during the 1-day processing window (check 'My Shares' and https://ailgns.dev/#/scan to confirm no unknown EIP-7702 hold, or file a ticket if overdue). After 30 days locked, leaving funds untouched auto-renews with 0% POL loss; to exit, click 'Withdraw' in 'My Shares' to queue for the next 3-day settlement day (subject to the official 5% POL unstaking rule)."
             ]
           ]
         },
@@ -298,6 +314,14 @@
             [
               "LP 배당 출금이나 환불이 몇 시간째 '지급 진행 중'에서 안 바뀌는 이유는 무엇인가요?",
               "관리자 온체인 대조 후 AilgnsBatchTransferV2 배치 큐로 일괄 발송되기 때문에 일정 시간이 소요되며, 동시에 https://ailgns.dev/#/lpmatch '내 지분' 상단에 미확인 EIP-7702 위임 경고 배너가 떴는지도 확인하세요. 경고 시 자가 위험 확인 서명 또는 티켓 안전 주소 변경이 완료되어야 출금이 재개됩니다."
+            ],
+            [
+              "LP 카풀의 실제 정산 AiLGNS 수량이 화면의 30일 예상 배당과 차이가 나는 이유는 무엇인가요?",
+              "세 가지 온체인 정산 기준 때문입니다: ① 2026-12-15 단일 풀·밀리초 가중 정산 업그레이드로 LGNS 풀(2026-12-16 14:47 UTC 기준 스테이킹 TVL 6,584.47만 DAI, 442 기준 43.6%)과 gLGNS 풀(475.88만 DAI, 기준 181.6%)이 분리 계산되며, 신규 출범 회차는 실제 출범 시점 이후의 체류 밀리초(LP x ms)만 가중 배당받습니다; ② 기본 3.5% 터빈 비용 공제 후 541 배분(AiLGNS 50%·상대 토큰 40%·플랫폼 10%)이 적용됩니다; ③ 공식 Gauge 배출률과 TVL이 실시간 변동하며 배당은 매일이 아닌 3일 주기로 일괄 지급됩니다."
+            ],
+            [
+              "출범 전 환불을 신청했는데 대기 중인 이유와 30일 만기 후 출금 방법은 무엇인가요?",
+              "LP 카풀은 3일 주기(2일 모집 + 1일 일괄 처리·정산)로 운영됩니다. 출범 전 0가스 환불 신청 시 즉시 출범 대기열에서 제외되며, 전용 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)가 1일 처리 기간 중 양방향 대조를 거쳐 AilgnsBatchTransferV2로 0% 수수료 반환합니다('내 지분' 및 https://ailgns.dev/#/scan 에서 EIP-7702 보류 여부 확인 가능). 30일 만기 후 출금하지 않으면 5% POL 공제 없이 자동 연장되며, 출금을 원할 경우 '내 지분'에서 출금 예약 시 다음 3일 정산일에 공식 5% POL 규칙 적용 후 원토큰으로 반환됩니다."
             ]
           ]
         },
@@ -338,6 +362,14 @@
             [
               "मेरा LP लाभांश या रिफंड कई घंटों से 'पेआउट पेंडिंग' क्यों दिखा रहा है?",
               "रिफंड और लाभांश का ऑन-चेन मिलान होने के बाद उन्हें AilgnsBatchTransferV2 बैच कतार से भेजा जाता है, और साथ ही https://ailgns.dev/#/lpmatch 'My Shares' के शीर्ष पर जांचें कि कहीं अज्ञात EIP-7702 डेलिगेशन चेतावनी बैनर तो नहीं दिख रहा—वहाँ 0-गैस घोषणा या टिकट सत्यापन के बाद ही पेआउट जारी होता है।"
+            ],
+            [
+              "LP कारपूल का वास्तविक AiLGNS भुगतान पेज पर दिखने वाले 30-दिन के अनुमान से अलग क्यों हो सकता है?",
+              "इसके तीन ऑन-चेन कारण हैं: (1) 2026-12-15 के सिंगल-पूल मिलीसेकंड-वेटेड अपग्रेड के तहत LGNS पूल ($65.84M स्टेक TVL, ~43.6% 442 बेंचमार्क) और gLGNS पूल ($4.76M स्टेक TVL, ~181.6% बेंचमार्क) अलग-अलग गिने जाते हैं और नए बैच केवल अपनी वास्तविक लॉन्च समय-सीमा के बाद के मिलीसेकंड पर ही लाभांश पाते हैं; (2) डिफ़ॉल्ट 3.5% टर्बाइन लागत कटने के बाद 541 स्प्लिट (50% AiLGNS / 40% काउंटरपार्ट / 10% प्लेटफॉर्म) लागू होता है; (3) आधिकारिक Gauge उत्सर्जन और TVL लगातार बदलते हैं तथा भुगतान प्रतिदिन के बजाय हर 3 दिन में एक साथ होता है।"
+            ],
+            [
+              "लॉन्च से पहले रिफंड अनुरोध तुरंत क्यों नहीं आता, और 30 दिन बाद निकासी कैसे करें?",
+              "प्रत्येक कारपूल चक्र 3 दिन का होता है (2 दिन काउंटडाउन + 1 दिन प्रोसेसिंग विंडो)। लॉन्च से पहले 0-गैस रिफंड चुनते ही आपका हिस्सा पूल कतार से हटा दिया जाता है और 1-दिन की प्रोसेसिंग विंडो में 0x5b4946b040d1cc4730a54949c51bbdb622258389 से AilgnsBatchTransferV2 द्वारा 0% शुल्क के साथ मूल पते पर लौटता है ('My Shares' और https://ailgns.dev/#/scan पर EIP-7702 रोक की जांच करें)। 30 दिन पूरे होने पर न निकालने पर 0% POL कटौती के साथ ऑटो-रिन्यू होता है; बाहर निकलने के लिए 'My Shares' में विड्रॉ दबाएं ताकि अगले 3-दिन के सेटलमेंट पर आधिकारिक 5% POL नियम के साथ मूल टोकन वापस मिल सके।"
             ]
           ]
         }
@@ -1786,6 +1818,10 @@
             [
               "投入算力的 DAI 以后还能退回本金吗？",
               "不能。通过 PowerLedger 投入算力的 DAI 属于不可逆转的算力激活成本，无法作为本金撤回；仅当因额度已满或滑点保护导致交易失败时，未成交的资金才保留在个人钱包中。所有历史记录可在 https://ailgns.dev/#/scan 链上账本核验。"
+            ],
+            [
+              "参与抢算力或用 LGNS 销毁抢算力，手续费（Gas）大概多少？抢失败了手续费会退吗？",
+              "① 本站工具零收费，仅付 Anubis 链上 Gas：在 https://ailgns.dev/#/power 抢每日 00:00 / 12:00（北京时间）各 100 万 DAI 算力额度时，页面默认「👑 最高必抢 6,000 gwei」单笔实付约 1.38 DAI Gas（支持 500 / 1,500 / 2,800 / 6,000 gwei 档位，备用专线 https://rpc.ailgns.dev 放开单笔最高 20 DAI Gas 上限）；另有每日 11:59 全网仅 400 个名额的 500 LGNS 固定销毁抢算力通道。② 失败不扣本金但 Gas 不退：若额度 1～2 秒被抢光导致链上交易失败，你要投入的 DAI 或 500 LGNS 100% 留在钱包不会被扣除；但链上出块网络已消耗的 Gas 费归网络验证者所有、无法退回，可在 https://ailgns.dev/#/scan 输入交易哈希核对是否成功与实际消耗 Gas。"
             ]
           ]
         },
@@ -1822,6 +1858,10 @@
             [
               "Can DAI deposited into PowerLedger be withdrawn later?",
               "No. DAI committed into PowerLedger to mint hashrate is permanent and non-refundable. Only reverted transactions (due to full daily caps or price protection) keep funds in your wallet. You can audit every transaction on https://ailgns.dev/#/scan."
+            ],
+            [
+              "How much Gas does PowerLedger hashrate sniping (or 500 LGNS burn sniping) cost, and is Gas refunded if a snipe fails?",
+              "(1) Zero platform fee—only Anubis Chain Gas applies: on https://ailgns.dev/#/power for the 00:00 / 12:00 Beijing Time 1M DAI quotas, the default '6,000 gwei' priority tier spends roughly 1.38 DAI in Gas (500 / 1,500 / 2,800 / 6,000 gwei tiers available; backup node https://rpc.ailgns.dev supports up to a 20 DAI gas cap), alongside the daily 11:59 Beijing Time 400-slot 500 LGNS burn window. (2) Principal is safe, Gas is non-refundable: if slots sell out within 1–2 seconds and your transaction reverts, your DAI or 500 LGNS remains untouched in your wallet, but network Gas spent on the attempted execution cannot be refunded; verify exact status at https://ailgns.dev/#/scan."
             ]
           ]
         },
@@ -1858,6 +1898,10 @@
             [
               "PowerLedger에 투입한 DAI는 나중에 출금할 수 있나요?",
               "아니요. 해시레이트 확보를 위해 투입한 DAI 원금은 반환되지 않습니다. 실패한 트랜잭션의 자금만 지갑에 남으며 모든 기록은 https://ailgns.dev/#/scan 에서 조회할 수 있습니다."
+            ],
+            [
+              "연산력(PowerLedger) 선착순 참여 또는 500 LGNS 소각 참여 시 수수료(Gas)는 얼마이며 실패 시 환불되나요?",
+              "① 플랫폼 수수료는 0원이며 Anubis 체인 가스만 발생합니다. 매일 베이징 시간 00:00 / 12:00 각 100만 DAI 한도를 노리는 https://ailgns.dev/#/power 기본 '6,000 gwei' 설정은 건당 약 1.38 DAI 가스를 사용하며(500~6,000 gwei 선택 가능, https://rpc.ailgns.dev 는 건당 최대 20 DAI 가스 한도 지원), 매일 11:59에는 전 세계 400석 한정 500 LGNS 소각 채널이 열립니다. ② 실패 시 원금은 지갑에 그대로 남지만 네트워크가 소모한 가스는 환불되지 않습니다. 성공 여부는 https://ailgns.dev/#/scan 에서 해시로 즉시 확인할 수 있습니다."
             ]
           ]
         },
@@ -1894,6 +1938,10 @@
             [
               "क्या PowerLedger में जमा किया गया DAI बाद में वापस निकाला जा सकता है?",
               "नहीं। हैशरेट के लिए PowerLedger में जमा किया गया DAI मूलधन के रूप में वापस नहीं निकाला जा सकता। केवल विफल लेनदेन का फंड वॉलेट में रहता है और पूरा रिकॉर्ड https://ailgns.dev/#/scan पर देखा जा सकता है।"
+            ],
+            [
+              "PowerLedger हैशरेट स्नाइपिंग (या 500 LGNS बर्न) में कितनी गैस फीस लगती है और असफल होने पर क्या फीस वापस मिलती है?",
+              "(1) प्लेटफॉर्म शुल्क शून्य है, केवल Anubis गैस लगती है: https://ailgns.dev/#/power पर दैनिक 00:00 / 12:00 बीजिंग समय (1M DAI कोटा) के लिए डिफ़ॉल्ट '6,000 gwei' टियर में लगभग 1.38 DAI गैस खर्च होती है (https://rpc.ailgns.dev पर 20 DAI गैस कैप समर्थित), तथा 11:59 पर 400 स्लॉट वाली 500 LGNS बर्न विंडो होती है। (2) असफल होने पर आपका DAI या 500 LGNS वॉलेट में सुरक्षित रहता है, लेकिन नेटवर्क द्वारा उपयोग की गई गैस फीस वापस नहीं होती; https://ailgns.dev/#/scan पर ट्रांज़ैक्शन स्थिति जांचें।"
             ]
           ]
         }
@@ -1948,6 +1996,10 @@
             [
               "Anubis 节点卡顿、点了一键切换私人节点还是没反应怎么办？",
               "请访问 https://ailgns.dev/#/rpc 查看钱包后台真实 RPC 指纹。因 MetaMask、OKX、TokenPocket 等钱包禁止网页静默覆盖已保存的 6714 网络，需按页面展开的 3 步指引在钱包网络设置中手动将 RPC 改为 https://rpc.ailgns.dev 并保存，切回网页后会自动复测变绿。"
+            ],
+            [
+              "点击「确认」或「支付」时提示「网络异常」或「一直显示钱包余额不足」是什么原因？",
+              "① 「钱包余额不足」三大排查：Anubis 链以原生 DAI 付 Gas，即便用 AiLGNS / LGNS / gLGNS 或 DAI 下单，系统都会自动预留 Gas（普通交易留 0.05 DAI，抢算力 6,000 gwei 需留 0.5～2.5 DAI），若余额不足以覆盖「支付数 + 预留 Gas」就会报余额不足；另外请确认钱包里不是 Polygon 老链 LGNS、且连对了持币地址；若要把钱包里的 DAI 转给别人，需添加 ERC-20 DAI 自定义代币（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）。② 「网络异常」常见于公共 RPC 拥堵或手机钱包切链异常：请打开 https://ailgns.dev/#/rpc 测速并切换至高速私人节点 https://rpc.ailgns.dev（Chain ID 6714、货币符号 DAI、浏览器 https://ailgns.dev），确保在普通 EVM 钱包内置浏览器打开而非 AA 智能账户后重试。"
             ]
           ]
         },
@@ -1984,6 +2036,10 @@
             [
               "Why did one-click RPC switch not change my sluggish Anubis node?",
               "Wallets like MetaMask, OKX, TokenPocket, and Bitget block DApps from overwriting an already-saved Chain ID 6714 RPC. Copy https://rpc.ailgns.dev from https://ailgns.dev/#/rpc and update the RPC URL manually in your wallet's network settings; the page probe will verify the switch in green once you return."
+            ],
+            [
+              "Why does clicking Confirm or Pay show 'Network Error' or 'Insufficient Wallet Balance' even when tokens are visible?",
+              "(1) 'Insufficient Balance' checks: Anubis Chain uses native DAI for gas, so pages automatically reserve gas (0.05 DAI for normal transactions, or 0.5–2.5 DAI for high-gwei hashrate bursts). If native DAI cannot cover order value plus gas reserve, or if you hold Polygon LGNS instead of Anubis bridged LGNS, the check fails; also note transferring DAI out requires adding ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14). (2) 'Network Error' usually indicates public RPC throttling or an incompatible AA wallet mode: visit https://ailgns.dev/#/rpc to switch to https://rpc.ailgns.dev (Chain ID 6714, Symbol DAI, Explorer https://ailgns.dev) using a standard EVM wallet's built-in DApp browser."
             ]
           ]
         },
@@ -2020,6 +2076,10 @@
             [
               "원클릭 노드 전환을 눌러도 Anubis RPC가 계속 느린 이유는 무엇인가요?",
               "MetaMask·OKX·TokenPocket·Bitget 지갑이 이미 등록된 6714 네트워크의 원격 RPC 덮어쓰기를 차단하기 때문입니다. https://ailgns.dev/#/rpc 에서 주소를 복사해 지갑 네트워크 설정에 https://rpc.ailgns.dev 를 직접 입력·저장하면 페이지에서 즉시 녹색 전환이 확인됩니다."
+            ],
+            [
+              "'확인' 또는 '결제'를 누를 때 '네트워크 오류'나 '지갑 잔액 부족'이 계속 뜨는 이유는 무엇인가요?",
+              "① '잔액 부족' 점검: Anubis 체인은 네이티브 DAI를 가스로 사용하므로 일반 거래 시 0.05 DAI, 고가스 연산력 선착순 시 0.5~2.5 DAI의 가스 여유분이 자동 유보됩니다. 주문 금액+가스 여유분이 부족하거나 Polygon LGNS를 보유한 경우, 또는 다른 지갑이 연결된 경우 발생합니다(타인에게 DAI 전송 시에는 ERC-20 DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 추가 필요). ② '네트워크 오류'는 공용 RPC 지연 또는 AA 계정 제한으로 자주 발생하므로 https://ailgns.dev/#/rpc 에서 고속 노드 https://rpc.ailgns.dev(Chain ID 6714, DAI, 탐색기 https://ailgns.dev)로 전환 후 일반 EVM 지갑 내장 브라우저에서 재시도하세요."
             ]
           ]
         },
@@ -2056,6 +2116,10 @@
             [
               "वन-क्लिक स्विच दबाने के बाद भी Anubis नोड धीमा क्यों है?",
               "MetaMask, OKX, TokenPocket और Bitget मौजूदा 6714 नेटवर्क के RPC को वेबसाइट से बदलने नहीं देते। https://ailgns.dev/#/rpc से https://rpc.ailgns.dev कॉपी करके वॉलेट नेटवर्क सेटिंग्स में मैन्युअल रूप से सेव करें और पेज पर लौटकर हरा स्टेटस जांचें।"
+            ],
+            [
+              "कन्फर्म या पे दबाने पर 'Network Error' या लगातार 'Insufficient Wallet Balance' क्यों दिखता है?",
+              "(1) 'Insufficient Balance' जांच: Anubis Chain पर गैस के लिए नेटिव DAI उपयोग होता है, इसलिए सिस्टम सामान्य ट्रेड में 0.05 DAI (और हैशरेट स्नाइपिंग में 0.5–2.5 DAI) गैस रिज़र्व रखता है। यदि बैलेंस ऑर्डर + गैस रिज़र्व से कम है, या आपके पास Polygon LGNS है, तो त्रुटि आती है (अन्य पते पर DAI भेजने हेतु ERC-20 DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 जोड़ें)। (2) 'Network Error' अक्सर पब्लिक RPC की भीड़ से आता है: https://ailgns.dev/#/rpc पर जाकर https://rpc.ailgns.dev (Chain ID 6714, Symbol DAI, Explorer https://ailgns.dev) पर स्विच करें और मानक EVM वॉलेट के बिल्ट-इन DApp ब्राउज़र का उपयोग करें।"
             ]
           ]
         }
@@ -2118,6 +2182,10 @@
             [
               "OTC 盘口交易和闪兑哪一个性价比更高？",
               "AiLGNS / LGNS 不急成交时在 OTC 盘口挂单最划算（0% 手续费）；追求秒成走 OTC 闪兑/扫单（1% 吃单费，远低于 DEX 12%–50% 卖税）；其他多链币和美股映射代币走六链聚合闪兑（0.3% 路由费）。"
+            ],
+            [
+              "怎么自己挂单买入 LGNS？为什么已经买卖很多次，账本或订单里却看不到记录？",
+              "① 自助挂买单：打开 https://ailgns.dev/#/otc 后先在顶部切换到「LGNS」市场标签，点「发布挂单」（挂单 0 手续费），填入数量与单价（默认预填最快成交 1 档推荐价；注意买单若低于 DEX 卖出净价 5% 以上会被公开盘口隐藏防误点，但可在「我的挂单」看到并随时撤单）；② 找不到交易记录常见有三个原因：当前停留在 AiLGNS 或 gLGNS 市场标签下只显示该币种挂单、钱包连接切换了地址、或此前使用了闪兑/不同业务模块。请直接打开 https://ailgns.dev/#/scan 输入钱包地址或 .ailgns 域名，把「在本站的事」筛选设为「全部」，即可完整查看所有市场历史成交、撤单与托管状态。"
             ]
           ]
         },
@@ -2162,6 +2230,10 @@
             [
               "Which has better value: OTC orderbook or Flash Swap?",
               "For AiLGNS/LGNS, OTC limit orders (0% maker) are cheapest and OTC flash/taker swaps (1%) beat external DEX sell taxes (12%–50%). For multi-chain tokens and US tokenized stocks, 6-chain Aggregator Swap charges 0.3%."
+            ],
+            [
+              "How do I post a custom LGNS buy order, and why might trade records appear missing after multiple trades?",
+              "1) Posting an LGNS buy order: at https://ailgns.dev/#/otc, switch the top market tab to LGNS and click Post Order (0% maker fee). The form prefills the 1-tick fastest-fill price (buy orders priced >5% below DEX-net are hidden from the public book to protect takers, though still visible and cancelable under My Orders). 2) Missing records usually mean you are viewing a different token tab (AiLGNS vs LGNS vs gLGNS), connected another wallet address, or executed via Swap. Open https://ailgns.dev/#/scan, paste your address or .ailgns name, and keep the filter on All to see every fill, cancellation, and escrow record."
             ]
           ]
         },
@@ -2206,6 +2278,10 @@
             [
               "OTC 호가창과 스왑 중 어느 쪽이 더 유리한가요?",
               "AiLGNS/LGNS는 OTC 지정가(0%)와 OTC 스왑(1%)이 DEX 매도세(12%–50%) 대비 압도적으로 유리하며, 기타 멀티체인 코인과 미국 주식 토큰은 0.3% 통합 스왑이 최적입니다."
+            ],
+            [
+              "LGNS 매수 지정가 주문을 직접 등록하는 방법과 여러 번 거래했는데 내역이 안 보이는 이유는 무엇인가요?",
+              "① 직접 매수 주문: https://ailgns.dev/#/otc 상단에서 LGNS 마켓 탭을 선택한 뒤 '주문 등록'(메이커 수수료 0%)을 누르면 최단 체결 1틱 추천가가 자동 입력됩니다(DEX 순매도가 대비 -5% 미만 저가 매수 호가는 공개 오더북에서 숨김 처리되나 '내 주문'에서 확인·취소 가능). ② 거래 기록이 안 보이는 경우 대부분 다른 토큰 탭(AiLGNS/gLGNS)을 보고 있거나 다른 지갑을 연결했기 때문입니다. https://ailgns.dev/#/scan 에서 지갑 주소나 .ailgns 도메인을 조회하고 필터를 '전체'로 두면 모든 체결·취소·에스크로 이력을 확인할 수 있습니다."
             ]
           ]
         },
@@ -2250,6 +2326,10 @@
             [
               "OTC ऑर्डरबुक और स्वैप में कौन बेहतर है?",
               "AiLGNS/LGNS के लिए OTC लिमिट (0%) और OTC स्वैप (1%) बाहरी DEX सेल टैक्स (12%–50%) से कहीं सस्ते हैं; अन्य मल्टी-चेन और स्टॉक टोकन के लिए 0.3% एग्रीगेटर स्वैप सबसे बेहतर है।"
+            ],
+            [
+              "कस्टम LGNS बाय ऑर्डर कैसे लगाएं और कई ट्रेड के बाद भी रिकॉर्ड क्यों नहीं दिखता?",
+              "1) कस्टम LGNS बाय ऑर्डर: https://ailgns.dev/#/otc पर ऊपर LGNS मार्केट टैब चुनें और 'Post Order' (0% मेकर शुल्क) पर क्लिक करें; कीमत में 1-टिक फास्टेस्ट-फिल मूल्य पहले से भरा होता है (DEX-नेट से >5% नीचे के बाय ऑर्डर पब्लिक बुक से छिपे रहते हैं पर 'My Orders' में दिखते हैं)। 2) रिकॉर्ड न दिखने का कारण अक्सर गलत टोकन टैब (AiLGNS/gLGNS) या दूसरा वॉलेट पता होता है। सभी ट्रेड, कैंसलेशन और एस्क्रो देखने के लिए https://ailgns.dev/#/scan पर अपना पता डालें और फ़िल्टर 'All' पर रखें।"
             ]
           ]
         }
