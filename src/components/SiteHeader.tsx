@@ -4,15 +4,18 @@ import { AILGNS_ORIGIN, LANGS, LANG_META, UI, type Lang } from "@/lib/i18n";
 
 interface SiteHeaderProps {
   lang: Lang;
-  currentPath?: "home" | "tools" | "intel";
+  currentPath?: "home" | "tools" | "lab" | "intel";
   slug?: string;
 }
 
 export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps) {
   const t = UI[lang];
+  const labLabel = lang === "zh" ? "AI 实验室" : lang === "ko" ? "AI 랩" : lang === "hi" ? "AI लैब" : "AI Lab";
 
   function langHref(target: Lang) {
     if (currentPath === "tools") return `/${target}/tools/`;
+    if (currentPath === "lab" && slug) return `/${target}/lab/${slug}/`;
+    if (currentPath === "lab") return `/${target}/lab/`;
     if (currentPath === "intel" && slug) return `/${target}/intel/${slug}/`;
     if (currentPath === "intel") return `/${target}/intel/`;
     return `/${target}/`;
@@ -66,6 +69,16 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
               }`}
             >
               {t.navTools}
+            </Link>
+            <Link
+              href={`/${lang}/lab/`}
+              className={`rounded-lg px-3 py-2 text-sm font-medium no-underline transition-colors ${
+                currentPath === "lab"
+                  ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
+                  : "text-[var(--ap-ink-muted)] hover:text-[var(--ap-emerald)]"
+              }`}
+            >
+              {labLabel}
             </Link>
             <Link
               href={`/${lang}/intel/`}
@@ -138,6 +151,16 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
           }`}
         >
           {t.navTools}
+        </Link>
+        <Link
+          href={`/${lang}/lab/`}
+          className={`flex min-h-[40px] flex-1 items-center justify-center rounded-lg text-xs font-semibold no-underline ${
+            currentPath === "lab"
+              ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
+              : "text-[var(--ap-ink-muted)]"
+          }`}
+        >
+          {labLabel}
         </Link>
         <Link
           href={`/${lang}/intel/`}

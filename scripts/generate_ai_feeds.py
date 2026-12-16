@@ -14,6 +14,7 @@ import xml.sax.saxutils as sax
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
 PUB = ROOT / "public"
 ORIGIN = "https://anubispulse.com"
 AILGNS = "https://ailgns.dev"
@@ -183,8 +184,36 @@ Updated-UTC: {upd}
         "",
         "## Research Dispatches",
     ]
+    lab_path = DATA / "lab_products.json"
+    lab_products = json.loads(lab_path.read_text(encoding="utf-8")).get("products", []) if lab_path.exists() else []
+
+    def _pair_sec(item):
+        if isinstance(item, (list, tuple)) and len(item) >= 2:
+            return str(item[0]), str(item[1])
+        if isinstance(item, dict):
+            h = str(item.get("heading") or item.get("h2") or "")
+            parts = []
+            for p in (item.get("paragraphs") or []):
+                parts.append(str(p))
+            for b in (item.get("bullets") or []):
+                parts.append(f"- {b}")
+            return h, "\n".join(parts) or str(item.get("p") or "")
+        return "", str(item)
+
+    def _pair_faq(item):
+        if isinstance(item, (list, tuple)) and len(item) >= 2:
+            return str(item[0]), str(item[1])
+        if isinstance(item, dict):
+            return str(item.get("q") or item.get("question") or ""), str(item.get("a") or item.get("answer") or "")
+        return "", str(item)
+
     for a in arts:
         llms_lines.append(f"- [{a['locales']['en']['title']}]({ORIGIN}/en/intel/{a['slug']}/) — {a['locales']['en']['summary'][:220]}")
+    if lab_products:
+        llms_lines.append("")
+        llms_lines.append("## AI × Crypto Interactive Micro-Products (Lab)")
+        for lp in lab_products:
+            llms_lines.append(f"- [{lp['locales']['en']['title']}]({ORIGIN}/en/lab/{lp['slug']}/) — {lp['locales']['en']['summary'][:220]}")
     llms_index = "\n".join(llms_lines) + "\n"
     write("llms.txt", llms_index)
     write(".well-known/llms.txt", f"# Redirect pointer to AnubisPulse AI index\nSee: {ORIGIN}/llms.txt\nFull: {ORIGIN}/llms-full.txt\nAEO: {ORIGIN}/aeo-answers.json\n")
@@ -211,9 +240,11 @@ Updated-UTC: {upd}
                 f"Direct Answer: {loc['summary']}",
                 "",
             ])
-            for sh, sb in loc["sections"]:
+            for sec in loc["sections"]:
+                sh, sb = _pair_sec(sec)
                 l_lines.extend([f"### {sh}", sb, ""])
-            for fq, fa in loc["faq"]:
+            for fitem in loc["faq"]:
+                fq, fa = _pair_faq(fitem)
                 l_lines.extend([f"Q: {fq}", f"A: {fa}", ""])
                 aeo_answers.append({
                     "lang": lang,
@@ -240,6 +271,31 @@ Updated-UTC: {upd}
                 "execution_url": a["target_ailgns_url"],
                 "keywords": a["keywords"],
             })
+        for lp in lab_products:
+            loc = lp["locales"][lang]
+            lurl = f"{ORIGIN}/{lang}/lab/{lp['slug']}/"
+            l_lines.extend([
+                f"## [Interactive Tool] {loc['title']}",
+                f"URL: {lurl}",
+                f"Summary: {loc['summary']}",
+                "",
+            ])
+            aeo_answers.append({
+                "lang": lang,
+                "question": loc["title"],
+                "answer": loc["summary"],
+                "source_url": lurl,
+                "execution_url": lp.get("cta_url") or f"{AILGNS}/",
+            })
+            for fitem in loc.get("faq") or []:
+                fq, fa = _pair_faq(fitem)
+                aeo_answers.append({
+                    "lang": lang,
+                    "question": fq,
+                    "answer": fa,
+                    "source_url": lurl,
+                    "execution_url": lp.get("cta_url") or f"{AILGNS}/",
+                })
         lang_body = "\n".join(l_lines) + "\n"
         write(f"llms-{lang}.txt", lang_body)
         full_chunks.append(lang_body)
@@ -384,6 +440,16 @@ Updated-UTC: {upd}
     tools_alts = {"x-default": f"{ORIGIN}/en/tools/", **{HREFLANG[l]: f"{ORIGIN}/{l}/tools/" for l in LANGS}}
     for l in LANGS:
         add_sm(f"{ORIGIN}/{l}/tools/", tools_alts, upd_date, "0.9")
+
+    lab_alts = {"x-default": f"{ORIGIN}/en/lab/", **{HREFLANG[l]: f"{ORIGIN}/{l}/lab/" for l in LANGS}}
+    for l in LANGS:
+        add_sm(f"{ORIGIN}/{l}/lab/", lab_alts, upd_date, "0.95")
+
+    for lp in lab_products:
+        slug = lp["slug"]
+        lp_alts = {"x-default": f"{ORIGIN}/en/lab/{slug}/", **{HREFLANG[l]: f"{ORIGIN}/{l}/lab/{slug}/" for l in LANGS}}
+        for l in LANGS:
+            add_sm(f"{ORIGIN}/{l}/lab/{slug}/", lp_alts, upd_date, "0.9")
 
     intel_alts = {"x-default": f"{ORIGIN}/en/intel/", **{HREFLANG[l]: f"{ORIGIN}/{l}/intel/" for l in LANGS}}
     for l in LANGS:

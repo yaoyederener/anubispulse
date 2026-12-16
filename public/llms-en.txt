@@ -621,3 +621,11 @@ A: No—https://ailgns.dev/#/usdt connects directly to the official bridge with 
 Q: How do I activate my .ailgns name after registering?
 A: Open https://ailgns.dev/#/names and click 'Set Primary Name' so explorers and tools display your handle.
 
+## [Interactive Tool] AI Agent Burn Rate Calculator & 7-Model API Cost Matrix (2026)
+URL: https://anubispulse.com/en/lab/agent-burn-rate/
+Summary: Calculate monthly token spend, cache-hit savings, retry inflation, and per-1,000-task unit economics across 7 frontier models (GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3, and Local Mac M5 Qwen4) in 10 seconds with a shareable scorecard.
+
+## [Interactive Tool] Crash Exit Simulator: Perp Liquidation Stress Matrix & OTC Net Receive
+URL: https://anubispulse.com/en/lab/perp-stress-otc-calc/
+Summary: Stress-test BTC, ETH, SOL, NEAR, and PAXG perpetual positions across -30% to +30% shocks with live mark-price refresh, and compare net DAI received between high-tax DEX sells and 0% maker non-custodial OTC on Anubis Chain (6714).
+

@@ -621,3 +621,11 @@ A: 官方桥直连页面本身不收平台额外手续费，仅需支付对应�
 Q: .ailgns 域名注册后还需要做什么才生效？
 A: 在 https://ailgns.dev/#/names 完成「设为主名字」链上确认后，全站账本与交互页才会把你的 0x 地址解析为可读域名。
 
+## [Interactive Tool] AI 智能体烧钱计算器 & 7 大模型成本榜（2026 实时版）
+URL: https://anubispulse.com/zh/lab/agent-burn-rate/
+Summary: 10 秒测算 GPT-6.3 Astra、Claude Fable 5.2、Grok 4.7、DeepSeek V4 Pro、Gemini 4 Neon、Meta Muse Spark 1.3 与本地 Mac M5 Qwen4 的月度调用成本、缓存命中省费与链上交易 Agent 联合预算，并一键生成可分享省钱成绩卡。
+
+## [Interactive Tool] 暴跌逃生 · 永续合约爆仓压力矩阵 & OTC 税后实得对比器
+URL: https://anubispulse.com/zh/lab/perp-stress-otc-calc/
+Summary: 实时同步 BTC / ETH / SOL / NEAR / PAXG 行情与 Anubis 6714 链上深度，10 秒算出多空杠杆精准爆仓价、-30% 暴跌盈亏矩阵，以及大额卖出 LGNS/AiLGNS 走 DEX 高卖税与 0% 挂单 OTC 的真实到账差额。
+

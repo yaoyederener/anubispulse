@@ -634,6 +634,14 @@ A: 官方桥直连页面本身不收平台额外手续费，仅需支付对应�
 Q: .ailgns 域名注册后还需要做什么才生效？
 A: 在 https://ailgns.dev/#/names 完成「设为主名字」链上确认后，全站账本与交互页才会把你的 0x 地址解析为可读域名。
 
+## [Interactive Tool] AI 智能体烧钱计算器 & 7 大模型成本榜（2026 实时版）
+URL: https://anubispulse.com/zh/lab/agent-burn-rate/
+Summary: 10 秒测算 GPT-6.3 Astra、Claude Fable 5.2、Grok 4.7、DeepSeek V4 Pro、Gemini 4 Neon、Meta Muse Spark 1.3 与本地 Mac M5 Qwen4 的月度调用成本、缓存命中省费与链上交易 Agent 联合预算，并一键生成可分享省钱成绩卡。
+
+## [Interactive Tool] 暴跌逃生 · 永续合约爆仓压力矩阵 & OTC 税后实得对比器
+URL: https://anubispulse.com/zh/lab/perp-stress-otc-calc/
+Summary: 实时同步 BTC / ETH / SOL / NEAR / PAXG 行情与 Anubis 6714 链上深度，10 秒算出多空杠杆精准爆仓价、-30% 暴跌盈亏矩阵，以及大额卖出 LGNS/AiLGNS 走 DEX 高卖税与 0% 挂单 OTC 的真实到账差额。
+
 
 ---
 
@@ -1260,6 +1268,14 @@ A: No—https://ailgns.dev/#/usdt connects directly to the official bridge with 
 Q: How do I activate my .ailgns name after registering?
 A: Open https://ailgns.dev/#/names and click 'Set Primary Name' so explorers and tools display your handle.
 
+## [Interactive Tool] AI Agent Burn Rate Calculator & 7-Model API Cost Matrix (2026)
+URL: https://anubispulse.com/en/lab/agent-burn-rate/
+Summary: Calculate monthly token spend, cache-hit savings, retry inflation, and per-1,000-task unit economics across 7 frontier models (GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3, and Local Mac M5 Qwen4) in 10 seconds with a shareable scorecard.
+
+## [Interactive Tool] Crash Exit Simulator: Perp Liquidation Stress Matrix & OTC Net Receive
+URL: https://anubispulse.com/en/lab/perp-stress-otc-calc/
+Summary: Stress-test BTC, ETH, SOL, NEAR, and PAXG perpetual positions across -30% to +30% shocks with live mark-price refresh, and compare net DAI received between high-tax DEX sells and 0% maker non-custodial OTC on Anubis Chain (6714).
+
 
 ---
 
@@ -1874,6 +1890,14 @@ A: 지갑에 전송용 DAI 컨트랙트(0x83fd06f0846d9d90b3016bf670efe2e0b11cde
 Q: .ailgns 등록 후 대표 이름 설정이 필수인가요?
 A: 탐색기와 OTC에서 도메인으로 표시되려면 대표 이름 설정 트랜잭션을 완료해야 합니다.
 
+## [Interactive Tool] AI 에이전트 토큰 비용 계산기 & 7대 프론티어 모델 비교 (2026)
+URL: https://anubispulse.com/ko/lab/agent-burn-rate/
+Summary: GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3 및 로컬 Qwen4의 월간 API 비용, 프롬프트 캐시 절감액, 온체인 실행 예산을 10초 만에 계산하고 공유 카드를 생성하세요.
+
+## [Interactive Tool] 급락 대응 · 무기한 선물 청산 스트레스 매트릭스 & OTC 실수령 비교기
+URL: https://anubispulse.com/ko/lab/perp-stress-otc-calc/
+Summary: BTC, ETH, SOL, NEAR, PAXG 실시간 시세로 1x~50x 레버리지 청산가와 -30% 급락 시나리오 손익을 10초 만에 계산하고, DEX 매도세 대비 비수탁 OTC 실수령 DAI 차이를 확인하세요.
+
 
 ---
 
@@ -2487,4 +2511,12 @@ A: Anubis चेन पर ट्रांसफरेबल DAI कॉन्ट
 
 Q: क्या .ailgns डोमेन रजिस्टर करने के बाद प्राइमरी सेट करना ज़रूरी है?
 A: हां, https://ailgns.dev/#/names में प्राइमरी सेट करने के बाद ही एक्सप्लोरर पर नाम दिखता है।
+
+## [Interactive Tool] AI एजेंट बर्न रेट कैलकुलेटर और 7-मॉडल API लागत तुलना (2026)
+URL: https://anubispulse.com/hi/lab/agent-burn-rate/
+Summary: GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3 और लोकल Qwen4 की मासिक API लागत, कैश बचत और ऑन-चेन बजट की 10 सेकंड में तुलना करें और शेयर कार्ड बनाएं।
+
+## [Interactive Tool] क्रैश एग्जिट सिम्युलेटर: पर्प लिक्विडेशन स्ट्रेस मैट्रिक्स और OTC नेट रिसीव
+URL: https://anubispulse.com/hi/lab/perp-stress-otc-calc/
+Summary: लाइव BTC, ETH, SOL, NEAR और PAXG कीमतों के साथ 1x–50x लीवरेज लिक्विडेशन प्राइस, -30% क्रैश PnL मैट्रिक्स, और DEX सेल टैक्स बनाम 0% मेकर OTC नेट DAI की 10 सेकंड में गणना करें।
 

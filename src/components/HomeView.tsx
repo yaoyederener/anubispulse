@@ -144,12 +144,16 @@ export function HomeView({ lang }: { lang: Lang }) {
               {t.heroSubtitle}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href={`/${lang}/tools/`} className="ap-btn-primary">
+              <Link href={`/${lang}/lab/`} className="ap-btn-primary">
+                {lang === "zh" ? "AI × 加密互动实验室" : "AI × Crypto Micro-Product Lab"}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href={`/${lang}/tools/`} className="ap-btn-secondary">
                 {t.heroCtaTools}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <a
-                href={`${AILGNS_ORIGIN}/#/otc`}
+                href={`${AILGNS_ORIGIN}/#/otc?from=ap_home`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ap-btn-secondary"

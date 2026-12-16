@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "updated_utc": "2026-12-16T19:30:00Z",
+  "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
+  "products": [
+    {
+      "slug": "agent-burn-rate",
+      "kind": "agent_burn",
+      "category": "ai-crypto",
+      "date": "2026-12-16",
+      "council_sponsors": ["GPT-6.3 Astra", "Meta Muse Spark 1.3", "DeepSeek V4 Pro"],
+      "from_tag": "ap_agent",
+      "cta_url": "https://ailgns.dev/?from=ap_agent",
+      "pro_dai": 1,
+      "keywords": [
+        "AI Agent Burn Rate Calculator",
+        "LLM API Cost Comparison 2026",
+        "AI智能体烧钱计算器",
+        "大模型API成本对比",
+        "AI 에이전트 비용 계산기",
+        "AI एजेंट लागत कैलकुलेटर"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI 智能体烧钱计算器 & 7 大模型成本榜（2026 实时版）",
+          "shortName": "AI 智能体烧钱计算器",
+          "summary": "10 秒测算 GPT-6.3 Astra、Claude Fable 5.2、Grok 4.7、DeepSeek V4 Pro、Gemini 4 Neon、Meta Muse Spark 1.3 与本地 Mac M5 Qwen4 的月度调用成本、缓存命中省费与链上交易 Agent 联合预算，并一键生成可分享省钱成绩卡。",
+          "ctaLabel": "用省下的算力预算体验 AiLGNS 0 挂单费 OTC 与链上交易",
+          "ctaNote": "按你当前的模型路由组合，合理启用 Prompt Cache 与本地模型可将 AI 成本压缩 60%–95%，资金可零滑点流转至 Anubis 链生态。",
+          "faq": [
+            [
+              "AI Agent 为什么经常出现 API 账单失控？",
+              "多步工具调用与自动重试会让单次任务的输入 Token 膨胀 4–8 倍。通过设置合理的 Prompt Cache 命中率，并将简单分类/去重路由到本地模型或高性价比模型，通常能砍掉 70% 以上月账单。"
+            ],
+            [
+              "为什么计算器里把链上 Gas 与 OTC 成本一起核算？",
+              "AI 加密交易/研究 Agent 不仅消耗 LLM Token，还涉及链上查询、签单和换币摩擦。Anubis 链 Gas 极低，配合 ailgns.dev 非托管 OTC（挂单 0% / 吃单 1%）可大幅降低大额调仓损耗。"
+            ],
+            [
+              "解锁 Pro 批量导出会接触我的钱包私钥吗？",
+              "绝不会。AnubisPulse 属于纯只读工具站，零私钥、零托管；用户仅需向唯一公开收款地址 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6 转入 1 DAI 并粘贴交易哈希，浏览器通过公开 RPC 只读验证后即自动解锁专业 JSON 报告导出。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI Agent Burn Rate Calculator & 7-Model API Cost Matrix (2026)",
+          "shortName": "AI Agent Burn Rate Calc",
+          "summary": "Calculate monthly token spend, cache-hit savings, retry inflation, and per-1,000-task unit economics across 7 frontier models (GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3, and Local Mac M5 Qwen4) in 10 seconds with a shareable scorecard.",
+          "ctaLabel": "Explore 0% Maker OTC & Multi-Chain Execution on ailgns.dev",
+          "ctaNote": "Routing high-volume tasks via prompt caching and local models can cut monthly AI spend by 60%–95%, freeing capital for on-chain execution.",
+          "faq": [
+            [
+              "Why do autonomous AI agents burn far more tokens than single-turn chat?",
+              "Multi-step tool loops and retries repeatedly resend full conversation context, multiplying input tokens 4x–8x per completed workflow. Prompt caching plus tiered model routing typically cuts burn by 70%+."
+            ],
+            [
+              "How does this connect to on-chain Web3 / Crypto AI agents?",
+              "Crypto research and execution agents incur both LLM token costs and on-chain execution friction (DEX sell tax, slippage, gas). Comparing both in one model helps operators minimize total unit cost."
+            ],
+            [
+              "Is Pro JSON report unlock non-custodial?",
+              "Yes. AnubisPulse holds zero private keys. Send 1 DAI directly to the immutable treasury 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6 on Anubis Chain (6714) and verify your transaction hash via public read-only RPC."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 에이전트 토큰 비용 계산기 & 7대 프론티어 모델 비교 (2026)",
+          "shortName": "AI 에이전트 비용 계산기",
+          "summary": "GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3 및 로컬 Qwen4의 월간 API 비용, 프롬프트 캐시 절감액, 온체인 실행 예산을 10초 만에 계산하고 공유 카드를 생성하세요.",
+          "ctaLabel": "ailgns.dev에서 0% 메이커 OTC 및 멀티체인 실행 확인",
+          "ctaNote": "캐시 적중률 최적화와 로컬 모델 라우팅으로 AI 월간 지출을 60%~95% 절감할 수 있습니다.",
+          "faq": [
+            [
+              "AI 에이전트 API 비용이 급증하는 이유는 무엇인가요?",
+              "반복 도구 호출과 재시도로 인해 입력 토큰이 4~8배 증가하기 때문입니다. 프롬프트 캐싱과 계층형 모델 라우팅을 적용하면 비용을 크게 줄일 수 있습니다."
+            ],
+            [
+              "Pro 리포트 잠금 해제는 비수탁 방식인가요?",
+              "네. 사이트는 개인키를 일절 보관하지 않으며, Anubis 체인(6714) 공개 RPC로 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6 전송 해시만 읽기 전용으로 검증합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI एजेंट बर्न रेट कैलकुलेटर और 7-मॉडल API लागत तुलना (2026)",
+          "shortName": "AI एजेंट लागत कैलकुलेटर",
+          "summary": "GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3 और लोकल Qwen4 की मासिक API लागत, कैश बचत और ऑन-चेन बजट की 10 सेकंड में तुलना करें और शेयर कार्ड बनाएं।",
+          "ctaLabel": "ailgns.dev पर 0% मेकर OTC और मल्टी-चेन निष्पादन देखें",
+          "ctaNote": "प्रॉम्प्ट कैशिंग और लोकल मॉडल रूटिंग से मासिक AI खर्च 60%–95% तक कम किया जा सकता है।",
+          "faq": [
+            [
+              "AI एजेंट में API लागत तेजी से क्यों बढ़ती है?",
+              "मल्टी-स्टेप टूल लूप और रीट्राई के कारण इनपुट टोकन 4–8 गुना बढ़ जाते हैं। कैशिंग और मॉडल रूटिंग से खर्च 70%+ कम होता है।"
+            ],
+            [
+              "क्या Pro अनलॉक पूरी तरह नॉन-कस्टोडियल है?",
+              "हाँ। यह साइट कोई प्राइवेट की नहीं रखती और केवल Anubis 6714 पब्लिक RPC पर 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6 को भेजे गए DAI ट्रांज़ैक्शन हैश की रीड-ओनली जांच करती है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "perp-stress-otc-calc",
+      "kind": "perp_stress_otc",
+      "category": "ai-crypto",
+      "date": "2026-12-16",
+      "council_sponsors": ["Grok 4.7", "GPT-6.3 Astra", "Gemini 4 Neon", "Meta Muse Spark 1.3"],
+      "from_tag": "ap_perp",
+      "cta_url": "https://ailgns.dev/#/perp?from=ap_perp",
+      "pro_dai": 1,
+      "keywords": [
+        "Crypto Perp Liquidation Stress Calculator",
+        "OTC vs DEX Sell Tax Net Receive Calculator",
+        "永续合约爆仓压力测试",
+        "暴跌残差退出与OTC实得对比",
+        "무기한 선물 청산 스트레스 계산기",
+        "क्रिप्टो पर्प लिक्विडेशन स्ट्रेस कैलकुलेटर"
+      ],
+      "locales": {
+        "zh": {
+          "title": "暴跌逃生 · 永续合约爆仓压力矩阵 & OTC 税后实得对比器",
+          "shortName": "爆仓压力 & OTC 实得器",
+          "summary": "实时同步 BTC / ETH / SOL / NEAR / PAXG 行情与 Anubis 6714 链上深度，10 秒算出多空杠杆精准爆仓价、-30% 暴跌盈亏矩阵，以及大额卖出 LGNS/AiLGNS 走 DEX 高卖税与 0% 挂单 OTC 的真实到账差额。",
+          "ctaLabel": "前往 ailgns.dev 永续合约 / OTC 核验实时深度",
+          "ctaNote": "仅作开源风险与费用数学推演，不构成投资建议；确认执行策略后再点击进入非托管主站。",
+          "faq": [
+            [
+              "暴跌日为什么要先算爆仓距离与 DEX 卖税损耗？",
+              "剧烈波动下，高杠杆多空容易被插针强平，而直接走带动态卖出税的 DEX 砸盘又会被扣掉高达 45%–50% 价值。提前演练 -15%/-30% 极端冲击与 OTC 实得差，能避免情绪化操作导致二次亏损。"
+            ],
+            [
+              "行情数据是静态写死的还是实时刷新的？",
+              "页面默认展示构建期校验快照，同时在浏览器端自动拉取实时 Hyperliquid 市场报价并标注 UTC 更新时间；若超过 15 分钟未刷新会自动显示过期提示，绝不用陈旧数字误导判断。"
+            ],
+            [
+              "Pro 多情景风险矩阵 JSON 导出如何解锁？",
+              "所有基础爆仓与 OTC 实得测算永久免费免连钱包；如需导出完整多情景 JSON 报告供个人风控脚本使用，可直接向 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6 支付 1 DAI 并输入哈希只读验证。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Crash Exit Simulator: Perp Liquidation Stress Matrix & OTC Net Receive",
+          "shortName": "Perp Stress & OTC Exit",
+          "summary": "Stress-test BTC, ETH, SOL, NEAR, and PAXG perpetual positions across -30% to +30% shocks with live mark-price refresh, and compare net DAI received between high-tax DEX sells and 0% maker non-custodial OTC on Anubis Chain (6714).",
+          "ctaLabel": "Inspect Live Orderbook & Perps on ailgns.dev",
+          "ctaNote": "Pure client-side math simulation for risk modeling (not financial advice). Check eligibility and live depth before executing.",
+          "faq": [
+            [
+              "What does the liquidation stress matrix calculate?",
+              "Given entry price, leverage (1x–50x), direction (Long/Short), and position notional, it estimates maintenance-margin liquidation price, distance-to-liquidation percentage, and PnL across five rapid shock scenarios (-30%, -15%, -5%, +15%, +30%)."
+            ],
+            [
+              "How is OTC Net Receive compared against DEX sell tax?",
+              "Using current Anubis Chain spot prices, it subtracts dynamic DEX sell tax plus pool fees from gross value and compares the result directly against 0% maker and 1% taker non-custodial OTC escrow settlement."
+            ],
+            [
+              "Does this tool connect to my private keys or execute trades?",
+              "No. AnubisPulse is strictly read-only and non-custodial. Optional Pro JSON export verifies a direct 1 DAI receipt to 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6 via public Anubis RPC."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "급락 대응 · 무기한 선물 청산 스트레스 매트릭스 & OTC 실수령 비교기",
+          "shortName": "선물 청산 & OTC 실수령",
+          "summary": "BTC, ETH, SOL, NEAR, PAXG 실시간 시세로 1x~50x 레버리지 청산가와 -30% 급락 시나리오 손익을 10초 만에 계산하고, DEX 매도세 대비 비수탁 OTC 실수령 DAI 차이를 확인하세요.",
+          "ctaLabel": "ailgns.dev 실시간 무기한 선물 / OTC 확인",
+          "ctaNote": "투자 조언이 아닌 순수 수학적 리스크 시뮬레이션입니다.",
+          "faq": [
+            [
+              "청산 스트레스 매트릭스는 무엇을 보여주나요?",
+              "레버리지, 포지션 방향(롱/숏) 및 증거금을 바탕으로 예상 청산가와 -30% ~ +30% 급변동 구간별 손익을 즉시 산출합니다."
+            ],
+            [
+              "지갑 연결이나 개인키가 필요한가요?",
+              "아니요. 기본 시뮬레이션은 완전 무료이며 지갑 연결이 필요 없습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "क्रैश एग्जिट सिम्युलेटर: पर्प लिक्विडेशन स्ट्रेस मैट्रिक्स और OTC नेट रिसीव",
+          "shortName": "पर्प स्ट्रेस व OTC कैलकुलेटर",
+          "summary": "लाइव BTC, ETH, SOL, NEAR और PAXG कीमतों के साथ 1x–50x लीवरेज लिक्विडेशन प्राइस, -30% क्रैश PnL मैट्रिक्स, और DEX सेल टैक्स बनाम 0% मेकर OTC नेट DAI की 10 सेकंड में गणना करें।",
+          "ctaLabel": "ailgns.dev पर लाइव पर्प और OTC डेप्थ देखें",
+          "ctaNote": "यह केवल गणितीय जोखिम सिम्युलेटर है, वित्तीय सलाह नहीं।",
+          "faq": [
+            [
+              "लिक्विडेशन स्ट्रेस मैट्रिक्स कैसे काम करता है?",
+              "यह आपकी लीवरेज, लॉन्ग/शॉर्ट दिशा और मार्जिन के आधार पर अनुमानित लिक्विडेशन प्राइस और -30% से +30% शॉक में PnL दिखाता है।"
+            ],
+            [
+              "क्या इसके लिए वॉलेट कनेक्ट करना ज़रूरी है?",
+              "नहीं, सभी मुख्य सिम्युलेशन बिना वॉलेट के मुफ़्त हैं।"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}
