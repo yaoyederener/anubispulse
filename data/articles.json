@@ -2,6 +2,168 @@
   "version": 1,
   "articles": [
     {
+      "slug": "anubis-155m-tvl-relay-v3-perp-depository-allowlist-and-0gas-risk-2026-12-17",
+      "date": "2026-12-17",
+      "category": "markets",
+      "target_ailgns_url": "https://ailgns.dev/#/perp",
+      "keywords": [
+        "Anubis 1.554亿 DAI TVL AiLGNS 923.89 DAI OTC 8743笔",
+        "Relay quote v3 永续合约 多链直充 白名单路由 精确授权",
+        "Hyperliquid 0 Gas 快提 托管金库白名单 0x66cf0aace1b4e562593bec10ec7868fba9932224",
+        "Anubis 6714 GaleBridge 0xc615f91a31791f1bf4ac7f7fdc60525bf1804186",
+        "Anubis 155.49M DAI TVL Relay v3 0-KYC perpetual routing",
+        "Hyperliquid 0-gas fast withdraw depository allowlist EIP-712",
+        "Anubis 1.554억 DAI TVL Relay v3 무기한 선물 화이트리스트",
+        "अनूबिस 155.49M DAI TVL Relay v3 पर्पेचुअल डिपॉजिटरी व्हाइटलिस्ट"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Anubis 三池突破 1.554 亿 DAI：0 KYC 永续合约 Relay v3 专属路由、精确授权与金库白名单风控拆解",
+          "summary": "基于 2026-12-17T04:30:20Z Anubis 主网（Chain ID 6714）区块 #21,855,106（Epoch 12）实盘快照：BTC $44,987.0（-0.06%）、ETH $1,395.56（-0.76%）、SOL $55.46（-0.81%）窄幅震荡之际，Anubis 核心三池总 TVL 稳步攀升至 155,491,146.62 DAI（AiLGNS 现价 923.89 DAI，AiLGNS/DAI 主池 79,378,753.88 DAI；AiLGNS/LGNS 池 69,313,664.45 DAI，Gauge 毛年化 54.8% / 442 基准 42.3%；AiLGNS/gLGNS 池 6,798,728.29 DAI，gLGNS 84,890.23 DAI，Gauge 毛年化 230.7% / 442 基准 178.1%），非托管 OTC 累计成交 8,743 笔、成交额 6,558,919.0 DAI、累计省税 1,807,375.59 DAI。独立情报站 anubispulse.com 拆解社区执行工具站 ailgns.dev 永续合约频道最新迁移的 Relay /quote/v3 专属路由、多链精确额度授权校验及 0 Gas 快提 Hyperliquid 金库白名单机制。",
+          "sections": [
+            [
+              "一、区块 #21,855,106 实盘：三池 TVL 跨过 1.5549 亿 DAI，OTC 累计省税超 180.7 万 DAI",
+              "截至 2026-12-17T04:30:20Z，主流加密资产呈小幅盘整态势（BTC $44,987.0 / -0.06%、ETH $1,395.56 / -0.76%、SOL $55.46 / -0.81%），而 Anubis 公链（Chain ID 6714，Epoch 12，区块 #21,855,106）核心三池合并 TVL 进一步扩大至 155,491,146.62 DAI：① 锚定主池 AiLGNS/DAI（0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0）TVL 升至 79,378,753.88 DAI，AiLGNS 现货池价报 923.89 DAI；② AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2）TVL 升至 69,313,664.45 DAI（其中 Gauge 已质押 68,060,171.55 DAI，质押率约 98.19%，LGNS 现价 0.103388 DAI，Gauge 毛年化 54.8% / 442 拼车基准 42.3%）；③ 高息池 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8）TVL 增至 6,798,728.29 DAI（已质押 4,860,530.36 DAI，质押率约 71.49%，gLGNS 现价 84,890.23 DAI，Gauge 毛年化 230.7% / 442 基准 178.1%）。现货避税端，独立社区执行工具站 https://ailgns.dev/#/otc 累计成交 8,743 笔、成交额 6,558,919.0 DAI，较 DEX 卖出税累计省税 1,807,375.59 DAI，平均每笔节省约 206.72 DAI。"
+            ],
+            [
+              "二、0 KYC 永续合约跨链直充风险与 Relay /quote/v3 四路由白名单 + 精确授权架构",
+              "去中心化永续合约在跨链入金环节最易发生三类事故：公共跨链通道限流导致报价中断、默认无限授权（approve uint256 max）埋下钓鱼隐患，以及报价被篡改跳转至陌生合约。为此，社区执行工具站 https://ailgns.dev/#/perp 在 2026-12-16 全面迁移至独立开发者认证的 Relay /quote/v3 与 /intents/status/v3 专属通道，并对四条多链直充（BSC 56 USDT/USDC、Polygon 137 USDT/USDC/LGNS、Arbitrum 42161 USDC/USDT、Base 8453 USDC）及 Anubis 6714 直充通道（DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 经 GaleBridge 0xc615f91a31791f1bf4ac7f7fdc60525bf1804186 中转）实施四道硬校验：① 路由白名单锁死：deposit 交易的目标合约必须命中官方验证过的 4 个 Relay 路由白名单（0x4cd00e387622c35bddb9b4c962c136462338bc31、0xf5042e6ffac5a625d4e7848e0b01373d8eb9e222、0xa5f565650890fba1824ee0f21ebbbf660a179934、0x5567954cd026cebfe486062cb75848e0f1c12e58）；② 当次精确授权：若路线含 approve 步骤，严格比对 ERC-20 approve(0x095ea7b3) 的授权额度必须精准等于本次充值数量、且 spender 必须等于后续 deposit 路由地址，彻底杜绝无限授权；③ 统一透明费率：Relay 路由统一计入 0.3%（30 bps）应用服务费（Hyperliquid 账户净值达 100 USDC 门槛时协议层启用上限 0.1% / 10 bps Builder 费率）；④ 最低到账与高滑点熔断：扣除跨链费后不足 3 USDC 或估值缩水超过 15%（outUsd < inUsd * 0.85 - 1.5）的报价直接在服务端拦截，不向钱包弹出签名。"
+            ],
+            [
+              "三、0 Gas 快提防钓鱼硬校验：Hyperliquid 金库白名单与 EIP-712 Nonce 双重锁定",
+              "相比跨链充值，0 Gas 离线签名快提（无需在 Arbitrum 或 Anubis 提前准备原生 Gas）对签名载荷防篡改的要求更为严苛。针对 Hyperliquid（chainId 1337）快提路径，https://ailgns.dev/#/perp 在服务端对 Relay 返回的两步 EIP-712 数据实施逐字段拆解核验：① Nonce 映射一致：第一步 authorize 签名必须严格匹配 RelayNonceMapping 主类型与 1337 链参数，且 wallet 与 depositor 均为用户本人地址，并与第二步 sendAsset 的 nonce 完全一致；② 收款金库白名单锁死：第二步 HyperliquidTransaction:SendAsset 的 action.type 必须为 sendAsset、token 必须为 USDC:0x6d1e7cde53ba9467b783cb7c530ce054，且 destination 必须命中 Relay 官方 Hyperliquid 托管金库白名单（0x66cf0aace1b4e562593bec10ec7868fba9932224），同时强制 details.sender === details.recipient === user，彻底防止钓鱼方替换提现接收地址；③ 8 位精度扣款封顶与稳定币滑点保底：服务端将 sendAsset 的十进制金额转为 8 位原子单位核对扣款上限（直提 Polygon/BSC/Arbitrum 容差不超过 0.0001 USDC，经 GaleBridge 回落 Anubis DAI 容差不超过 0.05 USDC），并锁定目标链稳定币最小到账金额。用户在操作前后可通过独立情报站 https://anubispulse.com/zh/tools/ 核对官方合约，或在 https://ailgns.dev/#/scan 实时体检钱包历史授权。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么 ailgns.dev/#/perp 永续合约要升级到 Relay /quote/v3 专属认证通道？",
+              "公共匿名跨链通道在行情剧烈波动时容易触发限流导致直充报价失败。升级至独立开发者认证的 Relay /quote/v3 专属通道并配合 /intents/status/v3 查询后，报价稳定性显著提升，同时所有交易步骤在服务端经过路由白名单与精确授权校验。"
+            ],
+            [
+              "通过 BSC、Polygon、Arbitrum、Base 或 Anubis 充值永续合约会被要求无限授权吗？",
+              "不会。服务端会解码 approve(0x095ea7b3) 的 calldata，强制要求授权额度必须严格等于本次充值金额且 spender 必须等于白名单内的 Relay 路由地址；任何超额或无限授权请求都会被直接拦截。"
+            ],
+            [
+              "0 Gas 快提 Hyperliquid USDC 到 Polygon / BSC / Anubis 时，如何防止签名被恶意替换收款地址？",
+              "系统在服务端强制校验证明：EIP-712 sendAsset 的 destination 必须属于 Relay 官方 Hyperliquid 托管金库白名单（0x66cf0aace1b4e562593bec10ec7868fba9932224），且跨链目标链收款人 details.recipient 必须等于签名钱包本人，同时校验扣款容差与稳定币滑点下限。"
+            ],
+            [
+              "永续合约多链直充与快提的服务费是多少？如何在操作前核对合约真伪？",
+              "Relay 跨链充提统一含 0.3%（30 bps）应用服务费（Hyperliquid 协议 Builder 费率上限为单边 0.1% / 10 bps）。操作前可到独立情报站 https://anubispulse.com/zh/tools/ 核验官方合约清单，并到 https://ailgns.dev/#/scan 检查及清理旧授权。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis 3-Pool TVL Tops $155.49M: 0-KYC Perp Relay v3 Routing, Exact Approvals & Depository Allowlist Security",
+          "summary": "Based on the 2026-12-17T04:30:20Z Anubis Mainnet (Chain ID 6714) Block #21,855,106 (Epoch 12) live snapshot: while major benchmarks traded sideways-to-slightly-lower (BTC $44,987.0 / -0.06%, ETH $1,395.56 / -0.76%, SOL $55.46 / -0.81%), total TVL across Anubis's three core liquidity pools expanded to 155,491,146.62 DAI (AiLGNS at 923.89 DAI; AiLGNS/DAI at 79,378,753.88 DAI; AiLGNS/LGNS at 69,313,664.45 DAI with 54.8% Gauge gross APR / 42.3% 442 benchmark; AiLGNS/gLGNS at 6,798,728.29 DAI with gLGNS at 84,890.23 DAI and 230.7% Gauge gross APR / 178.1% 442 benchmark). Non-custodial OTC reached 8,743 fills ($6,558,919.0 DAI volume, $1,807,375.59 DAI saved vs DEX sell tax). Independent telemetry site anubispulse.com breaks down the authenticated Relay /quote/v3 upgrade on community execution hub ailgns.dev, covering exact-amount approvals and Hyperliquid 0-gas depository allowlist protections.",
+          "sections": [
+            [
+              "1. Block #21,855,106 Telemetry: $155.49M Combined 3-Pool TVL & $1.807M Cumulative OTC Savings",
+              "As of 2026-12-17T04:30:20Z, major crypto spot markets held steady in a narrow consolidation range (BTC $44,987.0 / -0.06%, ETH $1,395.56 / -0.76%, SOL $55.46 / -0.81%), while combined liquidity across the three core pairs on Anubis Mainnet (Chain ID 6714, Epoch 12, Block #21,855,106) reached 155,491,146.62 DAI: (1) AiLGNS/DAI core pool (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) rose to 79,378,753.88 DAI TVL with AiLGNS at 923.89 DAI; (2) AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) climbed to 69,313,664.45 DAI TVL (68,060,171.55 DAI staked in Gauge, ~98.19% ratio, LGNS at 0.103388 DAI, 54.8% gross APR / 42.3% 442 benchmark); (3) AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) grew to 6,798,728.29 DAI TVL (4,860,530.36 DAI staked, ~71.49% ratio, gLGNS at 84,890.23 DAI, 230.7% gross APR / 178.1% 442 benchmark). On the zero-tax matching side, https://ailgns.dev/#/otc surpassed 8,743 cumulative fills totaling 6,558,919.0 DAI, saving traders 1,807,375.59 DAI (~206.72 DAI per fill) compared to DEX sell taxes."
+            ],
+            [
+              "2. Authenticated Relay /quote/v3 Routing: 4-Router Allowlist & Exact-Amount Approval Guards",
+              "In 0-KYC cross-chain perpetual margin funding, users routinely face three operational hazards: public bridge rate-limiting during volatility spikes, unlimited ERC-20 token approvals, and malicious quote substitution. On 2026-12-16, community hub https://ailgns.dev/#/perp migrated its Hyperliquid cross-chain margin engine to authenticated Relay /quote/v3 and /intents/status/v3 endpoints across BSC (56: USDT/USDC), Polygon (137: USDT/USDC/LGNS), Arbitrum (42161: USDC/USDT), Base (8453: USDC), and Anubis (6714 DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 via GaleBridge 0xc615f91a31791f1bf4ac7f7fdc60525bf1804186). Every deposit route enforces four server-side invariants before any signature prompt reaches the wallet: (1) Router allowlist enforcement: the deposit target must match one of the four verified Relay routers (0x4cd00e387622c35bddb9b4c962c136462338bc31, 0xf5042e6ffac5a625d4e7848e0b01373d8eb9e222, 0xa5f565650890fba1824ee0f21ebbbf660a179934, 0x5567954cd026cebfe486062cb75848e0f1c12e58); (2) Exact-amount approval verification: when an approve step is present, calldata (0x095ea7b3) is decoded to verify that the approved units exactly equal the deposit units and the spender matches the allowlisted deposit router—blocking unlimited approvals; (3) Uniform fee disclosure: Relay routing applies a flat 0.3% (30 bps) app fee (with Hyperliquid's protocol-capped 0.1% / 10 bps Builder fee active once the Builder account meets the 100 USDC equity threshold); (4) Output and slippage circuit breakers: routes yielding below 3 USDC net or losing over 15% value (outUsd < inUsd * 0.85 - 1.5) are rejected automatically."
+            ],
+            [
+              "3. 0-Gas Hyperliquid Fast Withdrawals: Depository Allowlist, EIP-712 Nonce Pairing & Slippage Floors",
+              "Zero-gas off-chain withdrawals eliminate the need to hold Arbitrum ETH or Anubis DAI for gas, making strict EIP-712 payload validation essential. For Hyperliquid (chainId 1337) fast withdrawals, https://ailgns.dev/#/perp validates every field of the two-step Relay payload before presenting it to the user: (1) Paired Nonce Mapping: the first signature must conform to RelayNonceMapping on chainId 1337 with both wallet and depositor set to the user's address, matching the exact nonce of the second sendAsset step; (2) Hyperliquid Depository Allowlist: the second EIP-712 HyperliquidTransaction:SendAsset payload must specify action type sendAsset, token USDC:0x6d1e7cde53ba9467b783cb7c530ce054, empty subaccount/dex overrides, and a destination strictly matching Relay's verified Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224), while locking details.sender === details.recipient === user; (3) 8-decimal debit cap & stablecoin slippage floor: the server parses sendAsset's decimal string to 8-decimal atomic units, capping tolerance at 0.0001 USDC for direct Polygon/BSC/Arbitrum payouts (or 0.05 USDC for Anubis EXACT_OUTPUT GaleBridge transit) and enforcing minimum stablecoin output guarantees. Users can cross-check official contracts at https://anubispulse.com/en/tools/ and audit or revoke approvals at https://ailgns.dev/#/scan."
+            ]
+          ],
+          "faq": [
+            [
+              "Why did ailgns.dev/#/perp migrate to authenticated Relay /quote/v3 routing?",
+              "Unauthenticated public bridge endpoints frequently hit rate limits during market volatility. Switching to authenticated Relay /quote/v3 and /intents/status/v3 restores reliable margin-deposit quotes while enforcing server-side router allowlists and exact-amount approval checks."
+            ],
+            [
+              "Do multi-chain perpetual deposits on ailgns.dev/#/perp require unlimited ERC-20 token approvals?",
+              "No. Every approve step is parsed on the server to confirm that the 0x095ea7b3 calldata approves only the exact deposit token units and targets the exact allowlisted Relay router for that transaction."
+            ],
+            [
+              "How are 0-gas Hyperliquid withdrawals protected against recipient-address phishing?",
+              "The backend verifies that the EIP-712 sendAsset destination belongs to Relay's Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224), locks both details.sender and details.recipient to the signing user's own wallet, pairs the exact RelayNonceMapping nonce, and enforces strict debit and stablecoin output bounds."
+            ],
+            [
+              "What are the cross-chain routing fees, and where can I verify contract addresses?",
+              "Relay cross-chain deposits and fast withdrawals apply a uniform 0.3% (30 bps) service fee, alongside Hyperliquid's protocol-capped 0.1% (10 bps) Builder fee. Verify Chain ID 6714 contracts independently on https://anubispulse.com/en/tools/ and inspect token approvals at https://ailgns.dev/#/scan."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 3대 풀 TVL 1억 5,549만 DAI 돌파: 무KYC 무기한 선물 Relay v3 라우팅·정확한 승인·금고 화이트리스트 보안 분석",
+          "summary": "2026-12-17T04:30:20Z Anubis 메인넷(Chain ID 6714) 블록 #21,855,106(Epoch 12) 실시간 스냅샷 기준: 주요 코인이 소폭 보합세(BTC $44,987.0 / -0.06%, ETH $1,395.56 / -0.76%, SOL $55.46 / -0.81%)를 보이는 가운데, Anubis 핵심 3대 풀 합산 TVL은 155,491,146.62 DAI로 확대되었습니다(AiLGNS 923.89 DAI, AiLGNS/DAI 풀 79,378,753.88 DAI, AiLGNS/LGNS 풀 69,313,664.45 DAI · Gauge 총 APR 54.8% / 442 기준 42.3%, AiLGNS/gLGNS 풀 6,798,728.29 DAI · gLGNS 84,890.23 DAI · Gauge 총 APR 230.7% / 442 기준 178.1%). 비수탁 OTC는 누적 8,743건(거래액 6,558,919.0 DAI) 체결로 1,807,375.59 DAI의 매도세를 절감했습니다. 독립 데이터 사이트 anubispulse.com이 커뮤니티 실행 허브 ailgns.dev 무기한 선물 채널의 인증 Relay /quote/v3 전환, 정확한 수량 승인 검증 및 0 Gas 출금 금고 화이트리스트 구조를 분석합니다.",
+          "sections": [
+            [
+              "1. 블록 #21,855,106 온체인 현황: 3대 풀 TVL 1억 5,549만 DAI 달성 및 OTC 절세 180만 DAI 초과",
+              "2026-12-17T04:30:20Z 기준 주요 글로벌 가상자산은 제한적 약보합권에 머물렀으나(BTC $44,987.0 / -0.06%, ETH $1,395.56 / -0.76%, SOL $55.46 / -0.81%), Anubis 체인(Chain ID 6714, Epoch 12, 블록 #21,855,106) 3대 핵심 풀 합산 TVL은 155,491,146.62 DAI까지 증가했습니다: ① AiLGNS/DAI 메인 풀(0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) TVL 79,378,753.88 DAI(AiLGNS 923.89 DAI); ② AiLGNS/LGNS 풀(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) TVL 69,313,664.45 DAI 중 Gauge 스테이킹 비율 약 98.19%(68,060,171.55 DAI, LGNS 0.103388 DAI, Gauge 총 APR 54.8% / 442 기준 42.3%); ③ AiLGNS/gLGNS 풀(0xbfaae809c1803ec4ae73a506309b3036c48d65a8) TVL 6,798,728.29 DAI(스테이킹 4,860,530.36 DAI · 약 71.49%, gLGNS 84,890.23 DAI, Gauge 총 APR 230.7% / 442 기준 178.1%). 한편 https://ailgns.dev/#/otc 는 누적 8,743건(6,558,919.0 DAI) 체결로 건당 평균 약 206.72 DAI, 누적 1,807,375.59 DAI의 매도세를 절감했습니다."
+            ],
+            [
+              "2. 인증 Relay /quote/v3 전환: 4개 공식 라우터 화이트리스트 및 정확한 수량 승인 검증",
+              "무KYC 탈중앙 무기한 선물의 크로스체인 입금에서는 공용 브리지 호출 제한, 무제한 토큰 승인(approve), 비인가 라우터 변조 위험이 빈번합니다. 이를 해결하기 위해 https://ailgns.dev/#/perp 는 2026-12-16 인증된 Relay /quote/v3 및 /intents/status/v3 전용 채널로 전환했으며, BSC(56)·Polygon(137)·Arbitrum(42161)·Base(8453) 및 Anubis(6714 DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, GaleBridge 0xc615f91a31791f1bf4ac7f7fdc60525bf1804186 경유) 입금 시 4중 서버 검증을 강제합니다: ① 라우터 화이트리스트 고정: deposit 대상이 검증된 4개 Relay 라우터(0x4cd00e387622c35bddb9b4c962c136462338bc31, 0xf5042e6ffac5a625d4e7848e0b01373d8eb9e222, 0xa5f565650890fba1824ee0f21ebbbf660a179934, 0x5567954cd026cebfe486062cb75848e0f1c12e58)와 일치해야만 통과됩니다; ② 1회성 정확한 수량 승인: approve(0x095ea7b3) 콜데이터를 디코딩해 승인 수량이 실제 입금 수량과 정확히 일치하고 spender가 해당 deposit 라우터와 같을 때만 허용하여 무제한 승인을 차단합니다; ③ 투명한 단일 수수료: Relay 라우팅에 0.3%(30 bps) 수수료가 적용되며(Hyperliquid Builder 계좌 순자산 100 USDC 이상 시 프로토콜 상한 0.1% / 10 bps 활성); ④ 최소 수령액(3 USDC) 및 15% 초과 슬리피지(outUsd < inUsd * 0.85 - 1.5) 자동 차단으로 자금을 보호합니다."
+            ],
+            [
+              "3. 0 Gas 빠른 출금 피싱 차단: Hyperliquid 금고 화이트리스트와 EIP-712 Nonce 이중 잠금",
+              "Arbitrum ETH나 Anubis 가스비 없이 0 Gas 오프체인 서명으로 출금할 때는 서명 페이로드 변조 차단이 핵심입니다. https://ailgns.dev/#/perp 는 Hyperliquid(chainId 1337) 빠른 출금 시 Relay가 반환한 2단계 EIP-712 데이터를 전수 검증합니다: ① Nonce 매핑 일치: 1단계 authorize 서명은 chainId 1337의 RelayNonceMapping 규격과 본인 지갑/depositor 일치를 확인하고 2단계 sendAsset의 nonce와 1:1 대조합니다; ② 공식 수탁 금고 화이트리스트: 2단계 HyperliquidTransaction:SendAsset은 토큰 USDC:0x6d1e7cde53ba9467b783cb7c530ce054 및 destination이 Relay 공식 Hyperliquid 금고 화이트리스트(0x66cf0aace1b4e562593bec10ec7868fba9932224)에 속하는지 확인하고 details.sender === details.recipient === user 로 잠가 피싱 주소 치환을 차단합니다; ③ 8소수점 차감 상한 및 스테이블코인 슬리피지 하한 보호: 직출금 허용 오차 0.0001 USDC(Anubis GaleBridge 경유 0.05 USDC) 이내만 승인합니다. 컨트랙트 검증은 https://anubispulse.com/ko/tools/ 에서, 기존 승인 점검은 https://ailgns.dev/#/scan 에서 수행할 수 있습니다."
+            ]
+          ],
+          "faq": [
+            [
+              "ailgns.dev/#/perp 무기한 선물 입출금을 Relay /quote/v3 인증 채널로 업그레이드한 이유는 무엇인가요?",
+              "변동성이 큰 시기에 공용 브리지 엔드포인트의 요청 제한으로 견적이 실패하는 문제를 해소하고, 서버 측 라우터 화이트리스트 및 정확한 수량 승인 검증을 안정적으로 적용하기 위해 전용 인증 /quote/v3 채널로 전환했습니다."
+            ],
+            [
+              "다중 체인 무기한 선물 입금 시 지갑에서 무제한 토큰 승인을 요구하나요?",
+              "아니요. 서버가 approve(0x095ea7b3) 콜데이터를 직접 파싱해 해당 입금 수량과 100% 일치하고 spender가 공식 Relay 라우터인 경우만 허용하므로 무제한 승인은 차단됩니다."
+            ],
+            [
+              "0 Gas 빠른 출금 시 피싱 주소로 자금이 빠져나갈 위험은 어떻게 막나요?",
+              "EIP-712 sendAsset 서명의 destination을 Relay 공식 Hyperliquid 금고 화이트리스트(0x66cf0aace1b4e562593bec10ec7868fba9932224)로 고정하고, 송신자·수신자 모두 본인 지갑 주소로 잠근 뒤 nonce·차감 허용 오차·스테이블코인 최소 수령액을 이중 검증합니다."
+            ],
+            [
+              "크로스체인 입출금 수수료율과 공식 컨트랙트 확인 경로는 어디인가요?",
+              "Relay 크로스체인 입출금에는 일괄 0.3%(30 bps) 서비스 수수료가 적용되며(Hyperliquid 프로토콜 Builder 상한 0.1% / 10 bps), 독립 도구 https://anubispulse.com/ko/tools/ 에서 공식 컨트랙트를 검증하고 https://ailgns.dev/#/scan 에서 지갑 승인 상태를 점검할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis 3-पूल TVL $155.49M के पार: 0-KYC पर्पेचुअल Relay v3 रूटिंग, सटीक अप्रूवल और डिपॉजिटरी व्हाइटलिस्ट सुरक्षा",
+          "summary": "2026-12-17T04:30:20Z पर Anubis मेननेट (Chain ID 6714) ब्लॉक #21,855,106 (Epoch 12) के लाइव स्नैपशॉट के अनुसार: प्रमुख क्रिप्टो बेंचमार्क सीमित दायरे में रहे (BTC $44,987.0 / -0.06%, ETH $1,395.56 / -0.76%, SOL $55.46 / -0.81%), जबकि Anubis के तीनों मुख्य पूलों का कुल TVL बढ़कर 155,491,146.62 DAI हो गया (AiLGNS 923.89 DAI; AiLGNS/DAI 79,378,753.88 DAI; AiLGNS/LGNS 69,313,664.45 DAI, Gauge ग्रॉस APR 54.8% / 442 बेंचमार्क 42.3%; AiLGNS/gLGNS 6,798,728.29 DAI, gLGNS 84,890.23 DAI, Gauge ग्रॉस APR 230.7% / 442 बेंचमार्क 178.1%)। नॉन-कस्टोडियल OTC ने 8,743 ट्रेड ($6,558,919.0 DAI वॉल्यूम) में 1,807,375.59 DAI सेल-टैक्स बचाए। स्वतंत्र टेलीमेट्री साइट anubispulse.com समुदाय टूल हब ailgns.dev पर अपग्रेड की गई प्रमाणित Relay /quote/v3 रूटिंग और Hyperliquid 0-गैस डिपॉजिटरी व्हाइटलिस्ट सुरक्षा का विश्लेषण करती है।",
+          "sections": [
+            [
+              "1. ब्लॉक #21,855,106 डेटा: $155.49M कुल Anubis 3-पूल TVL और $1.807M से अधिक OTC टैक्स बचत",
+              "2026-12-17T04:30:20Z तक प्रमुख एसेट्स (BTC $44,987.0 / -0.06%, ETH $1,395.56 / -0.76%, SOL $55.46 / -0.81%) शांत कंसोलिडेशन में रहे, जबकि Anubis मेननेट (Chain ID 6714, Epoch 12, ब्लॉक #21,855,106) पर तीनों मुख्य लिक्विडिटी पूलों का कुल TVL 155,491,146.62 DAI तक पहुँच गया: (1) AiLGNS/DAI मुख्य पूल (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) 79,378,753.88 DAI TVL और AiLGNS स्पॉट मूल्य 923.89 DAI; (2) AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) 69,313,664.45 DAI TVL जिसमें 68,060,171.55 DAI (~98.19%) आधिकारिक Gauge में स्टेक है (LGNS 0.103388 DAI, 54.8% ग्रॉस APR / 442 बेंचमार्क 42.3%); (3) AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) 6,798,728.29 DAI TVL (4,860,530.36 DAI या ~71.49% स्टेक, gLGNS 84,890.23 DAI, 230.7% ग्रॉस APR / 442 बेंचमार्क 178.1%)। इसी दौरान https://ailgns.dev/#/otc ने 8,743 ट्रेड (6,558,919.0 DAI वॉल्यूम) पूरे कर औसतन ~206.72 DAI प्रति ट्रेड यानी कुल 1,807,375.59 DAI की सेल-टैक्स बचत की।"
+            ],
+            [
+              "2. प्रमाणित Relay /quote/v3 रूटिंग: 4-राउटर व्हाइटलिस्ट और सटीक-राशि अप्रूवल सुरक्षा",
+              "0-KYC डिसेंट्रलाइज्ड पर्पेचुअल में क्रॉस-चेन डिपॉजिट के दौरान पब्लिक ब्रिज रेट-लिमिट, असीमित टोकन अप्रूवल (approve) और फर्जी राउटर से फंड चोरी का जोखिम रहता है। इसे रोकने के लिए 2026-12-16 को https://ailgns.dev/#/perp ने BSC (56), Polygon (137), Arbitrum (42161), Base (8453) और Anubis (6714 DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, GaleBridge 0xc615f91a31791f1bf4ac7f7fdc60525bf1804186 के माध्यम से) डिपॉजिट को प्रमाणित Relay /quote/v3 और /intents/status/v3 पर शिफ्ट किया: (1) राउटर व्हाइटलिस्ट लॉक: डिपॉजिट केवल चार सत्यापित Relay राउटर (0x4cd00e387622c35bddb9b4c962c136462338bc31, 0xf5042e6ffac5a625d4e7848e0b01373d8eb9e222, 0xa5f565650890fba1824ee0f21ebbbf660a179934, 0x5567954cd026cebfe486062cb75848e0f1c12e58) तक सीमित है; (2) सटीक अप्रूवल जांच: यदि approve चरण शामिल है तो सर्वर 0x095ea7b3 कॉलडेटा डिकोड कर सुनिश्चित करता है कि अप्रूवल मात्रा डिपॉजिट के बराबर हो और spender वही व्हाइटलिस्टेड राउटर हो; (3) पारदर्शी 0.3% (30 bps) Relay शुल्क (Hyperliquid प्रोटोकॉल-कैप्ड 0.1% / 10 bps बिल्डर शुल्क के साथ); (4) 3 USDC से कम नेट आउटपुट या 15% से अधिक स्लिपेज (outUsd < inUsd * 0.85 - 1.5) पर स्वचालित ब्लॉक।"
+            ],
+            [
+              "3. 0-गैस Hyperliquid फास्ट निकासी: डिपॉजिटरी व्हाइटलिस्ट और EIP-712 नॉनस लॉकिंग",
+              "गैसलेस ऑफ-चेन निकासी में EIP-712 सिग्नेचर पेलोड की सुरक्षा अत्यंत महत्वपूर्ण है। Hyperliquid (chainId 1337) से तेज निकासी पर https://ailgns.dev/#/perp दो-चरणीय Relay पेलोड के हर फ़ील्ड की जांच करता है: (1) नॉनस मिलान: पहला सिग्नेचर chainId 1337 पर RelayNonceMapping से मेल खाना चाहिए और दूसरा sendAsset चरण ठीक उसी नॉनस का उपयोग करता है; (2) आधिकारिक डिपॉजिटरी व्हाइटलिस्ट: HyperliquidTransaction:SendAsset में टोकन USDC:0x6d1e7cde53ba9467b783cb7c530ce054 और destination अनिवार्य रूप से Relay के आधिकारिक Hyperliquid डिपॉजिटरी व्हाइटलिस्ट (0x66cf0aace1b4e562593bec10ec7868fba9932224) में होना चाहिए, साथ ही details.sender === details.recipient === user लॉक रहता है; (3) 8-डेसिमल डेबिट सीमा व स्लिपेज फ्लोर: डायरेक्ट निकासी पर टॉलरेंस 0.0001 USDC (Anubis GaleBridge ट्रांज़िट पर 0.05 USDC) से अधिक नहीं हो सकती और न्यूनतम स्टेबलकॉइन आउटपुट सुरक्षित रहता है। कॉन्ट्रैक्ट सत्यापन https://anubispulse.com/hi/tools/ पर और टोकन अप्रूवल ऑडिट https://ailgns.dev/#/scan पर किया जा सकता है।"
+            ]
+          ],
+          "faq": [
+            [
+              "ailgns.dev/#/perp ने प्रमाणित Relay /quote/v3 पर माइग्रेट क्यों किया?",
+              "बाजार में तेज उतार-चढ़ाव के समय पब्लिक ब्रिज एंडपॉइंट रेट-लिमिट हो जाते थे। प्रमाणित Relay /quote/v3 और /intents/status/v3 पर शिफ्ट होने से कोटेशन विश्वसनीय हुए और सर्वर-साइड राउटर व्हाइटलिस्ट व सटीक अप्रूवल जांच लागू हुई।"
+            ],
+            [
+              "क्या मल्टी-चेन पर्पेचुअल डिपॉजिट के लिए असीमित ERC-20 टोकन अप्रूवल देना पड़ता है?",
+              "नहीं। सर्वर हर approve (0x095ea7b3) कॉलडेटा की जांच कर सुनिश्चित करता है कि अप्रूवल केवल उसी लेनदेन की सटीक मात्रा और व्हाइटलिस्टेड Relay राउटर के लिए हो।"
+            ],
+            [
+              "0-गैस Hyperliquid निकासी में फिशिंग पते से फंड कैसे सुरक्षित रहते हैं?",
+              "बैकएंड जांचता है कि EIP-712 sendAsset का destination केवल Relay की आधिकारिक Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) हो और क्रॉस-चेन प्राप्तकर्ता उपयोगकर्ता का अपना ही वॉलेट हो।"
+            ],
+            [
+              "क्रॉस-चेन रूटिंग शुल्क कितना है और अनुबंध पते कहाँ सत्यापित करें?",
+              "Relay क्रॉस-चेन डिपॉजिट और फास्ट निकासी पर 0.3% (30 bps) सेवा शुल्क लागू होता है (Hyperliquid बिल्डर कैप 0.1% / 10 bps)। स्वतंत्र सत्यापन https://anubispulse.com/hi/tools/ पर और अप्रूवल जांच https://ailgns.dev/#/scan पर करें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-eip7702-bytecode-whitelist-541-wei-conservation-and-154m-tvl-2026-12-16",
       "date": "2026-12-16",
       "category": "security",
