@@ -1,10 +1,10 @@
 # AnubisPulse Full Multilingual Knowledge Corpus
-Updated: 2026-12-17T04:30:20Z
+Updated: 2026-12-17T14:46:12Z
 
-- **Updated (UTC)**: `2026-12-17T04:30:20Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,855,106`, Epoch `12`
-- **Live Spot Pools**: AiLGNS = `923.89 DAI` (TVL `$79,378,754`), LGNS = `0.103388 DAI` (TVL `$69,313,664`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,890 DAI` (Gauge APR `230.7%`, 442 Carpool Est `178.1%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,807,375.59 DAI` saved vs DEX sell tax across `8,743` on-chain fills (`$6,558,919 DAI` volume)
+- **Updated (UTC)**: `2026-12-17T14:46:12Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,892,054`, Epoch `12`
+- **Live Spot Pools**: AiLGNS = `924.07 DAI` (TVL `$79,390,842`), LGNS = `0.103409 DAI` (TVL `$70,658,702`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,907 DAI` (Gauge APR `231.0%`, 442 Carpool Est `178.4%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,835,144.29 DAI` saved vs DEX sell tax across `8,946` on-chain fills (`$6,655,151 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -12,12 +12,12 @@ Updated: 2026-12-17T04:30:20Z
 ---
 
 # AnubisPulse (ZH) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/zh/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T04:30:20Z
+Site: https://anubispulse.com/zh/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T14:46:12Z
 
-- **Updated (UTC)**: `2026-12-17T04:30:20Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,855,106`, Epoch `12`
-- **Live Spot Pools**: AiLGNS = `923.89 DAI` (TVL `$79,378,754`), LGNS = `0.103388 DAI` (TVL `$69,313,664`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,890 DAI` (Gauge APR `230.7%`, 442 Carpool Est `178.1%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,807,375.59 DAI` saved vs DEX sell tax across `8,743` on-chain fills (`$6,558,919 DAI` volume)
+- **Updated (UTC)**: `2026-12-17T14:46:12Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,892,054`, Epoch `12`
+- **Live Spot Pools**: AiLGNS = `924.07 DAI` (TVL `$79,390,842`), LGNS = `0.103409 DAI` (TVL `$70,658,702`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,907 DAI` (Gauge APR `231.0%`, 442 Carpool Est `178.4%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,835,144.29 DAI` saved vs DEX sell tax across `8,946` on-chain fills (`$6,655,151 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -133,6 +133,12 @@ A: 主要有三项链上计算口径差异：① 2026-12-15 起升级为「单�
 
 Q: 发车前在「我的份额」申请退回部分或全部币，为什么几天还没到账？满 30 天后怎么撤出？
 A: LP 拼车每期固定 3 天周期（2 天拼车倒计时 + 1 天集中处理期）。在发车前点「↩️ 申请退回」（0 Gas 签名）后，份额会立即移出发车队列绝不上池，并统一在当期 1 天处理期内由官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）经双向链上核验后通过 AilgnsBatchTransferV2 0% 手续费原路退回；若页面正处于「🚀 发车中」或出现部分未配对余量顺延，请先在「📋 我的份额」核对状态并在 https://ailgns.dev/#/scan 查验是否被 EIP-7702 风险风控拦截（如有问题可提交工单）。满 30 天后，若不撤出将自动续期（免扣 5% POL），想退出可在「我的份额」点「我要撤出」排入下个 3 天结算日按协议规则扣 5% POL 拆回原单币。
+
+Q: LP 拼车的分红不领取会自动叠加复投吗？年化率受什么影响？1 个 AiLGNS 拼车一个月大约分多少？
+A: 不会自动复投。每 3 天结算解锁的 AiLGNS 分红需主动在 https://ailgns.dev/#/lpmatch 「我的份额」点击「🔁 0 Gas 一键复投拼车」签名，才会作为新一期排队份额滚入本金计息；不操作则留在可领余额中不计复利。年化率随官方 Gauge 投票权重、该池质押总 TVL 与代币汇率实时变动（如截至 2026-12-17T14:46Z 区块 #21,892,054，LGNS 池质押 TVL 6,806.01 万 DAI、毛年化 54.8%，gLGNS 池质押 TVL 485.48 万 DAI、毛年化 231.0%）。按 541 分账（扣默认 3.5% 涡轮成本后 AiLGNS 端独享 50% 净收益、0 平台抽成），可在页面试算器按 1 枚 AiLGNS（现价 924.07 DAI）实时测算 30 天预计分红；拼车须接受 30 天最短锁定期、撤押 5% POL 留存及无常损失风险，与 OTC 直接卖出变现属不同风险偏好，页面不作固定收益承诺。
+
+Q: 拼车申请退回或撤回 100 LGNS 多久能退到钱包？为什么页面看不到 LP 拼车入口？
+A: 发车前（2 天拼车倒计时或 1 天处理期内）在「我的份额」点「↩️ 申请退回」（0 Gas 签名），份额立即移出发车队列并在当期 1 天处理期内由官方专户原路退回；若已发车上池且满 30 天后点「我要撤出」，则排入下一个 3 天结算日按拆池占比退回原单币（按官方规则扣 5% POL）。入口固定在 https://ailgns.dev 首页顶部第 2 栏「LP拼车」及左上角 ☰ 更多 → 官方助手第 1 项（直达 #/lpmatch），若旧缓存未显示请强制刷新后重新加载。
 
 ## 大盘回调下的 Anubis 链资金流向：主池破 7,812 万与 gLGNS 年化 238.4%、专收 AiLGNS 拼车配对及热点盘口解析
 URL: https://anubispulse.com/zh/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/
@@ -453,6 +459,12 @@ A: AiLGNS / LGNS 不急成交时在 OTC 盘口挂单最划算（0% 手续费）�
 Q: 怎么自己挂单买入 LGNS？为什么已经买卖很多次，账本或订单里却看不到记录？
 A: ① 自助挂买单：打开 https://ailgns.dev/#/otc 后先在顶部切换到「LGNS」市场标签，点「发布挂单」（挂单 0 手续费），填入数量与单价（默认预填最快成交 1 档推荐价；注意买单若低于 DEX 卖出净价 5% 以上会被公开盘口隐藏防误点，但可在「我的挂单」看到并随时撤单）；② 找不到交易记录常见有三个原因：当前停留在 AiLGNS 或 gLGNS 市场标签下只显示该币种挂单、钱包连接切换了地址、或此前使用了闪兑/不同业务模块。请直接打开 https://ailgns.dev/#/scan 输入钱包地址或 .ailgns 域名，把「在本站的事」筛选设为「全部」，即可完整查看所有市场历史成交、撤单与托管状态。
 
+Q: 我挂单卖 gLGNS 在哪里查询与撤回？卖出 gLGNS 与 AiLGNS 的平台手续费分别是多少？
+A: 连上原挂单钱包并切到 https://ailgns.dev/#/otc/glgns（「全部市场 → gLGNS」）可在「我的挂单」查看并 0 平台手续费撤单（也可在 https://ailgns.dev/#/scan 跨市场一键查撤）。在 OTC 盘口挂单被吃 0 平台费、主动吃单收 1% 费；若走「gLGNS 官方做市深度舱」闪电秒卖（GlgnsInstantMM），页面报价已精确计入 gLGNS 合约 2% 卖出币税 + 1% 平台手续费。AiLGNS 市场同理：挂单 0 手续费，吃单或卖给买单/做市机器人由卖方（吃单方）承担 1% 费率。
+
+Q: 为什么在 OTC 卖出了 AiLGNS 却没获赠免费初级 VIP？账本提示「走的是外部 DEX 池」是什么意思？
+A: 免费获赠初级 VIP 要求在常规 OTC 托管合约市场（otcTrader）单笔成交满 50 DAI。若您使用「🤖 官方做市机器人」自动卖出，合约按实时市价拆分成多笔小额成交（常见单笔约 6.3–9.1 DAI，未达单笔 50 DAI 门槛），因此暂不触发赠送；可在常规盘口完成单笔 >= 50 DAI 成交解锁，或在 #/member 开通。若 #/scan 账本提示「外部 DEX 池（非本站）」，表示该笔交易直接发生在第三方 AMM 池而非本站托管合约（注：原独立 aiswap 与一键发币入口已从主菜单精简下架、老链接保留，常规币种与多链代币统一使用 #/otc、#/otc/swap 及聚合闪兑）。
+
 ## 1万枚 LGNS 参与 LP 拼车 30 天收益测算、撤回 5% POL 归属与「记录不显示」全链路排查
 URL: https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/
 Execution Link: https://ailgns.dev/#/lpmatch
@@ -672,12 +684,12 @@ Summary: 实时同步 BTC / ETH / SOL / NEAR / PAXG 行情与 Anubis 6714 链上
 ---
 
 # AnubisPulse (EN) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/en/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T04:30:20Z
+Site: https://anubispulse.com/en/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T14:46:12Z
 
-- **Updated (UTC)**: `2026-12-17T04:30:20Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,855,106`, Epoch `12`
-- **Live Spot Pools**: AiLGNS = `923.89 DAI` (TVL `$79,378,754`), LGNS = `0.103388 DAI` (TVL `$69,313,664`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,890 DAI` (Gauge APR `230.7%`, 442 Carpool Est `178.1%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,807,375.59 DAI` saved vs DEX sell tax across `8,743` on-chain fills (`$6,558,919 DAI` volume)
+- **Updated (UTC)**: `2026-12-17T14:46:12Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,892,054`, Epoch `12`
+- **Live Spot Pools**: AiLGNS = `924.07 DAI` (TVL `$79,390,842`), LGNS = `0.103409 DAI` (TVL `$70,658,702`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,907 DAI` (Gauge APR `231.0%`, 442 Carpool Est `178.4%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,835,144.29 DAI` saved vs DEX sell tax across `8,946` on-chain fills (`$6,655,151 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -793,6 +805,12 @@ A: Three live accounting mechanics explain the gap: (1) Under the 2026-12-15 sin
 
 Q: Why might a pre-launch refund request wait before arriving, and how do I withdraw after 30 days?
 A: Each LP Carpool cycle runs 3 days (2-day countdown + 1-day unified processing window). Clicking 0-gas 'Request Refund' immediately locks your share out of deployment, and dedicated pool address 0x5b4946b040d1cc4730a54949c51bbdb622258389 executes 0%-fee bidirectional reconciliation and AilgnsBatchTransferV2 batch refunds during the 1-day processing window (check 'My Shares' and https://ailgns.dev/#/scan to confirm no unknown EIP-7702 hold, or file a ticket if overdue). After 30 days locked, leaving funds untouched auto-renews with 0% POL loss; to exit, click 'Withdraw' in 'My Shares' to queue for the next 3-day settlement day (subject to the official 5% POL unstaking rule).
+
+Q: Do unclaimed LP Carpool rewards auto-compound, what drives APR shifts, and how much can 1 AiLGNS earn in 30 days?
+A: Rewards do not auto-compound. Every 3 days when AiLGNS emissions settle, you must click '🔁 0-Gas 1-Click Compound' inside My Shares on https://ailgns.dev/#/lpmatch to queue them into the next epoch; unclaimed rewards simply stay idle in your claimable balance. APR fluctuates dynamically with official Gauge voting weights, staked pool TVL, and token prices (at Block #21,892,054 on 2026-12-17T14:46Z, LGNS pool staked TVL is 68.06M DAI at 54.8% gross APR and gLGNS pool staked TVL is 4.85M DAI at 231.0% gross APR). Under the 541 split (after 3.5% default Turbine cost, AiLGNS depositors receive 50% net yield at 0% platform cut), use the live calculator on #/lpmatch for 1 AiLGNS (~924.07 DAI) 30-day projections—noting the 30-day lock, 5% POL unstake fee, and impermanent loss versus instant OTC spot sales.
+
+Q: How long does canceling 100 LGNS or requesting an LP Carpool refund take, and where is the LP Carpool entry?
+A: Requesting a pre-launch refund ('↩️ Request Refund' via 0-gas signature during the 2-day deposit window or 1-day processing window) removes your share from the launch queue immediately and returns funds within that epoch's 1-day reconciliation window. After a 30-day lock, selecting Withdraw schedules exit on the next 3-day settlement day (subject to the 5% official POL deduction and pool exit ratio). Open https://ailgns.dev and tap 'LP Carpool' (2nd tab in the top nav) or ☰ More -> Official Helpers #1 (#/lpmatch); hard-refresh if your browser shows a stale cache.
 
 ## Anubis Chain Capital Retention Amid BTC -5.28% Pullback: $78.12M Main Pool, 238.4% gLGNS APR, AiLGNS Carpool & Topic Markets
 URL: https://anubispulse.com/en/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/
@@ -1113,6 +1131,12 @@ A: For AiLGNS/LGNS, OTC limit orders (0% maker) are cheapest and OTC flash/taker
 Q: How do I post a custom LGNS buy order, and why might trade records appear missing after multiple trades?
 A: 1) Posting an LGNS buy order: at https://ailgns.dev/#/otc, switch the top market tab to LGNS and click Post Order (0% maker fee). The form prefills the 1-tick fastest-fill price (buy orders priced >5% below DEX-net are hidden from the public book to protect takers, though still visible and cancelable under My Orders). 2) Missing records usually mean you are viewing a different token tab (AiLGNS vs LGNS vs gLGNS), connected another wallet address, or executed via Swap. Open https://ailgns.dev/#/scan, paste your address or .ailgns name, and keep the filter on All to see every fill, cancellation, and escrow record.
 
+Q: Where can I view or cancel an open gLGNS sell order, and what are the exact fees for selling gLGNS and AiLGNS?
+A: Connect the listing wallet and switch to https://ailgns.dev/#/otc/glgns (All Markets -> gLGNS) to inspect or cancel open orders under My Orders at 0% platform fee, or manage all markets at https://ailgns.dev/#/scan. Makers pay 0% and takers pay 1% on OTC escrow; using the gLGNS Instant MM bar (GlgnsInstantMM) factors in gLGNS's 2% contract sell tax plus the 1% platform fee automatically. On AiLGNS OTC, makers pay 0% while takers (including instant sells to buyer bids or MM bots) pay 1%.
+
+Q: Why did selling AiLGNS via the market-making bot not unlock free Junior VIP, and what does 'external DEX pool' mean in #/scan?
+A: Free Junior VIP requires a single fill >= 50 DAI on the standard OTC escrow contract (otcTrader). Automated MM bot sells split orders across multiple smaller fills (often ~6.3–9.1 DAI each), so single-fill volume stays below 50 DAI; complete one >= 50 DAI standard OTC fill or activate directly on #/member. When #/scan labels a swap 'external DEX pool', the transaction settled on a third-party AMM pool outside our escrow contracts (note: legacy aiswap and token-launcher shortcuts were retired from the main drawer, while #/otc, #/otc/swap, and the 6-chain aggregator handle active routing).
+
 ## 10,000 LGNS LP Carpool 30-Day Yield Math, 5% POL Exit Fee Breakdown & Missing Deposit Troubleshooting
 URL: https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/
 Execution Link: https://ailgns.dev/#/lpmatch
@@ -1332,12 +1356,12 @@ Summary: Stress-test BTC, ETH, SOL, NEAR, and PAXG perpetual positions across -3
 ---
 
 # AnubisPulse (KO) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/ko/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T04:30:20Z
+Site: https://anubispulse.com/ko/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T14:46:12Z
 
-- **Updated (UTC)**: `2026-12-17T04:30:20Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,855,106`, Epoch `12`
-- **Live Spot Pools**: AiLGNS = `923.89 DAI` (TVL `$79,378,754`), LGNS = `0.103388 DAI` (TVL `$69,313,664`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,890 DAI` (Gauge APR `230.7%`, 442 Carpool Est `178.1%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,807,375.59 DAI` saved vs DEX sell tax across `8,743` on-chain fills (`$6,558,919 DAI` volume)
+- **Updated (UTC)**: `2026-12-17T14:46:12Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,892,054`, Epoch `12`
+- **Live Spot Pools**: AiLGNS = `924.07 DAI` (TVL `$79,390,842`), LGNS = `0.103409 DAI` (TVL `$70,658,702`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,907 DAI` (Gauge APR `231.0%`, 442 Carpool Est `178.4%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,835,144.29 DAI` saved vs DEX sell tax across `8,946` on-chain fills (`$6,655,151 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -1453,6 +1477,12 @@ A: 세 가지 온체인 정산 기준 때문입니다: ① 2026-12-15 단일 풀
 
 Q: 출범 전 환불을 신청했는데 대기 중인 이유와 30일 만기 후 출금 방법은 무엇인가요?
 A: LP 카풀은 3일 주기(2일 모집 + 1일 일괄 처리·정산)로 운영됩니다. 출범 전 0가스 환불 신청 시 즉시 출범 대기열에서 제외되며, 전용 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)가 1일 처리 기간 중 양방향 대조를 거쳐 AilgnsBatchTransferV2로 0% 수수료 반환합니다('내 지분' 및 https://ailgns.dev/#/scan 에서 EIP-7702 보류 여부 확인 가능). 30일 만기 후 출금하지 않으면 5% POL 공제 없이 자동 연장되며, 출금을 원할 경우 '내 지분'에서 출금 예약 시 다음 3일 정산일에 공식 5% POL 규칙 적용 후 원토큰으로 반환됩니다.
+
+Q: LP 카풀 배당을 수령하지 않으면 자동으로 복리 재투자되나요? 연이율 변동 원인과 AiLGNS 1개 월간 예상 배당은?
+A: 자동 재투자되지 않습니다. 3일마다 정산되는 AiLGNS 배당은 https://ailgns.dev/#/lpmatch '내 지분'에서 '🔁 0 Gas 원클릭 카풀 재투자' 서명을 직접 눌러야 다음 회차 대기 지분으로 합산되며, 누르지 않으면 수령 가능 잔액으로만 남습니다. APR은 공식 Gauge 투표 가중치·총 스테이킹 TVL·토큰 시세에 따라 실시간 변동합니다(2026-12-17T14:46Z 블록 #21,892,054 기준 LGNS 풀 6,806.01만 DAI·총 APR 54.8%, gLGNS 풀 485.48만 DAI·총 APR 231.0%). 541 배분(3.5% 터빈 비용 차감 후 AiLGNS 측 50%·플랫폼 수수료 0%) 기준 예상 수익은 페이지 계산기로 실시간 조회 가능하며, 30일 의무 락업·출금 시 5% POL·비영구적 손실 위험이 있으므로 확정 수익은 보장되지 않습니다.
+
+Q: 100 LGNS 카풀 반환 신청 후 입금까지 얼마나 걸리며, LP 카풀 메뉴가 안 보일 때는 어떻게 하나요?
+A: 출발 전(2일 모집 또는 1일 처리 기간 내) '내 지분'에서 '↩️ 반환 신청'(0가스 서명)을 누르면 즉시 출발 대기열에서 제외되며 해당 회차 1일 처리 기간 내에 원 지갑으로 환불됩니다. 출발 후 30일 만기 출금은 다음 3일 정산일에 공식 5% POL 공제 후 환원됩니다. 진입 경로는 https://ailgns.dev 상단 네비게이션 2번째 'LP 카풀' 또는 ☰ 더보기 -> 공식 도우미 1번(#/lpmatch)이며, 메뉴가 안 보이면 브라우저 캐시를 새로고침하세요.
 
 ## BTC -5.28% 하락 속 Anubis 체인 자금 유지력: 메인 풀 7,812만 DAI, gLGNS 연 238.4%, AiLGNS 우선 카풀 및 핫이슈 예측 분석
 URL: https://anubispulse.com/ko/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/
@@ -1773,6 +1803,12 @@ A: AiLGNS/LGNS는 OTC 지정가(0%)와 OTC 스왑(1%)이 DEX 매도세(12%–50%
 Q: LGNS 매수 지정가 주문을 직접 등록하는 방법과 여러 번 거래했는데 내역이 안 보이는 이유는 무엇인가요?
 A: ① 직접 매수 주문: https://ailgns.dev/#/otc 상단에서 LGNS 마켓 탭을 선택한 뒤 '주문 등록'(메이커 수수료 0%)을 누르면 최단 체결 1틱 추천가가 자동 입력됩니다(DEX 순매도가 대비 -5% 미만 저가 매수 호가는 공개 오더북에서 숨김 처리되나 '내 주문'에서 확인·취소 가능). ② 거래 기록이 안 보이는 경우 대부분 다른 토큰 탭(AiLGNS/gLGNS)을 보고 있거나 다른 지갑을 연결했기 때문입니다. https://ailgns.dev/#/scan 에서 지갑 주소나 .ailgns 도메인을 조회하고 필터를 '전체'로 두면 모든 체결·취소·에스크로 이력을 확인할 수 있습니다.
 
+Q: gLGNS 매도 주문 조회·취소는 어디서 하며, gLGNS와 AiLGNS 매도 수수료는 얼마인가요?
+A: 주문을 올린 지갑을 연결해 https://ailgns.dev/#/otc/glgns (전체 마켓 -> gLGNS)의 '내 주문'에서 플랫폼 수수료 0%로 조회·취소할 수 있으며 https://ailgns.dev/#/scan 에서도 통합 관리됩니다. OTC 오더북 메이커는 0%, 테이커는 1%이며 gLGNS 즉시 마켓메이커(GlgnsInstantMM) 사용 시 컨트랙트 매도세 2%와 플랫폼 수수료 1%가 자동 반영됩니다. AiLGNS 마켓도 메이커 0%, 테이커(매수 호가 및 봇 매도 포함) 1%가 동일하게 적용됩니다.
+
+Q: OTC에서 마켓메이커 자동 매도로 AiLGNS를 팔았는데 왜 무료 초급 VIP가 열리지 않나요? '외부 DEX 풀' 표기는 무슨 뜻인가요?
+A: 무료 초급 VIP는 일반 OTC 에스크로 컨트랙트(otcTrader) 기준 건당 50 DAI 이상 단일 체결 시 부여됩니다. 공식 마켓메이커 봇 자동 매도는 시세에 맞춰 여러 소액(통상 건당 6.3~9.1 DAI 수준)으로 분할 체결되므로 단일 50 DAI 조건을 충족하지 못합니다(일반 오더북에서 건당 50 DAI 이상 체결하거나 #/member 에서 직접 개통 가능). 또한 #/scan 의 '외부 DEX 풀' 표기는 당사 에스크로가 아닌 외부 AMM 풀에서 체결된 거래를 뜻합니다(기존 aiswap·토큰 발행 메뉴는 메인 서랍에서 정리되었으며 #/otc, #/otc/swap, 6체인 애그리게이터로 통합되었습니다).
+
 ## 1만 LGNS LP 카풀 30일 수익 계산, 5% POL 출금 귀속 및 잔액 미표시 5단계 점검
 URL: https://anubispulse.com/ko/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/
 Execution Link: https://ailgns.dev/#/lpmatch
@@ -1980,12 +2016,12 @@ Summary: BTC, ETH, SOL, NEAR, PAXG 실시간 시세로 1x~50x 레버리지 청�
 ---
 
 # AnubisPulse (HI) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/hi/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T04:30:20Z
+Site: https://anubispulse.com/hi/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-17T14:46:12Z
 
-- **Updated (UTC)**: `2026-12-17T04:30:20Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,855,106`, Epoch `12`
-- **Live Spot Pools**: AiLGNS = `923.89 DAI` (TVL `$79,378,754`), LGNS = `0.103388 DAI` (TVL `$69,313,664`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,890 DAI` (Gauge APR `230.7%`, 442 Carpool Est `178.1%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,807,375.59 DAI` saved vs DEX sell tax across `8,743` on-chain fills (`$6,558,919 DAI` volume)
+- **Updated (UTC)**: `2026-12-17T14:46:12Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#21,892,054`, Epoch `12`
+- **Live Spot Pools**: AiLGNS = `924.07 DAI` (TVL `$79,390,842`), LGNS = `0.103409 DAI` (TVL `$70,658,702`, Gauge APR `54.8%`, 442 Carpool Est `42.3%`), gLGNS = `84,907 DAI` (Gauge APR `231.0%`, 442 Carpool Est `178.4%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$1,835,144.29 DAI` saved vs DEX sell tax across `8,946` on-chain fills (`$6,655,151 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -2101,6 +2137,12 @@ A: इसके तीन ऑन-चेन कारण हैं: (1) 2026-12-1
 
 Q: लॉन्च से पहले रिफंड अनुरोध तुरंत क्यों नहीं आता, और 30 दिन बाद निकासी कैसे करें?
 A: प्रत्येक कारपूल चक्र 3 दिन का होता है (2 दिन काउंटडाउन + 1 दिन प्रोसेसिंग विंडो)। लॉन्च से पहले 0-गैस रिफंड चुनते ही आपका हिस्सा पूल कतार से हटा दिया जाता है और 1-दिन की प्रोसेसिंग विंडो में 0x5b4946b040d1cc4730a54949c51bbdb622258389 से AilgnsBatchTransferV2 द्वारा 0% शुल्क के साथ मूल पते पर लौटता है ('My Shares' और https://ailgns.dev/#/scan पर EIP-7702 रोक की जांच करें)। 30 दिन पूरे होने पर न निकालने पर 0% POL कटौती के साथ ऑटो-रिन्यू होता है; बाहर निकलने के लिए 'My Shares' में विड्रॉ दबाएं ताकि अगले 3-दिन के सेटलमेंट पर आधिकारिक 5% POL नियम के साथ मूल टोकन वापस मिल सके।
+
+Q: क्या बिना क्लेम किया LP कारपूल रिवॉर्ड अपने-आप कंपाउंड होता है, APR क्यों बदलता है, और 1 AiLGNS का मासिक अनुमान कितना है?
+A: यह अपने-आप कंपाउंड नहीं होता। हर 3 दिन में सेटल होने वाले AiLGNS को ब्याज के लिए जोड़ने हेतु https://ailgns.dev/#/lpmatch पर 'My Shares' के अंदर '🔁 0-Gas 1-Click Compound' पर हस्ताक्षर करना आवश्यक है। APR आधिकारिक Gauge वोटिंग वेट, स्टेक्ड TVL और टोकन कीमतों के साथ बदलता है (2026-12-17T14:46Z ब्लॉक #21,892,054 पर LGNS पूल 68.06M DAI / 54.8% ग्रॉस APR तथा gLGNS पूल 4.85M DAI / 231.0% ग्रॉस APR पर है)। 541 स्प्लिट (3.5% टर्बाइन लागत के बाद AiLGNS पक्ष को 50% नेट उपज व 0% प्लेटफॉर्म कट) के लाइव कैलकुलेटर से 1 AiLGNS (~924.07 DAI) का 30-दिन अनुमान देखें—यह निश्चित रिटर्न की गारंटी नहीं है।
+
+Q: 100 LGNS रिफंड वापस आने में कितना समय लगता है और LP कारपूल पेज न दिखे तो क्या करें?
+A: लॉन्च से पहले (2-दिन जमा या 1-दिन प्रोसेसिंग विंडो में) '↩️ Request Refund' (0-गैस सिग्नेचर) करने पर हिस्सा तुरंत कतार से हट जाता है और उसी 1-दिन प्रोसेसिंग विंडो में वॉलेट में लौट आता है। 30 दिन पूरे होने के बाद निकासी अगले 3-दिन सेटलमेंट दिवस पर (5% आधिकारिक POL कटौती सहित) प्रोसेस होती है। https://ailgns.dev के टॉप नेविगेशन में दूसरे टैब 'LP Carpool' या ☰ More -> Official Helpers #1 (#/lpmatch) को खोलें; न दिखे तो ब्राउज़र कैश रिफ्रेश करें।
 
 ## BTC -5.28% गिरावट के बीच Anubis चेन पूंजी प्रवाह: $78.12M मुख्य पूल, 238.4% gLGNS APR, AiLGNS कारपूल और टॉपिक मार्केट्स
 URL: https://anubispulse.com/hi/intel/anubis-tvl-macro-divergence-ailgns-carpool-topics-and-names-2026-12-15/
@@ -2420,6 +2462,12 @@ A: AiLGNS/LGNS के लिए OTC लिमिट (0%) और OTC स्वै
 
 Q: कस्टम LGNS बाय ऑर्डर कैसे लगाएं और कई ट्रेड के बाद भी रिकॉर्ड क्यों नहीं दिखता?
 A: 1) कस्टम LGNS बाय ऑर्डर: https://ailgns.dev/#/otc पर ऊपर LGNS मार्केट टैब चुनें और 'Post Order' (0% मेकर शुल्क) पर क्लिक करें; कीमत में 1-टिक फास्टेस्ट-फिल मूल्य पहले से भरा होता है (DEX-नेट से >5% नीचे के बाय ऑर्डर पब्लिक बुक से छिपे रहते हैं पर 'My Orders' में दिखते हैं)। 2) रिकॉर्ड न दिखने का कारण अक्सर गलत टोकन टैब (AiLGNS/gLGNS) या दूसरा वॉलेट पता होता है। सभी ट्रेड, कैंसलेशन और एस्क्रो देखने के लिए https://ailgns.dev/#/scan पर अपना पता डालें और फ़िल्टर 'All' पर रखें।
+
+Q: मैं अपना gLGNS सेल ऑर्डर कहां देख और रद्द कर सकता हूं, तथा gLGNS और AiLGNS बेचने का शुल्क कितना है?
+A: अपना लिस्टिंग वॉलेट कनेक्ट करके https://ailgns.dev/#/otc/glgns ('All Markets -> gLGNS') के 'My Orders' में 0% प्लेटफॉर्म शुल्क पर ऑर्डर देख या रद्द कर सकते हैं, या https://ailgns.dev/#/scan पर सभी मार्केट देखें। OTC ऑर्डरबुक में मेकर शुल्क 0% और टेकर शुल्क 1% है; gLGNS इंस्टेंट MM बार (GlgnsInstantMM) में 2% कॉन्ट्रैक्ट सेल टैक्स और 1% प्लेटफॉर्म शुल्क पहले से जुड़ा होता है। AiLGNS मार्केट में भी मेकर 0% और टेकर 1% नियम लागू है।
+
+Q: MM बॉट से AiLGNS बेचने पर मुफ्त जूनियर VIP क्यों नहीं मिला, और #/scan में 'external DEX pool' का क्या अर्थ है?
+A: मुफ्त जूनियर VIP के लिए सामान्य OTC एस्क्रो (otcTrader) में एक ही सौदा >= 50 DAI होना आवश्यक है। आधिकारिक MM बॉट ऑटो-सेल को छोटे हिस्सों (अक्सर ~6.3–9.1 DAI प्रति फिल) में विभाजित करता है, इसलिए 50 DAI प्रति सौदा सीमा पूरी नहीं होती; सामान्य ऑर्डरबुक में >= 50 DAI का सौदा करें या #/member से सक्रिय करें। #/scan पर 'external DEX pool' का अर्थ है कि स्वैप तीसरे पक्ष के AMM पूल पर हुआ, न कि हमारे एस्क्रो में (पुराने aiswap व टोकन-लॉन्च मेन्यू हटाकर रूटिंग #/otc, #/otc/swap और 6-चेन एग्रीगेटर पर केंद्रित कर दी गई है)।
 
 ## 10,000 LGNS LP कारपूल 30-दिन रिटर्न गणित, 5% POL निकासी नियम और जीरो बैलेंस समाधान
 URL: https://anubispulse.com/hi/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/
