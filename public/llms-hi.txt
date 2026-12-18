@@ -673,6 +673,10 @@ A: Anubis चेन पर ट्रांसफरेबल DAI कॉन्ट
 Q: क्या .ailgns डोमेन रजिस्टर करने के बाद प्राइमरी सेट करना ज़रूरी है?
 A: हां, https://ailgns.dev/#/names में प्राइमरी सेट करने के बाद ही एक्सप्लोरर पर नाम दिखता है।
 
+## [Interactive Tool] AI क्रिप्टो हैक जोखिम कैलकुलेटर
+URL: https://anubispulse.com/hi/lab/ai-crypto-hack-risk/
+Summary: अपने पोर्टफोलियो मूल्य और सुरक्षा आदतों के आधार पर AI-संचालित क्रिप्टो हैक से संभावित नुकसान का अनुमान लगाएं। बुद्धिमान खतरों के युग में सुरक्षित रहें।
+
 ## [Interactive Tool] AI एजेंट बर्न रेट कैलकुलेटर और 7-मॉडल API लागत तुलना (2026)
 URL: https://anubispulse.com/hi/lab/agent-burn-rate/
 Summary: GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Neon, Meta Muse Spark 1.3 और लोकल Qwen4 की मासिक API लागत, कैश बचत और ऑन-चेन बजट की 10 सेकंड में तुलना करें और शेयर कार्ड बनाएं।

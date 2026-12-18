@@ -1,14 +1,131 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-16T19:30:00Z",
+  "updated_utc": "2026-12-18T03:01:58Z",
   "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
   "products": [
+    {
+      "slug": "ai-crypto-hack-risk",
+      "kind": "custom_calc",
+      "category": "ai-crypto",
+      "date": "2026-12-18",
+      "council_sponsors": [
+        "Grok 4.7",
+        "DeepSeek V4 Pro",
+        "Meta Muse Spark 1.3"
+      ],
+      "from_tag": "ap_ailgns",
+      "cta_url": "https://ailgns.dev/?from=ap_ailgns",
+      "pro_dai": 1,
+      "output_multiplier": 0.45,
+      "inputs": [
+        {
+          "id": "x1",
+          "label": {
+            "zh": "加密货币投资组合价值",
+            "en": "Crypto Portfolio Value",
+            "ko": "암호화폐 포트폴리오 가치",
+            "hi": "क्रिप्टो पोर्टफोलियो मूल्य"
+          },
+          "min": 100,
+          "max": 50000,
+          "step": 100,
+          "default": 5000,
+          "unit": "USD"
+        },
+        {
+          "id": "x2",
+          "label": {
+            "zh": "安全评分",
+            "en": "Security Score",
+            "ko": "보안 점수",
+            "hi": "सुरक्षा स्कोर"
+          },
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 20,
+          "unit": "%"
+        }
+      ],
+      "keywords": [
+        "AI黑客风险",
+        "AI crypto hack risk",
+        "AI 해킹 위험",
+        "AI हैक जोखिम"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI加密黑客风险计算器",
+          "shortName": "AI黑客风险",
+          "summary": "基于您的加密货币投资组合和安全习惯，估算AI驱动黑客攻击的潜在损失风险。提高安全意识，保护数字资产。",
+          "ctaLabel": "计算风险",
+          "ctaNote": "了解如何保护您的资产免受AI攻击",
+          "faq": [
+            [
+              "AI如何增加黑客风险？",
+              "AI可以自动化钓鱼攻击、生成深度伪造身份，并快速扫描漏洞，使黑客攻击更高效。"
+            ],
+            [
+              "如何提高安全评分？",
+              "使用硬件钱包、启用双因素认证、定期更新软件，并警惕可疑链接。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI Crypto Hack Risk Calculator",
+          "shortName": "AI Hack Risk",
+          "summary": "Estimate your potential loss from AI-powered crypto hacks based on your portfolio value and security practices. Stay safe in the age of intelligent threats.",
+          "ctaLabel": "Calculate Risk",
+          "ctaNote": "Learn how to protect your assets from AI attacks",
+          "faq": [
+            [
+              "How does AI increase hack risk?",
+              "AI automates phishing, generates deepfakes, and rapidly scans for vulnerabilities, making attacks more efficient."
+            ],
+            [
+              "How can I improve my security score?",
+              "Use hardware wallets, enable 2FA, update software regularly, and avoid suspicious links."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 암호화폐 해킹 위험 계산기",
+          "shortName": "AI 해킹 위험",
+          "summary": "포트폴리오 가치와 보안 관행을 기반으로 AI 기반 암호화폐 해킹으로 인한 잠재적 손실을 추정합니다. 지능형 위협으로부터 안전을 유지하세요.",
+          "ctaLabel": "위험 계산",
+          "ctaNote": "AI 공격으로부터 자산을 보호하는 방법 알아보기",
+          "faq": [
+            [
+              "AI가 해킹 위험을 어떻게 증가시키나요?",
+              "AI는 피싱을 자동화하고, 딥페이크를 생성하며, 취약점을 빠르게 스캔하여 공격을 더 효율적으로 만듭니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI क्रिप्टो हैक जोखिम कैलकुलेटर",
+          "shortName": "AI हैक जोखिम",
+          "summary": "अपने पोर्टफोलियो मूल्य और सुरक्षा आदतों के आधार पर AI-संचालित क्रिप्टो हैक से संभावित नुकसान का अनुमान लगाएं। बुद्धिमान खतरों के युग में सुरक्षित रहें।",
+          "ctaLabel": "जोखिम की गणना करें",
+          "ctaNote": "AI हमलों से अपनी संपत्ति की सुरक्षा करना सीखें",
+          "faq": [
+            [
+              "AI हैक जोखिम को कैसे बढ़ाता है?",
+              "AI फ़िशिंग को स्वचालित करता है, डीपफ़ेक उत्पन्न करता है, और कमजोरियों के लिए तेज़ी से स्कैन करता है, जिससे हमले अधिक कुशल हो जाते हैं।"
+            ]
+          ]
+        }
+      }
+    },
     {
       "slug": "agent-burn-rate",
       "kind": "agent_burn",
       "category": "ai-crypto",
       "date": "2026-12-16",
-      "council_sponsors": ["GPT-6.3 Astra", "Meta Muse Spark 1.3", "DeepSeek V4 Pro"],
+      "council_sponsors": [
+        "GPT-6.3 Astra",
+        "Meta Muse Spark 1.3",
+        "DeepSeek V4 Pro"
+      ],
       "from_tag": "ap_agent",
       "cta_url": "https://ailgns.dev/?from=ap_agent",
       "pro_dai": 1,
@@ -104,7 +221,12 @@
       "kind": "perp_stress_otc",
       "category": "ai-crypto",
       "date": "2026-12-16",
-      "council_sponsors": ["Grok 4.7", "GPT-6.3 Astra", "Gemini 4 Neon", "Meta Muse Spark 1.3"],
+      "council_sponsors": [
+        "Grok 4.7",
+        "GPT-6.3 Astra",
+        "Gemini 4 Neon",
+        "Meta Muse Spark 1.3"
+      ],
       "from_tag": "ap_perp",
       "cta_url": "https://ailgns.dev/#/perp?from=ap_perp",
       "pro_dai": 1,
