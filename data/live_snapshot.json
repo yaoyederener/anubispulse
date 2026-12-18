@@ -1,24 +1,24 @@
 {
-  "updated_utc": "2026-12-18T04:30:18Z",
+  "updated_utc": "2026-12-18T14:46:12Z",
   "updated_date": "2026-12-18",
   "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
   "anubis": {
     "chain_id": 6714,
-    "block_number": 21941478,
+    "block_number": 21978426,
     "epoch": 12,
-    "ailgns_price_dai": 925.87,
-    "ailgns_dai_tvl_dai": 80037726.47,
-    "lgns_price_dai": 0.10361,
-    "glgns_price_dai": 85072.38,
+    "ailgns_price_dai": 925.51,
+    "ailgns_dai_tvl_dai": 80026360.03,
+    "lgns_price_dai": 0.10357,
+    "glgns_price_dai": 85039.04,
     "pools": {
       "lgns": {
         "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
         "symbol": "LGNS",
-        "price_dai": 0.10361,
-        "reserve_ailgns": 38756.4603,
-        "reserve_token": 346331216.51,
-        "tvl_dai": 71766974.11,
-        "staked_tvl_dai": 70516103.01,
+        "price_dai": 0.10357,
+        "reserve_ailgns": 39333.7347,
+        "reserve_token": 351489792.36,
+        "tvl_dai": 72807395.43,
+        "staked_tvl_dai": 70459310.12,
         "gauge_active": true,
         "gross_apr_pct": 53.0,
         "carpool_442_est_apr_pct": 40.9
@@ -26,14 +26,14 @@
       "glgns": {
         "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
         "symbol": "gLGNS",
-        "price_dai": 85072.38,
-        "reserve_ailgns": 3693.5845,
-        "reserve_token": 40.1985,
-        "tvl_dai": 6839566.48,
-        "staked_tvl_dai": 4895669.1,
+        "price_dai": 85039.04,
+        "reserve_ailgns": 3708.5386,
+        "reserve_token": 40.3613,
+        "tvl_dai": 6864566.48,
+        "staked_tvl_dai": 4890285.0,
         "gauge_active": true,
-        "gross_apr_pct": 229.6,
-        "carpool_442_est_apr_pct": 177.2
+        "gross_apr_pct": 229.7,
+        "carpool_442_est_apr_pct": 177.3
       }
     }
   },
@@ -44,16 +44,16 @@
   },
   "macro_crypto": {
     "BTC": {
-      "price_usd": 44711.0,
-      "change_24h_pct": -0.68
+      "price_usd": 44467.0,
+      "change_24h_pct": -1.77
     },
     "ETH": {
-      "price_usd": 1427.91,
-      "change_24h_pct": 2.25
+      "price_usd": 1446.83,
+      "change_24h_pct": 0.27
     },
     "SOL": {
-      "price_usd": 55.63,
-      "change_24h_pct": 0.23
+      "price_usd": 55.36,
+      "change_24h_pct": -2.5
     }
   }
 }
