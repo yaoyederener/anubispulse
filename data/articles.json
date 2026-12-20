@@ -2,6 +2,150 @@
   "version": 1,
   "articles": [
     {
+      "slug": "anubis-epoch-13-7m-otc-volume-1909k-tax-saved-and-166m-tvl-2026-12-20",
+      "date": "2026-12-20",
+      "category": "otc",
+      "target_ailgns_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Anubis Epoch 13 区块 22157421 1.66亿 DAI TVL",
+        "AiLGNS OTC 成交额 701万 DAI 累计省税 190.9万 DAI 9644笔",
+        "LGNS DEX 卖出税 vs 非托管 OTC 挂单 0% 吃单 1%",
+        "Anubis Epoch 13 Block 22157421 7M DAI OTC volume 1.9M tax saved",
+        "Anubis Epoch 13 블록 22157421 OTC 701만 DAI 190만 DAI 절세",
+        "अनूबिस Epoch 13 ब्लॉक 22157421 7M DAI OTC वॉल्यूम 1.9M टैक्स बचत"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Anubis 跨入 Epoch 13（区块 #22,157,421）：三池 TVL 逼近 1.66 亿 DAI，非托管 OTC 成交破 700 万、省税破 190 万 DAI",
+          "summary": "依据 2026-12-20T16:30:23Z Anubis 主网（Chain ID 6714）区块 #22,157,421 实盘快照：主网已正式推进至 Epoch 13，核心三池合并 TVL 升至 165,979,820.59 DAI（12 小时净增 1,386,216.09 DAI）——其中 AiLGNS/DAI 主池 81,310,700.10 DAI（AiLGNS 现价 928.75 DAI），AiLGNS/LGNS 池跳升 135.15 万至 77,692,420.06 DAI（LGNS 0.103933 DAI，Gauge 质押 75,028,970.93 DAI / 96.57%），AiLGNS/gLGNS 池 6,976,700.43 DAI（gLGNS 85,337.24 DAI，Gauge 质押 4,972,583.25 DAI / 71.27%）。同期非托管 OTC 正式站上双里程碑：累计成交额突破 700 万 DAI（7,010,844.00 DAI / 9,644 笔），累计省税突破 190 万 DAI（1,909,197.99 DAI）。独立情报站 anubispulse.com 结合当前实盘数据，拆解 Epoch 13 流动性结构变化与 OTC 省税路由机制。",
+          "sections": [
+            [
+              "一、Epoch 13 开启与区块 #22,157,421 实盘：三池净增 138.6 万 DAI 逼近 1.66 亿关口",
+              "截至 2026-12-20T16:30:23Z（区块 #22,157,421，Epoch 13），外部主流现货继续温和承压（BTC $46,506.0 / -1.41%、ETH $1,539.46 / -1.42%、SOL $59.96 / -0.50%），但 Anubis 公链（Chain ID 6714）核心三池合并 TVL 在 12 小时内继续净增 1,386,216.09 DAI，达到 165,979,820.59 DAI，逼近 1.66 亿 DAI 整数关口：① AiLGNS/DAI 主池（0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0）锁仓 81,310,700.10 DAI，AiLGNS 池价稳步抬升至 928.75 DAI；② AiLGNS/LGNS 池（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2）成为本轮增量主力，TVL 从 76,340,929.96 DAI 增至 77,692,420.06 DAI（+1,351,490.10 DAI），池内储备扩至 41,826.1704 AiLGNS 与 373,762,422.69 LGNS（LGNS 现价 0.103933 DAI）。由于新注入的约 135 万 DAI 流动性尚未全部转入 GaugeLPManager（当前 Gauge 已质押 75,028,970.93 DAI），LGNS 池质押率由 98.29% 阶段性回落至 96.57%，静态周预算毛年化小幅回升至 50.0%（442 拼车参考 38.6%）；③ AiLGNS/gLGNS 池（0xbfaae809c1803ec4ae73a506309b3036c48d65a8）TVL 升至 6,976,700.43 DAI（储备 3,755.9476 AiLGNS 与 40.8772 gLGNS，gLGNS 现价 85,337.24 DAI），Gauge 质押 4,972,583.25 DAI（71.27%），静态毛年化 226.7%（442 拼车参考 175.0%）。"
+            ],
+            [
+              "二、非托管 OTC 突破 700 万 DAI 成交与 190 万 DAI 省税：每 10,000 DAI 交易省多少成本？",
+              "截至本次快照，社区执行工具站 https://ailgns.dev/#/otc 公开链上统计已正式跨过两大整数关口：累计成交额达 7,010,844.00 DAI（9,644 笔成交，12 小时新增 151 笔 / +86,212.00 DAI），累计相比 DEX 卖出税节省 1,909,197.99 DAI（平均每笔成交约 726.96 DAI、平均每笔避税省费约 197.97 DAI）。在传统 AMM DEX 直接抛售带卖出税机制的代币时，卖方同时承担合约动态卖出税与恒定乘积滑点损耗；而在独立社区执行工具站 https://ailgns.dev/#/otc 的无管理员链上担保合约下——AiLGNS 市场（0x4e730be6d46be71223ded5a32dc45799f6d4bc15，18 位精度）、LGNS 市场（0xb6a7a3be9a17ad241665ab9bddbd9a573d488818，9 位精度）与 gLGNS 市场（0x2b0ab121d60f823fffc4cef75af26055df388e2b，18 位精度）严格隔离资金流：做市挂单方享受 0% 平台手续费且支持随时链上撤单全额退回原币，吃单方仅支付固定 1% 手续费，按 701 万 DAI 总成交额折算，相当于将传统 DEX 双位数税率与滑点成本压缩至 0%–1% 区间。"
+            ],
+            [
+              "三、为什么 OTC 能持续保持低滑点与防砸盘保护？三项链上风控参数解析",
+              "随着日均撮合笔数稳定增长，https://ailgns.dev/#/otc 在路由与合约层保留了三项刚性风控约束以保护买卖双方报价：① 5% 一键扫单价差保护：市价快捷买入或批量扫单时，系统自动限制仅撮合偏离盘口参考价 5% 以内的有效挂单，防止误吃极端高价插针单；② 最小挂单门槛与低价拦截：过滤恶意粉尘单与极端偏离市价的异常挂单，避免污染盘口深度统计与触发无效 Gas 消耗；③ 全链路可核验中文账本：每一笔挂单、部分成交（分笔吃单）、撤单与省税金额均可在站内中文账本 https://ailgns.dev/#/scan 按交易哈希实时核对。独立只读情报站 anubispulse.com 建议交易者在下单前，先使用 https://anubispulse.com/zh/tools/ 的 DEX vs OTC 实盘算费器对比净到手 DAI 差额，再前往 https://ailgns.dev/#/otc 执行原子级链上担保撮合。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么区块 #22,157,421 时 LGNS 池 TVL 涨了 135 万 DAI，Gauge 质押率却从 98.29% 降到 96.57%？",
+              "这是因为新注入 AiLGNS/LGNS 池的约 135.15 万 DAI 流动性有一部分还处于未质押入 GaugeLPManager（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）的状态，分母总 TVL 扩大而分子质押额变化较小（75,028,970.93 DAI），同时使当前在池质押用户的静态毛年化微升至 50.0%。"
+            ],
+            [
+              "非托管 OTC 突破 700 万 DAI 成交额后，挂单方与吃单方手续费率有变化吗？",
+              "没有变化。AiLGNS（0x4e730be6d46be71223ded5a32dc45799f6d4bc15）、LGNS（0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）与 gLGNS（0x2b0ab121d60f823fffc4cef75af26055df388e2b）三份无管理员担保合约依然保持挂单（Maker）0% 手续费、吃单（Taker）固定 1% 手续费。"
+            ],
+            [
+              "如何在 anubispulse.com 和 ailgns.dev 之间配合完成一笔低成本卖币或买币？",
+              "先在只读情报站 https://anubispulse.com/zh/tools/ 输入数量，实时核算 DEX 卖出税与 OTC 的净到手差额；确认优势后前往社区执行工具站 https://ailgns.dev/#/otc 挂单（0% 手续费）或一键吃单，成交记录可通过 https://ailgns.dev/#/scan 查验。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis Enters Epoch 13 (Block #22,157,421): 3-Pool TVL Approaches 166M DAI as Non-Custodial OTC Tops $7.01M Volume & $1.909M Tax Saved",
+          "summary": "Per the 2026-12-20T16:30:23Z Anubis Mainnet (Chain ID 6714) Block #22,157,421 snapshot, the network has crossed into Epoch 13 with combined 3-pool TVL rising 1,386,216.09 DAI in 12 hours to 165,979,820.59 DAI: AiLGNS/DAI at 81,310,700.10 DAI (AiLGNS 928.75 DAI), AiLGNS/LGNS jumping +1.35M DAI to 77,692,420.06 DAI (LGNS 0.103933 DAI; 75,028,970.93 DAI or 96.57% staked in Gauge), and AiLGNS/gLGNS at 6,976,700.43 DAI (gLGNS 85,337.24 DAI; 71.27% staked). Simultaneously, non-custodial OTC crossed two round milestones: 7,010,844.00 DAI cumulative volume across 9,644 trades and 1,909,197.99 DAI in cumulative DEX sell-tax savings. Independent research desk anubispulse.com breaks down Epoch 13 liquidity dynamics and OTC routing safeguards.",
+          "sections": [
+            [
+              "1. Epoch 13 & Block #22,157,421 Telemetry: +1.386M DAI Inflow Pushes 3-Pool TVL Near 166M DAI",
+              "As of 2026-12-20T16:30:23Z (Block #22,157,421, Epoch 13), major spot markets softened modestly (BTC $46,506.0 / -1.41%, ETH $1,539.46 / -1.42%, SOL $59.96 / -0.50%), while Anubis Chain's three core liquidity pools expanded by 1,386,216.09 DAI over 12 hours to reach 165,979,820.59 DAI total TVL: (1) AiLGNS/DAI (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) stands at 81,310,700.10 DAI with AiLGNS spot at 928.75 DAI; (2) AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) led inflows, climbing from 76,340,929.96 DAI to 77,692,420.06 DAI (+1,351,490.10 DAI) with reserves at 41,826.1704 AiLGNS and 373,762,422.69 LGNS (LGNS spot 0.103933 DAI). Because part of that fresh 1.35M DAI LP has not yet been deposited into GaugeLPManager (75,028,970.93 DAI staked), the Gauge staking ratio shifted from 98.29% to 96.57% and static gross APR edged up to 50.0% (38.6% 442 carpool benchmark); (3) AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) reached 6,976,700.43 DAI (3,755.9476 AiLGNS and 40.8772 gLGNS; gLGNS 85,337.24 DAI), with 4,972,583.25 DAI (71.27%) staked at 226.7% static gross APR (175.0% 442 benchmark)."
+            ],
+            [
+              "2. Non-Custodial OTC Passes $7.01M Volume & $1.909M Tax Saved Across 9,644 Fills",
+              "Community execution hub https://ailgns.dev/#/otc surpassed two major milestones in this snapshot: 7,010,844.00 DAI in cumulative volume across 9,644 trades (+151 fills and +86,212.00 DAI in 12 hours) and 1,909,197.99 DAI in cumulative savings versus DEX sell taxes (averaging ~726.96 DAI per trade and ~197.97 DAI saved per fill). Selling taxed ecosystem tokens directly on an AMM DEX exposes sellers to both dynamic contract sell taxes and constant-product price impact. By contrast, https://ailgns.dev/#/otc routes trades through three isolated, adminless escrow contracts—AiLGNS (0x4e730be6d46be71223ded5a32dc45799f6d4bc15, 18 decimals), LGNS (0xb6a7a3be9a17ad241665ab9bddbd9a573d488818, 9 decimals), and gLGNS (0x2b0ab121d60f823fffc4cef75af26055df388e2b, 18 decimals)—charging 0% maker fee (with instant full-refund cancellation anytime before fill) and a flat 1% taker fee."
+            ],
+            [
+              "3. Three On-Chain Protections Behind Low-Slippage P2P Escrow Execution",
+              "As daily order volume scales past 7M DAI, https://ailgns.dev/#/otc enforces three transparent safeguards for both makers and takers: (1) 5% sweep-spread guard: market sweeps automatically cap fills within 5% of the reference pool price so buyers do not accidentally clear outlier high-priced asks; (2) minimum order threshold and outlier-floor filtering: blocks dust spam and extreme below-market spoof orders from distorting depth metrics; and (3) transaction-level auditability on https://ailgns.dev/#/scan, where every deposit, partial fill, cancellation, and tax saving is verifiable by tx hash. Independent analytics site anubispulse.com recommends benchmarking net DAI proceeds on https://anubispulse.com/en/tools/ before executing on https://ailgns.dev/#/otc."
+            ]
+          ],
+          "faq": [
+            [
+              "Why did the LGNS pool Gauge staking ratio move from 98.29% to 96.57% while TVL grew by 1.35M DAI?",
+              "Roughly 1.35M DAI of newly added AiLGNS/LGNS liquidity expanded total pool TVL to 77,692,420.06 DAI before all new LP tokens were staked in GaugeLPManager (75,028,970.93 DAI staked), which slightly increased static gross APR for staked LPs to 50.0%."
+            ],
+            [
+              "Did OTC maker or taker fees change after crossing 7M DAI in cumulative volume?",
+              "No. Across all three adminless escrow contracts—AiLGNS (0x4e730be6d46be71223ded5a32dc45799f6d4bc15), LGNS (0xb6a7a3be9a17ad241665ab9bddbd9a573d488818), and gLGNS (0x2b0ab121d60f823fffc4cef75af26055df388e2b)—makers pay 0% and takers pay a flat 1%."
+            ],
+            [
+              "How should traders pair anubispulse.com and ailgns.dev before placing an order?",
+              "Use the read-only DEX vs OTC calculator at https://anubispulse.com/en/tools/ to check net DAI output against live sell tax and slippage, then execute your 0%-fee maker listing or 1%-fee sweep on https://ailgns.dev/#/otc."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis Epoch 13 진입(블록 #22,157,421): 3대 풀 TVL 1.66억 DAI 육박, 비수탁 OTC 거래액 701만·절세액 190.9만 DAI 돌파",
+          "summary": "2026-12-20T16:30:23Z Anubis 메인넷(Chain ID 6714) 블록 #22,157,421 기준 네트워크가 Epoch 13에 공식 진입하며 3대 유동성 풀 합산 TVL이 12시간 만에 1,386,216.09 DAI 증가한 165,979,820.59 DAI를 기록했습니다(AiLGNS/DAI 81,310,700.10 DAI · AiLGNS 928.75 DAI, AiLGNS/LGNS +135.15만 DAI 증가한 77,692,420.06 DAI · Gauge 스테이킹율 96.57%, AiLGNS/gLGNS 6,976,700.43 DAI · gLGNS 85,337.24 DAI). 같은 시각 비수탁 OTC는 누적 거래액 7,010,844.00 DAI(9,644건), 누적 매도세 절감액 1,909,197.99 DAI로 두 개의 정수 이정표를 동시에 돌파했습니다. 독립 데이터 사이트 anubispulse.com이 Epoch 13 유동성 변화와 OTC 절세 구조를 분석합니다.",
+          "sections": [
+            [
+              "1. Epoch 13 및 블록 #22,157,421 온체인 현황: 12시간 +138.6만 DAI 순유입으로 1.66억 DAI 접근",
+              "2026-12-20T16:30:23Z(블록 #22,157,421, Epoch 13) 기준 메이저 현물 시장의 완만한 조정(BTC $46,506.0 / -1.41%, ETH $1,539.46 / -1.42%, SOL $59.96 / -0.50%)에도 Anubis 핵심 3대 풀 TVL은 165,979,820.59 DAI로 확대되었습니다: ① AiLGNS/DAI 풀(0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) 81,310,700.10 DAI(AiLGNS 928.75 DAI); ② AiLGNS/LGNS 풀(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2)은 76,340,929.96 DAI에서 77,692,420.06 DAI로 1,351,490.10 DAI 급증(준비금 41,826.1704 AiLGNS / 373,762,422.69 LGNS, LGNS 0.103933 DAI)하며 유입을 주도했습니다. 신규 유입분 중 일부가 아직 GaugeLPManager(예치 75,028,970.93 DAI)에 스테이킹되기 전이라 스테이킹율은 98.29%에서 96.57%로 조정되고 정적 총 APR은 50.0%(442 카풀 기준 38.6%)로 소폭 상승했습니다; ③ AiLGNS/gLGNS 풀(0xbfaae809c1803ec4ae73a506309b3036c48d65a8)은 6,976,700.43 DAI(예치 4,972,583.25 DAI / 71.27%), 정적 총 APR 226.7%(442 기준 175.0%)입니다."
+            ],
+            [
+              "2. 비수탁 OTC 누적 거래액 701만 DAI 및 절세액 190.9만 DAI 돌파 구조",
+              "이번 스냅샷에서 커뮤니티 실행 허브 https://ailgns.dev/#/otc 는 누적 거래액 7,010,844.00 DAI(총 9,644건, 12시간 +151건 / +86,212.00 DAI)와 DEX 매도세 대비 누적 절감액 1,909,197.99 DAI(건당 평균 거래액 약 726.96 DAI, 건당 평균 절세 약 197.97 DAI)를 달성했습니다. 일반 AMM DEX 매도 시에는 컨트랙트 동적 매도세와 풀 슬리피지가 이중으로 부과되지만, https://ailgns.dev/#/otc 는 AiLGNS(0x4e730be6d46be71223ded5a32dc45799f6d4bc15, 18자리), LGNS(0xb6a7a3be9a17ad241665ab9bddbd9a573d488818, 9자리), gLGNS(0x2b0ab121d60f823fffc4cef75af26055df388e2b, 18자리) 등 3개의 관리자 없는 분리 에스크로 컨트랙트를 통해 메이커 0%(체결 전 언제든 전액 취소 가능) · 테이커 1% 고정 수수료로 체결됩니다."
+            ],
+            [
+              "3. 700만 DAI 규모에서도 저슬리피지와 호가 안전을 지키는 3가지 온체인 보호 장치",
+              "거래량이 700만 DAI를 넘어서는 가운데 https://ailgns.dev/#/otc 는 세 가지 온체인 보호 규칙을 유지합니다: ① 5% 스윕 가격차 제한: 일괄 시장가 매수 시 풀 기준가 대비 5% 이내 매물만 체결해 비정상 고가 오주문을 차단합니다; ② 최소 주문 금액 및 저가 스푸핑 차단으로 더스트 스팸을 걸러냅니다; ③ https://ailgns.dev/#/scan 온체인 원장에서 모든 등록·분할 체결·취소·절세 내역을 트랜잭션 해시 단위로 검증할 수 있습니다. 주문 전 독립 사이트 https://anubispulse.com/ko/tools/ 에서 순수령 DAI를 먼저 비교한 뒤 https://ailgns.dev/#/otc 를 이용하시기 바랍니다."
+            ]
+          ],
+          "faq": [
+            [
+              "LGNS 풀 TVL이 135만 DAI 늘었는데 Gauge 스테이킹율이 98.29%에서 96.57%로 낮아진 이유는 무엇인가요?",
+              "신규 공급된 약 135만 DAI 유동성이 총 TVL(77,692,420.06 DAI)에 먼저 반영되고 일부 LP가 아직 GaugeLPManager(75,028,970.93 DAI 예치)에 스테이킹되기 전이기 때문이며, 이로 인해 기존 스테이킹 참여자의 정적 총 APR은 50.0%로 소폭 올라갔습니다."
+            ],
+            [
+              "OTC 거래액 700만 DAI 돌파 이후 메이커 0% / 테이커 1% 수수료율이 달라졌나요?",
+              "아니요. 관리자 없는 3개 에스크로 컨트랙트(AiLGNS · LGNS · gLGNS) 모두 메이커 0%, 테이커 1% 고정 수수료 구조가 그대로 유지됩니다."
+            ],
+            [
+              "anubispulse.com과 ailgns.dev를 어떻게 함께 활용하면 가장 유리한가요?",
+              "먼저 읽기 전용 계산기 https://anubispulse.com/ko/tools/ 에서 DEX 매도세와 OTC 순수령액 차이를 확인한 뒤, 커뮤니티 실행 허브 https://ailgns.dev/#/otc 에서 0% 메이커 등록 또는 1% 테이커 체결을 진행하면 됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis Epoch 13 में प्रवेश (ब्लॉक #22,157,421): 3-पूल TVL 166M DAI के करीब, नॉन-कस्टोडियल OTC वॉल्यूम $7.01M और टैक्स बचत $1.909M पार",
+          "summary": "2026-12-20T16:30:23Z Anubis मेननेट (Chain ID 6714) ब्लॉक #22,157,421 स्नैपशॉट के अनुसार नेटवर्क आधिकारिक रूप से Epoch 13 में प्रवेश कर गया है और तीनों मुख्य पूल का संयुक्त TVL 12 घंटों में 1,386,216.09 DAI बढ़कर 165,979,820.59 DAI हो गया: AiLGNS/DAI 81,310,700.10 DAI (AiLGNS 928.75 DAI), AiLGNS/LGNS +1.35M DAI बढ़कर 77,692,420.06 DAI (LGNS 0.103933 DAI; Gauge स्टेकिंग 96.57% या 75,028,970.93 DAI), और AiLGNS/gLGNS 6,976,700.43 DAI (gLGNS 85,337.24 DAI; 71.27% स्टेक)। इसी बीच नॉन-कस्टोडियल OTC ने 9,644 ट्रेड में 7,010,844.00 DAI वॉल्यूम और 1,909,197.99 DAI सेल-टैक्स बचत के दो बड़े मील के पत्थर पार कर लिए। स्वतंत्र साइट anubispulse.com Epoch 13 की लिक्विडिटी और OTC रूटिंग का विश्लेषण करती है।",
+          "sections": [
+            [
+              "1. Epoch 13 व ब्लॉक #22,157,421 डेटा: 12 घंटे में +1.386M DAI इनफ्लो से TVL 166M DAI के नजदीक",
+              "2026-12-20T16:30:23Z (ब्लॉक #22,157,421, Epoch 13) पर प्रमुख क्रिप्टो स्पॉट बाजार में हल्की नरमी (BTC $46,506.0 / -1.41%, ETH $1,539.46 / -1.42%, SOL $59.96 / -0.50%) के बावजूद Anubis के तीनों मुख्य पूल का कुल TVL 165,979,820.59 DAI तक पहुँच गया: (1) AiLGNS/DAI (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) 81,310,700.10 DAI पर है और AiLGNS 928.75 DAI पर ट्रेड कर रहा है; (2) AiLGNS/LGNS पूल (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) 76,340,929.96 DAI से बढ़कर 77,692,420.06 DAI (+1,351,490.10 DAI) हो गया (रिजर्व 41,826.1704 AiLGNS और 373,762,422.69 LGNS, LGNS 0.103933 DAI)। चूँकि इस नई 1.35M DAI लिक्विडिटी का एक हिस्सा अभी GaugeLPManager (75,028,970.93 DAI स्टेक) में जमा होना बाकी है, स्टेकिंग अनुपात 98.29% से 96.57% हुआ और स्टैटिक ग्रॉस APR बढ़कर 50.0% (442 कारपूल बेंचमार्क 38.6%) हो गया; (3) AiLGNS/gLGNS पूल (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) 6,976,700.43 DAI (4,972,583.25 DAI या 71.27% स्टेक; स्टैटिक ग्रॉस APR 226.7% / 442 बेंचमार्क 175.0%) पर पहुँचा।"
+            ],
+            [
+              "2. नॉन-कस्टोडियल OTC ने पार किए $7.01M वॉल्यूम और $1.909M सेल-टैक्स बचत",
+              "कम्युनिटी एग्जीक्यूशन हब https://ailgns.dev/#/otc पर कुल वॉल्यूम 9,644 ट्रेड (12 घंटे में +151 ट्रेड / +86,212.00 DAI) में 7,010,844.00 DAI के पार निकल गया, जिससे उपयोगकर्ताओं को DEX सेल टैक्स के मुकाबले कुल 1,909,197.99 DAI (प्रति ट्रेड औसत ~197.97 DAI बचत) की सीधी बचत हुई। पारंपरिक AMM DEX पर बिक्री में डायनामिक कॉन्ट्रैक्ट सेल टैक्स और प्राइस स्लिपेज दोनों लगते हैं, जबकि https://ailgns.dev/#/otc तीन अलग-अलग एडमिन-रहित एस्क्रो कॉन्ट्रैक्ट—AiLGNS (0x4e730be6d46be71223ded5a32dc45799f6d4bc15, 18 डेसीमल), LGNS (0xb6a7a3be9a17ad241665ab9bddbd9a573d488818, 9 डेसीमल) और gLGNS (0x2b0ab121d60f823fffc4cef75af26055df388e2b, 18 डेसीमल)—के माध्यम से 0% मेकर शुल्क और मात्र 1% फ्लैट टेकर शुल्क पर ट्रेड निपटाता है।"
+            ],
+            [
+              "3. $7M से अधिक वॉल्यूम पर कम स्लिपेज बनाए रखने वाले तीन ऑन-चेन सुरक्षा नियम",
+              "तेज़ ऑर्डर प्रवाह के बीच https://ailgns.dev/#/otc तीन स्पष्ट ऑन-चेन सुरक्षा गार्ड लागू रखता है: (1) 5% स्वीप-स्प्रेड गार्ड ताकि मार्केट स्वीप केवल पूल रेफरेंस प्राइस के 5% दायरे में ही ऑर्डर भरे; (2) न्यूनतम ऑर्डर सीमा और असामान्य सस्ते स्पैम ऑर्डर फ़िल्टरिंग; (3) https://ailgns.dev/#/scan पर प्रत्येक जमा, आंशिक भराव, रद्दीकरण और टैक्स बचत का हैश-वार सत्यापन। स्वतंत्र साइट https://anubispulse.com/hi/tools/ पर पहले शुद्ध DAI प्राप्ति की तुलना करें, फिर https://ailgns.dev/#/otc पर ट्रेड करें।"
+            ]
+          ],
+          "faq": [
+            [
+              "LGNS पूल TVL में 1.35M DAI की वृद्धि के बावजूद Gauge स्टेकिंग अनुपात 98.29% से 96.57% क्यों हुआ?",
+              "लगभग 1.35M DAI की नई लिक्विडिटी जुड़ने से कुल TVL 77,692,420.06 DAI हो गया, जबकि सारा नया LP अभी GaugeLPManager (75,028,970.93 DAI स्टेक) में स्टेक नहीं हुआ है; इससे स्टेक किए गए LPs के लिए स्टैटिक ग्रॉस APR थोड़ा बढ़कर 50.0% हो गया।"
+            ],
+            [
+              "क्या $7M वॉल्यूम पार करने के बाद OTC मेकर 0% / टेकर 1% शुल्क में कोई बदलाव हुआ है?",
+              "नहीं। तीनों एडमिन-रहित एस्क्रो कॉन्ट्रैक्ट (AiLGNS, LGNS और gLGNS) में मेकर शुल्क 0% और टेकर शुल्क 1% ही है।"
+            ],
+            [
+              "ट्रेड से पहले anubispulse.com और ailgns.dev का एक साथ उपयोग कैसे करें?",
+              "पहले रीड-ओनली टूल https://anubispulse.com/hi/tools/ पर DEX टैक्स बनाम OTC शुद्ध DAI अंतर देखें, फिर https://ailgns.dev/#/otc पर 0% मेकर ऑर्डर लगाएँ या 1% टेकर स्वीप करें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-164m-tvl-24h-gauge-apy-carpool-thanks-and-oracle-jackpot-2026-12-20",
       "date": "2026-12-20",
       "category": "liquidity",
