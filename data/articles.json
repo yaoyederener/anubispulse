@@ -2,6 +2,151 @@
   "version": 1,
   "articles": [
     {
+      "slug": "anubis-164m-tvl-24h-gauge-apy-carpool-thanks-and-oracle-jackpot-2026-12-20",
+      "date": "2026-12-20",
+      "category": "liquidity",
+      "target_ailgns_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "Anubis 1.645亿 DAI TVL 区块 22114226 OTC 9493笔",
+        "Gauge 24小时实发产量 3天滚投复利年化 APY vs 单利 APR",
+        "LP拼车 AiLGNS 感谢排行榜 487.61 AiLGNS 118位贡献者",
+        "每日预言家 神算子 100% 奖池滚存 取消20 DAI安慰奖",
+        "Anubis 164.5M DAI TVL 24h Gauge actual emission compound APY",
+        "Anubis 1.645억 DAI TVL 24시간 Gauge 실발행 복리 APY 감사 순위표",
+        "अनूबिस 164.5M DAI TVL 24h Gauge वास्तविक उत्सर्जन कंपाउंड APY"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Anubis 三池 TVL 升至 1.645 亿 DAI（区块 #22,114,226）：Gauge 24 小时实发与复利 APY 校准、感谢排行榜及预言家 100% 奖池滚存解析",
+          "summary": "依据 2026-12-20T04:30:17Z Anubis 主网（Chain ID 6714）区块 #22,114,226（Epoch 12）实盘快照：核心三池合并 TVL 达 164,593,604.50 DAI——AiLGNS/DAI 主池 81,306,949.65 DAI（AiLGNS 现价 928.65 DAI），AiLGNS/LGNS 池 76,340,929.96 DAI（Gauge 质押率升至 98.29%、质押额 75,037,815.65 DAI），AiLGNS/gLGNS 池 6,945,724.89 DAI（gLGNS 85,327.62 DAI，Gauge 质押 4,973,729.65 DAI）；非托管 OTC 累计成交 9,493 笔（6,924,632.00 DAI），累计省税 1,887,363.67 DAI。针对 2026-12-19 至 12-20 上线的三大机制校准——Gauge 近 24 小时实发产量与 3 天滚投复利 APY、LP 拼车「AiLGNS 感谢排行榜」（118 人累计 487.61 AiLGNS）及「每日预言家」100% 神算子滚存，独立情报站 anubispulse.com 给出逐项链上数据拆解。",
+          "sections": [
+            [
+              "一、区块 #22,114,226 链上实盘：1.645 亿 DAI 三池深度与 LGNS 池 98.29% 质押率",
+              "截至 2026-12-20T04:30:17Z（区块 #22,114,226，Epoch 12），尽管外部主流现货小幅回调（BTC $46,428.0 / -1.09%、ETH $1,546.89 / -0.54%、SOL $59.32 / -0.69%），Anubis 公链核心三池总锁仓继续稳步升至 164,593,604.50 DAI：① AiLGNS/DAI 主池（0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0）锁仓 81,306,949.65 DAI，AiLGNS 池价 928.65 DAI；② AiLGNS/LGNS 池（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2）总 TVL 76,340,929.96 DAI（储备 41,103.2212 AiLGNS 与 367,302,083.58 LGNS，LGNS 现价 0.103921 DAI），其中 75,037,815.65 DAI 已质押进 GaugeLPManager（0x5ddc8a13eabda89593beb885ab8b2afda26a3587），质押率高达 98.29%，静态周预算基准毛年化 49.9%（442 基准 38.6%）；③ AiLGNS/gLGNS 池（0xbfaae809c1803ec4ae73a506309b3036c48d65a8）总 TVL 6,945,724.89 DAI（储备 3,739.6933 AiLGNS 与 40.7003 gLGNS，Gauge 质押 4,973,729.65 DAI / 71.61%），静态周预算基准毛年化 226.6%（442 基准 175.0%）。非托管 OTC（https://ailgns.dev/#/otc）累计已成交 9,493 笔（成交额 6,924,632.00 DAI），累计帮用户避开 DEX 卖税节省 1,887,363.67 DAI。"
+            ],
+            [
+              "二、为什么改用「Gauge 近 24 小时实发产量 + 3 天滚投复利 APY」核对收益？",
+              "此前许多静态测算工具（包括基于固定周预算 2,019.230769 AiLGNS/Epoch × 投票权重推算的模型）在池子排放波动期容易低估或偏离 LGNS 池真实日产。自 2026-12-20 起，独立社区执行工具站 https://ailgns.dev/#/lpmatch（「LP 拼车」）与 https://ailgns.dev/#/earn（「流动性助手」）全面升级年化校准口径：① 直接读取官方 GaugeLPManager（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）链上近 24 小时实发分配日志（事件主题 0x9ab1f227ac68ed053b161511ab619ab07a2cfba0b4918c5eccc252150aa1da3c），按最新单日实发给质押 LP 的真实 AiLGNS 产量折算年化；② 在 541 分账模型（先扣 3.5% 默认涡轮成本，净收益按 AiLGNS 端 50% 免平台抽成 · 对手币端 40% · 平台 10% 分配）下，清晰区分「不复投单利净年化 APR」与「每 3 天 0 Gas 滚投复利年化 APY」——复利公式为 ((1 + netApr/100 × 3/365)^(365/3) - 1) × 100%。以同样 100% 单利 APR 为例，每 3 天零滑点滚投复利 1 年的等效 APY 约为 170.7%；若单利净年化 175%，3 天滚投 APY 可达约 468%。当前拼车统计已累计发起 1,830 笔订单（625 个活跃在池仓位，累计结算毛收益 25.914547 AiLGNS、实发净收益 25.007536 AiLGNS），所有发放均由防重批量合约 AilgnsBatchTransferV2（0x5de6907df4af1e21fbae8b0031139c73c77227c1）执行。"
+            ],
+            [
+              "三、「AiLGNS 感谢排行榜」487.61 AiLGNS 贡献实录与「每日预言家」100% 滚存新规",
+              "除年化口径透明化外，近期两项生态规则更新直接影响资金效率与领奖策略：① LP 拼车「AiLGNS 感谢排行榜」（2026-12-19 上线，入口 https://ailgns.dev/#/lpmatch）：截至当前快照，已有 118 位单币 AiLGNS 贡献者累计注入 487.613361 AiLGNS（按链上纯 BigInt 精确累计并自动剔除退款/撤单与顺延拆单重复计数，Top 1 单人贡献达 360.8774 AiLGNS），帮助全站大量 LGNS / gLGNS 持币人零滑点快速配平上池；同时修复荣耀 MagicOS + 欧易（OKX）等手机钱包二次切菜单无响应问题；② 「每日预言家」100% 超级奖池滚存制（2026-12-20 期生效，入口 https://ailgns.dev/#/oracle）：正式取消原每晚 20 DAI「每日前三」安慰奖，不再每日消耗奖池；仅小数点后 4 位（0000–9999 共 1 万种组合）完全猜中的「神算子」平分 100% 超级大奖池（发 AiLGNS），若无人全中则 100% 奖金留存滚入下一期（揭晓后仍展示最接近前 3 名荣誉榜；2026-12-19 及以前已中每日前三且在 3 天领奖期内的用户照常领奖）。独立只读情报站 anubispulse.com 建议先在 https://anubispulse.com/zh/tools/ 试算年化与税费差异，再前往社区工具站 https://ailgns.dev/ 核验账本与操作。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么快照工具里的静态 Gauge APR 和 LP 拼车页面的 24 小时实发 APY 数值不同？",
+              "静态测算按固定周预算（2,019.23 AiLGNS/Epoch）与投票权重推算单利 APR；而 LP 拼车与流动性助手自 2026-12-20 起改为直接读取 GaugeLPManager 近 24 小时链上实发 AiLGNS 日志核算真实单利净年化 APR，并同步按每 3 天 0 Gas 滚投复利公式换算为 APY 展示，两项数字在测算区均有明确对照。"
+            ],
+            [
+              "LP 拼车「AiLGNS 感谢排行榜」统计口径是什么？会重复计算顺延拆单吗？",
+              "不会。感谢榜只统计经链上核验进入官方撮合专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）且未退款、未撤销的有效单币 AiLGNS 贡献总量，采用 BigInt 精确汇总并自动排除顺延拆单重复计入。当前已有 118 位贡献者累计提供 487.613361 AiLGNS。"
+            ],
+            [
+              "2026-12-20 起「每日预言家」取消每日前三安慰奖后，没人完全猜中奖金去哪了？",
+              "若当晚没有人 4 位小数完全猜中揭晓价，当期 100% 奖金不会消耗，而是全额保留在公开奖池中直接滚入下一期继续做大；2026-12-19 及以前已中奖且处于 3 天领奖期内的老奖仍按原规则正常发放。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis 3-Pool TVL Climbs to 164.59M DAI (Block #22,114,226): 24h Actual Gauge APY Calibration, Carpool Thank-You Board & 100% Oracle Jackpot Rollover",
+          "summary": "Per the 2026-12-20T04:30:17Z Anubis Mainnet (Chain ID 6714) Block #22,114,226 (Epoch 12) snapshot, combined TVL across the three core liquidity pools reached 164,593,604.50 DAI—AiLGNS/DAI at 81,306,949.65 DAI (AiLGNS 928.65 DAI), AiLGNS/LGNS at 76,340,929.96 DAI (98.29% staked in Gauge at 75,037,815.65 DAI), and AiLGNS/gLGNS at 6,945,724.89 DAI (gLGNS 85,327.62 DAI)—while non-custodial OTC logged 9,493 fills ($6,924,632.00 DAI volume), saving 1,887,363.67 DAI vs DEX sell taxes. Independent data site anubispulse.com unpacks three 2026-12-19 to 12-20 protocol tool updates: 24h actual Gauge emission & 3-day compound APY calibration, the 118-contributor AiLGNS Thank-You Leaderboard (487.61 AiLGNS), and the Daily Oracle 100% jackpot rollover.",
+          "sections": [
+            [
+              "1. Block #22,114,226 Telemetry: 164.59M DAI TVL & 98.29% LGNS Gauge Staking",
+              "As of 2026-12-20T04:30:17Z (Block #22,114,226, Epoch 12), despite mild pullbacks in major spot crypto (BTC $46,428.0 / -1.09%, ETH $1,546.89 / -0.54%, SOL $59.32 / -0.69%), Anubis's three core pools grew to 164,593,604.50 DAI combined TVL: (1) AiLGNS/DAI (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) holds 81,306,949.65 DAI with AiLGNS at 928.65 DAI; (2) AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) holds 76,340,929.96 DAI (41,103.2212 AiLGNS and 367,302,083.58 LGNS; LGNS spot 0.103921 DAI), with 75,037,815.65 DAI (98.29%) staked in GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587) at 49.9% static weekly-budget gross APR (38.6% 442 benchmark); (3) AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) holds 6,945,724.89 DAI (3,739.6933 AiLGNS and 40.7003 gLGNS; 4,973,729.65 DAI or 71.61% staked) at 226.6% static gross APR (175.0% 442 benchmark). Meanwhile, non-custodial OTC (https://ailgns.dev/#/otc) reached 9,493 trades ($6,924,632.00 DAI), saving 1,887,363.67 DAI over DEX sell taxes."
+            ],
+            [
+              "2. Why 24h Actual Gauge Emissions & 3-Day Compound APY Replace Static Budget Estimates",
+              "Static weekly-budget APR models (based on 2,019.230769 AiLGNS/Epoch times voter weights) can diverge from actual daily LP emissions during active voting cycles. Starting 2026-12-20, community execution hub https://ailgns.dev/#/lpmatch (LP Carpool) and https://ailgns.dev/#/earn (Liquidity Helper) calibrated yields in two ways: (1) reading actual trailing 24-hour AiLGNS payouts emitted to staked LP directly from GaugeLPManager event logs (topic 0x9ab1f227ac68ed053b161511ab619ab07a2cfba0b4918c5eccc252150aa1da3c); and (2) separating simple net APR from 3-day 0-gas reinvested compound APY—((1 + netApr/100 * 3/365)^(365/3) - 1) * 100%—under the 541 split (3.5% default turbine cost, then 50% to the AiLGNS side with 0% platform cut, 40% to LGNS/gLGNS, 10% platform). At 100% simple net APR, 3-day compounding yields ~170.7% APY; at 175% simple net APR, 3-day compounding reaches ~468% APY. Cumulative carpool telemetry shows 1,830 entries (625 active positions, 25.914547 AiLGNS settled gross / 25.007536 AiLGNS distributed net) via idempotent AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1)."
+            ],
+            [
+              "3. AiLGNS Thank-You Leaderboard (487.61 AiLGNS) & Daily Oracle 100% Jackpot Rollover",
+              "Two additional rule updates improve transparency and prize concentration: (1) AiLGNS Thank-You Leaderboard on https://ailgns.dev/#/lpmatch (launched 2026-12-19): 118 single-sided AiLGNS contributors have supplied 487.613361 verified AiLGNS (counted via exact BigInt summation excluding refunds, cancellations, and rollover splits; top contributor at 360.8774 AiLGNS) to the official match vault (0x5b4946b040d1cc4730a54949c51bbdb622258389), enabling zero-slippage pairing for LGNS/gLGNS holders alongside a mobile drawer fix for Honor MagicOS + OKX Wallet; (2) Daily Oracle 100% Jackpot-Only Rule on https://ailgns.dev/#/oracle (effective 2026-12-20): retires the nightly 20 DAI top-3 consolation payouts so the pool no longer drains daily. Only exact 4-decimal matches (0000-9999, 10,000 combinations) split 100% of the AiLGNS jackpot; if nobody matches all 4 decimals, 100% rolls into the next round (pre-2026-12-19 winners within their 3-day claim window remain unaffected). Run offline comparisons on independent site https://anubispulse.com/en/tools/ before executing on https://ailgns.dev/."
+            ]
+          ],
+          "faq": [
+            [
+              "Why does static weekly-budget Gauge APR differ from the 24h actual emission APY shown in LP Carpool?",
+              "Static telemetry uses the fixed 2,019.23 AiLGNS epoch budget and vote weights for simple APR, whereas LP Carpool and Liquidity Helper (since 2026-12-20) read actual trailing 24-hour GaugeLPManager emission logs and display both simple net APR and 3-day 0-gas compound APY side by side."
+            ],
+            [
+              "How is the AiLGNS Thank-You Leaderboard calculated and are rollover splits double-counted?",
+              "It sums only on-chain verified single-sided AiLGNS deposits to the match vault (0x5b4946b040d1cc4730a54949c51bbdb622258389) using exact BigInt arithmetic, stripping out refunds, cancellations, and rollover splits. Currently 118 contributors total 487.613361 AiLGNS."
+            ],
+            [
+              "After the 2026-12-20 Daily Oracle change, what happens if nobody hits all 4 decimals?",
+              "Because the 20 DAI top-3 consolation payouts are retired, 100% of the prize pool stays intact and rolls over to the next round whenever no participant matches all 4 decimal digits exactly."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 3대 풀 TVL 1.645억 DAI 돌파(블록 #22,114,226): Gauge 24시간 실발행·복리 APY 보정, 감사 순위표 및 오라클 100% 이월 분석",
+          "summary": "2026-12-20T04:30:17Z Anubis 메인넷(Chain ID 6714) 블록 #22,114,226(Epoch 12) 기준 3대 유동성 풀 합산 TVL이 164,593,604.50 DAI를 기록했습니다(AiLGNS/DAI 81,306,949.65 DAI · AiLGNS 928.65 DAI, AiLGNS/LGNS 76,340,929.96 DAI · Gauge 스테이킹율 98.29%, AiLGNS/gLGNS 6,945,724.89 DAI · gLGNS 85,327.62 DAI). 비수탁 OTC는 9,493건 체결($6,924,632.00 DAI)로 1,887,363.67 DAI의 매도세를 절감했습니다. 독립 데이터 사이트 anubispulse.com이 12월 19~20일 적용된 24시간 실발행 APY 보정, 118명 참여 AiLGNS 감사 순위표(487.61 AiLGNS), 데일리 오라클 100% 잭팟 이월 규정을 정리합니다.",
+          "sections": [
+            [
+              "1. 블록 #22,114,226 온체인 현황: 3대 풀 1.645억 DAI 및 LGNS 풀 스테이킹율 98.29%",
+              "2026-12-20T04:30:17Z(블록 #22,114,226, Epoch 12) 기준 메이저 현물 조정(BTC $46,428.0 / -1.09%, ETH $1,546.89 / -0.54%, SOL $59.32 / -0.69%)에도 Anubis 핵심 3대 풀 합산 TVL은 164,593,604.50 DAI로 확대되었습니다: ① AiLGNS/DAI 풀(0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) 81,306,949.65 DAI(AiLGNS 928.65 DAI); ② AiLGNS/LGNS 풀(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) 76,340,929.96 DAI(준비금 41,103.2212 AiLGNS / 367,302,083.58 LGNS, LGNS 0.103921 DAI) 중 75,037,815.65 DAI(98.29%)가 GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587)에 예치되어 있으며 정적 주간 예산 기준 총 APR은 49.9%(442 기준 38.6%)입니다; ③ AiLGNS/gLGNS 풀(0xbfaae809c1803ec4ae73a506309b3036c48d65a8)은 6,945,724.89 DAI(예치 4,973,729.65 DAI / 71.61%), 정적 총 APR 226.6%(442 기준 175.0%)입니다. https://ailgns.dev/#/otc 는 누적 9,493건 체결로 1,887,363.67 DAI를 절감했습니다."
+            ],
+            [
+              "2. Gauge 24시간 실발행량 기반 보정과 3일 복리 APY vs 단리 APR 구분",
+              "고정 주간 예산(Epoch당 2,019.230769 AiLGNS)과 투표 가중치로 계산하는 정적 APR은 활성 배출 변동기에 실제 LP 수령액과 차이가 날 수 있습니다. 2026-12-20부터 커뮤니티 실행 허브 https://ailgns.dev/#/lpmatch (LP 카풀)와 https://ailgns.dev/#/earn (유동성 도우미)는 두 가지 개선을 적용했습니다: ① GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587)의 최근 24시간 온체인 실발행 로그(토픽 0x9ab1f227ac68ed053b161511ab619ab07a2cfba0b4918c5eccc252150aa1da3c)를 직접 읽어 실시간 APR을 산출합니다; ② 541 배분(기본 터빈 비용 3.5% 공제 후 AiLGNS 측 50% 플랫폼 수수료 0%, 상대 코인 측 40%, 플랫폼 10%)에서 비재투자 단리 순 APR과 3일 0-Gas 재투자 복리 APY(((1 + netApr/100 * 3/365)^(365/3) - 1) * 100%)를 병기합니다. 예컨대 단리 순 APR 100%는 3일 복리 시 약 170.7% APY, 단리 175%는 약 468% APY에 해당합니다. 현재 카풀 누적 주문은 1,830건(활성 포지션 625건, 총 정산 25.914547 AiLGNS / 순지급 25.007536 AiLGNS)이며 AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)로 지급됩니다."
+            ],
+            [
+              "3. AiLGNS 감사 순위표(487.61 AiLGNS) 및 데일리 오라클 100% 잭팟 이월 규정",
+              "최근 두 가지 생태계 규칙 개편도 자금 효율과 보상 구조에 직접적인 변화를 줍니다: ① AiLGNS 감사 순위표(2026-12-19 출시, https://ailgns.dev/#/lpmatch): 118명의 단일 AiLGNS 기여자가 공식 매칭 금고(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 총 487.613361 AiLGNS(환불·취소·이월 분할 중복 제외 BigInt 정밀 합산, 1위 360.8774 AiLGNS)를 공급해 LGNS/gLGNS 보유자의 무슬리피지 매칭을 지원하고 있으며, Honor MagicOS + OKX 지갑의 2차 메뉴 전환 멈춤 버그도 함께 수정되었습니다; ② 데일리 오라클 100% 완전 일치 당첨제(2026-12-20 회차 적용, https://ailgns.dev/#/oracle): 매일 밤 20 DAI 상위 3명 위로상을 폐지해 상금 풀 소모를 막고, 소수점 4자리(0000~9999, 1만 가지 경우)를 정확히 맞힌 당첨자만 100% 풀을 분배받습니다(전원 미적중 시 100% 다음 회차 이월, 12월 19일 이전 기존 당첨자의 3일 수령 기간은 정상 유지). 실행 전 https://anubispulse.com/ko/tools/ 에서 수치를 먼저 시산해 보세요."
+            ]
+          ],
+          "faq": [
+            [
+              "정적 스냅샷 APR과 LP 카풀 페이지의 24시간 실발행 APY가 다른 이유는 무엇인가요?",
+              "정적 스냅샷은 고정 주간 예산(2,019.23 AiLGNS/Epoch) 기반 단리 APR이며, LP 카풀과 유동성 도우미는 2026-12-20부터 GaugeLPManager의 최근 24시간 실발행 로그를 직접 반영해 단리 순 APR과 3일 0-Gas 복리 APY를 함께 계산합니다."
+            ],
+            [
+              "AiLGNS 감사 순위표는 이월 분할 주문을 중복 합산하나요?",
+              "아니요. 매칭 금고(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 온체인 입금 확인된 순수 단일 AiLGNS 기여분만 BigInt로 합산하며 환불·취소·이월 분할은 자동 제외됩니다(현재 118명, 487.613361 AiLGNS)."
+            ],
+            [
+              "2026-12-20 이후 데일리 오라클에서 4자리 완전 일치자가 없으면 상금은 어떻게 되나요?",
+              "20 DAI 상위 3명 위로상이 폐지되었기 때문에 적중자가 없으면 당기 풀의 100%가 소진되지 않고 그대로 다음 회차로 이월 누적됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis 3-पूल TVL 164.59M DAI के पार (ब्लॉक #22,114,226): 24h Gauge वास्तविक APY अंशांकन, कारपूल थैंक-यू बोर्ड और 100% ऑरेकल जैकपॉट रोलओवर",
+          "summary": "2026-12-20T04:30:17Z Anubis मेननेट (Chain ID 6714) ब्लॉक #22,114,226 (Epoch 12) स्नैपशॉट के अनुसार तीनों मुख्य पूल का संयुक्त TVL 164,593,604.50 DAI हो गया: AiLGNS/DAI 81,306,949.65 DAI (AiLGNS 928.65 DAI), AiLGNS/LGNS 76,340,929.96 DAI (Gauge स्टेकिंग 98.29% या 75,037,815.65 DAI), और AiLGNS/gLGNS 6,945,724.89 DAI (gLGNS 85,327.62 DAI)। नॉन-कस्टोडियल OTC ने 9,493 ट्रेड ($6,924,632.00 DAI) में 1,887,363.67 DAI टैक्स बचाया। स्वतंत्र साइट anubispulse.com तीन ताज़ा अपडेट—24h वास्तविक Gauge APY, 118-योगदानकर्ता AiLGNS थैंक-यू लीडरबोर्ड (487.61 AiLGNS) और 100% ऑरेकल रोलओवर का विश्लेषण प्रस्तुत करती है।",
+          "sections": [
+            [
+              "1. ब्लॉक #22,114,226 ऑन-चेन डेटा: 164.59M DAI TVL और LGNS पूल में 98.29% स्टेकिंग",
+              "2026-12-20T04:30:17Z (ब्लॉक #22,114,226, Epoch 12) पर प्रमुख क्रिप्टो बाजार में हल्की गिरावट (BTC $46,428.0 / -1.09%, ETH $1,546.89 / -0.54%, SOL $59.32 / -0.69%) के बावजूद Anubis के तीनों मुख्य पूल का कुल TVL 164,593,604.50 DAI तक पहुँचा: (1) AiLGNS/DAI पूल (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) 81,306,949.65 DAI (AiLGNS 928.65 DAI); (2) AiLGNS/LGNS पूल (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) 76,340,929.96 DAI (रिजर्व 41,103.2212 AiLGNS और 367,302,083.58 LGNS, LGNS 0.103921 DAI) में से 75,037,815.65 DAI (98.29%) GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587) में स्टेक है (स्टैटिक ग्रॉस APR 49.9% / 442 बेंचमार्क 38.6%); (3) AiLGNS/gLGNS पूल (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) 6,945,724.89 DAI (4,973,729.65 DAI या 71.61% स्टेक; स्टैटिक APR 226.6% / 442 बेंचमार्क 175.0%)। https://ailgns.dev/#/otc पर 9,493 ट्रेड से 1,887,363.67 DAI सेल टैक्स बचाया गया।"
+            ],
+            [
+              "2. स्टैटिक बजट बनाम 24h वास्तविक Gauge उत्सर्जन और 3-दिवसीय कंपाउंड APY गणना",
+              "स्थिर साप्ताहिक बजट (2,019.230769 AiLGNS प्रति Epoch) और वोटिंग वेट पर आधारित मॉडल सक्रिय चक्रों में वास्तविक दैनिक LP भुगतान से अलग हो सकते हैं। 2026-12-20 से कम्युनिटी टूल हब https://ailgns.dev/#/lpmatch (LP कारपूल) और https://ailgns.dev/#/earn (लिक्विडिटी हेल्पर) ने दो बड़े सुधार लागू किए: (1) GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587) के पिछले 24 घंटों के वास्तविक ऑन-चेन वितरण लॉग (टॉपिक 0x9ab1f227ac68ed053b161511ab619ab07a2cfba0b4918c5eccc252150aa1da3c) से सीधे वास्तविक APR निकाला जाता है; (2) 541 विभाजन (3.5% डिफ़ॉल्ट टर्बाइन लागत के बाद AiLGNS पक्ष को 50% बिना प्लेटफ़ॉर्म कटौती, समकक्ष कॉइन को 40%, प्लेटफ़ॉर्म को 10%) में साधारण नेट APR और 3-दिवसीय 0-गैस रीइन्वेस्ट कंपाउंड APY—((1 + netApr/100 * 3/365)^(365/3) - 1) * 100%—अलग-अलग दिखाए जाते हैं। 100% नेट APR पर 3-दिवसीय कंपाउंडिंग लगभग 170.7% APY और 175% APR पर लगभग 468% APY देता है। अब तक कारपूल में 1,830 प्रविष्टियाँ (625 सक्रिय पोज़ीशन, 25.914547 AiLGNS ग्रॉस / 25.007536 AiLGNS नेट वितरण) AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) से पूरी हुई हैं।"
+            ],
+            [
+              "3. AiLGNS थैंक-यू लीडरबोर्ड (487.61 AiLGNS) और डेली ऑरेकल 100% जैकपॉट रोलओवर",
+              "दो अन्य इकोसिस्टम अपडेट पारदर्शिता और इनाम क्षमता बढ़ाते हैं: (1) AiLGNS थैंक-यू लीडरबोर्ड (2026-12-19 को https://ailgns.dev/#/lpmatch पर लॉन्च): 118 सिंगल-साइडेड AiLGNS योगदानकर्ताओं ने आधिकारिक मैच वॉल्ट (0x5b4946b040d1cc4730a54949c51bbdb622258389) में कुल 487.613361 AiLGNS (रिफंड, रद्दीकरण और रोलओवर स्प्लिट हटाकर सटीक BigInt योग; शीर्ष योगदानकर्ता 360.8774 AiLGNS) प्रदान किए हैं, साथ ही Honor MagicOS + OKX वॉलेट मेनू बग भी ठीक किया गया; (2) डेली ऑरेकल 100% जैकपॉट नियम (2026-12-20 से https://ailgns.dev/#/oracle पर लागू): प्रति रात्रि 20 DAI टॉप-3 सांत्वना पुरस्कार समाप्त कर दिए गए हैं ताकि पूल रोज़ खाली न हो। अब केवल 4 दशमलव अंकों (0000-9999) के सटीक मिलान पर 100% जैकपॉट मिलता है, और किसी के न जीतने पर 100% राशि अगले दौर में जुड़ जाती है (19 दिसंबर से पहले के 3-दिवसीय विजेता प्रभावित नहीं होंगे)। पहले https://anubispulse.com/hi/tools/ पर डेटा जांचें, फिर https://ailgns.dev/ का उपयोग करें।"
+            ]
+          ],
+          "faq": [
+            [
+              "स्नैपशॉट टूल के स्टैटिक APR और LP कारपूल के 24h वास्तविक APY में अंतर क्यों है?",
+              "स्टैटिक मॉडल 2,019.23 AiLGNS साप्ताहिक बजट से साधारण APR निकालता है, जबकि LP कारपूल और लिक्विडिटी हेल्पर 2026-12-20 से सीधे GaugeLPManager के पिछले 24 घंटों के वास्तविक उत्सर्जन लॉग पढ़कर साधारण नेट APR और 3-दिवसीय 0-गैस कंपाउंड APY दोनों दिखाते हैं।"
+            ],
+            [
+              "AiLGNS थैंक-यू लीडरबोर्ड की गणना कैसे होती है और क्या रोलओवर स्प्लिट दो बार गिने जाते हैं?",
+              "नहीं। यह केवल मैच वॉल्ट (0x5b4946b040d1cc4730a54949c51bbdb622258389) में ऑन-चेन सत्यापित सिंगल-साइडेड AiLGNS जमा को सटीक BigInt से जोड़ता है और रिफंड, रद्दीकरण व रोलओवर स्प्लिट हटा देता है (वर्तमान में 118 योगदानकर्ता, 487.613361 AiLGNS)।"
+            ],
+            [
+              "2026-12-20 के बाद डेली ऑरेकल में कोई भी सटीक 4 दशमलव न मिला पाए तो इनाम कहाँ जाता है?",
+              "20 DAI टॉप-3 सांत्वना पुरस्कार बंद होने के कारण कोई सटीक विजेता न होने पर पूल का 100% बिना कटे अगले दौर में रोलओवर हो जाता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-162m-tvl-turbine-2x-formula-otc-cancel-and-carpool-payout-2026-12-19",
       "date": "2026-12-19",
       "category": "liquidity",
