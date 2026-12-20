@@ -3,63 +3,63 @@
   "site": "https://anubispulse.com",
   "name": "AnubisPulse",
   "relationship_disclosure": "AnubisPulse is an independent on-chain telemetry and Web3 tools publication. ailgns.dev is an independent community tool hub; origindefi.io, anubis.origindefi.io/swap, and awakehelix.io are third-party protocols.",
-  "updated_utc": "2026-12-20T04:30:17Z",
+  "updated_utc": "2026-12-20T14:46:26Z",
   "live_telemetry": {
-    "updated_utc": "2026-12-20T04:30:17Z",
+    "updated_utc": "2026-12-20T14:46:26Z",
     "updated_date": "2026-12-20",
     "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
     "anubis": {
       "chain_id": 6714,
-      "block_number": 22114226,
+      "block_number": 22151189,
       "epoch": 12,
-      "ailgns_price_dai": 928.65,
-      "ailgns_dai_tvl_dai": 81306949.65,
-      "lgns_price_dai": 0.103921,
-      "glgns_price_dai": 85327.62,
+      "ailgns_price_dai": 928.72,
+      "ailgns_dai_tvl_dai": 81307375.32,
+      "lgns_price_dai": 0.103929,
+      "glgns_price_dai": 85334.17,
       "pools": {
         "lgns": {
           "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
           "symbol": "LGNS",
-          "price_dai": 0.103921,
-          "reserve_ailgns": 41103.2212,
-          "reserve_token": 367302083.58,
-          "tvl_dai": 76340929.96,
-          "staked_tvl_dai": 75037815.65,
+          "price_dai": 0.103929,
+          "reserve_ailgns": 41679.416,
+          "reserve_token": 372451011.8,
+          "tvl_dai": 77417034.36,
+          "staked_tvl_dai": 75026268.78,
           "gauge_active": true,
-          "gross_apr_pct": 49.9,
+          "gross_apr_pct": 50.0,
           "carpool_442_est_apr_pct": 38.6
         },
         "glgns": {
           "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
           "symbol": "gLGNS",
-          "price_dai": 85327.62,
-          "reserve_ailgns": 3739.6933,
-          "reserve_token": 40.7003,
-          "tvl_dai": 6945724.89,
-          "staked_tvl_dai": 4973729.65,
+          "price_dai": 85334.17,
+          "reserve_ailgns": 3752.9909,
+          "reserve_token": 40.8451,
+          "tvl_dai": 6970957.23,
+          "staked_tvl_dai": 4972577.56,
           "gauge_active": true,
-          "gross_apr_pct": 226.6,
+          "gross_apr_pct": 226.7,
           "carpool_442_est_apr_pct": 175.0
         }
       }
     },
     "otc_benchmark": {
-      "saved_dai": 1887363.67,
-      "trades": 9493,
-      "volume_dai": 6924632.0
+      "saved_dai": 1907233.14,
+      "trades": 9630,
+      "volume_dai": 7004339.0
     },
     "macro_crypto": {
       "BTC": {
-        "price_usd": 46428.0,
-        "change_24h_pct": -1.09
+        "price_usd": 46269.0,
+        "change_24h_pct": -2.21
       },
       "ETH": {
-        "price_usd": 1546.89,
-        "change_24h_pct": -0.54
+        "price_usd": 1529.13,
+        "change_24h_pct": -2.09
       },
       "SOL": {
-        "price_usd": 59.32,
-        "change_24h_pct": -0.69
+        "price_usd": 60.06,
+        "change_24h_pct": -0.45
       }
     }
   },
