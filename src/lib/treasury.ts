@@ -3,8 +3,10 @@
 export const TREASURY_ADDRESS = "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6" as const;
 export const ANUBIS_DAI_CONTRACT = "0x83fd06f0846d9d90b3016bf670efe2e0b11cde14" as const;
 export const ANUBIS_RPCS = [
-  "https://rpc.ailgns.dev",
   "https://rpc.anubispace.org",
+  "https://rpc4.anubispace.org",
+  "https://rpc2.anubispace.org",
+  "https://rpc.ailgns.dev",
 ] as const;
 
 const ERC20_TRANSFER_TOPIC =
