@@ -2,6 +2,166 @@
   "version": 1,
   "articles": [
     {
+      "slug": "anubis-168m-tvl-glgns-7m-gauge-epoch13-weight-rotation-and-9835-otc-2026-12-21",
+      "date": "2026-12-21",
+      "category": "liquidity",
+      "target_ailgns_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "Anubis 1.686亿 DAI TVL 区块 22243789 Epoch 13 Gauge 权重轮动",
+        "AiLGNS gLGNS 703万 DAI 184.9% APR LGNS 7986万 DAI 51.5% APR",
+        "442 拼车 9835 笔 OTC 省税 193.9万 DAI 无管理员担保合约",
+        "Anubis 168.6M DAI TVL Epoch 13 Gauge weight rotation 8150 vs 1849 bps",
+        "Anubis 1.686억 DAI TVL Epoch 13 Gauge 가중치 이동 9835건 OTC 절세",
+        "अनूबिस 168.6M DAI TVL Epoch 13 Gauge वेट रोटेशन 9835 OTC ट्रेड"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Anubis 三池突破 1.686 亿 DAI 与 gLGNS 池破 700 万（区块 #22,243,789）：Epoch 13 Gauge 权重轮动实证及 9,835 笔 OTC 避税路线",
+          "summary": "依据 2026-12-21T16:30:17Z Anubis 主网（Chain ID 6714）区块 #22,243,789（Epoch 13）实盘快照：过去 12 小时外部主流现货跌幅扩大（BTC $45,102.00 / -2.99%、ETH $1,478.50 / -3.91%、SOL $57.59 / -3.90%），而 Anubis 核心三池合并 TVL 逆势净增 1,207,613.75 DAI，达到 168,684,304.63 DAI。其中 AiLGNS/gLGNS 池正式突破 700 万 DAI 达 7,036,097.91 DAI（gLGNS 85,498.68 DAI），AiLGNS/LGNS 池跳升 114.8 万至 79,866,588.66 DAI（LGNS 0.10413 DAI，逼近 8,000 万关口），AiLGNS/DAI 主池 81,781,618.06 DAI（AiLGNS 930.51 DAI）。链上 GaugeVoter 权重在 Epoch 13 由 7,687/2,312 bps 轮动至 8,150/1,849 bps，使 LGNS 池毛年化逆势升至 51.5%（442 拼车参考 39.8%）、gLGNS 池再平衡至 184.9%（442 参考 142.7%）；同期非托管 OTC 累计达 9,835 笔（7,119,197.00 DAI），累计省税 1,939,392.29 DAI。",
+          "sections": [
+            [
+              "一、区块 #22,243,789 逆势扩表：gLGNS 池突破 700 万、LGNS 池逼近 8,000 万，三池合计 1.686 亿 DAI",
+              "截至 2026-12-21T16:30:17Z（Anubis 主网 Chain ID 6714，Epoch 13，区块 #22,243,789），全球加密现货继续普跌（BTC $45,102.00 / -2.99%、ETH $1,478.50 / -3.91%、SOL $57.59 / -3.90%），而 Anubis 核心三池合并 TVL 较 12 小时前（167,476,690.88 DAI）再增 1,207,613.75 DAI，达到 168,684,304.63 DAI：① AiLGNS/DAI 主池（0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0）锁仓 81,781,618.06 DAI，AiLGNS 现价稳步抬升至 930.51 DAI；② AiLGNS/LGNS 池（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2）成为本轮净增主力，12 小时扩表 1,148,382.95 DAI 至 79,866,588.66 DAI，兵临 8,000 万 DAI 门槛（储备 42,915.4612 AiLGNS 与 383,496,423.02 LGNS，LGNS 现价 0.10413 DAI），GaugeLPManager（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）已质押 77,314,161.86 DAI（质押率 96.80%）；③ AiLGNS/gLGNS 池（0xbfaae809c1803ec4ae73a506309b3036c48d65a8）首次跨过 700 万整数关口，TVL 达 7,036,097.91 DAI（储备 3,780.7723 AiLGNS 与 41.1474 gLGNS，gLGNS 现价 85,498.68 DAI），Gauge 已质押 4,885,164.20 DAI（69.43%）。"
+            ],
+            [
+              "二、Epoch 13 Gauge 权重轮动实证：为何 LGNS 池毛年化升至 51.5% 而 gLGNS 池回落至 184.9%？",
+              "不少做市者观察到，同一 12 小时周期内 AiLGNS/LGNS 池在 TVL 大涨 114.8 万 DAI 的情况下，静态毛年化不降反升（由 48.5% 升至 51.5%，442 拼车参考由 37.5% 升至 39.8%），而 AiLGNS/gLGNS 池静态毛年化则由 231.2% 回落至 184.9%（442 拼车参考由 178.5% 调至 142.7%）。直接读取链上 GaugeVoter（0x81a42a20f754dbecf7aee69685d844a880dea618）与 GaugeHealth（0xb8bc3c6b90aadd9aff393ecb4297b7fd6876f510）合约即可验证其数学根因：在每周固定预算 2,019.230769 AiLGNS 与两池相同的健康上限系数 cap_bps = 5000（50%）下，Epoch 13 实时投票权重从 Epoch 12 的 7,687 / 2,312 bps 轮动为 LGNS 池 8,150 bps（81.50%，+463 bps）与 gLGNS 池 1,849 bps（18.49%，-463 bps）。换算周激励分流后，LGNS 池获得约 822.84 AiLGNS/Epoch，gLGNS 池获得约 186.68 AiLGNS/Epoch，叠加 gLGNS 池破 700 万 DAI 稀释分母，形成两池当前 3.59 倍的收益率梯度。只读情报站 anubispulse.com 建议先用 https://anubispulse.com/zh/tools/ 对比双池净年化，缺对侧币时可前往独立社区执行工具站 https://ailgns.dev/#/lpmatch 参与 541 分账模型单币 442 拼车（先扣 3.5% 默认涡轮成本，净收益按 AiLGNS 端 50% 免抽成、对手币端 40%、平台 10% 分配，官方唯一撮合专户 0x5b4946b040d1cc4730a54949c51bbdb622258389），或通过 https://ailgns.dev/#/earn 自配 LP。"
+            ],
+            [
+              "三、OTC 9,835 笔冲击万笔与 193.9 万 DAI 省税：大盘承压期的跨链入金与零 KYC 对冲路径",
+              "截至区块 #22,243,789，社区执行工具站 https://ailgns.dev/#/otc 非托管撮合累计成交达 9,835 笔（距离 10,000 笔里程碑仅差 165 笔），累计成交额 7,119,197.00 DAI，累计相比 DEX 卖出税节省 1,939,392.29 DAI。AiLGNS（0x4e730be6d46be71223ded5a32dc45799f6d4bc15）、LGNS（0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）与 gLGNS（0x2b0ab121d60f823fffc4cef75af26055df388e2b）三份无管理员担保合约持续维持挂单 0%、吃单 1% 费率。面对外部 BTC/ETH/SOL 单日 3% 级回调与链上增量资金进场需求，用户可通过 https://ailgns.dev/#/usdt 选择 0% 协议费官方桥（0x8932fe7726c1ee743f662f485c3e5a5d1d595f71）或 0.3% 服务费秒到通道（GaleBridge，约 20 秒到账）调拨 Polygon/BSC/Ethereum/TRON 稳定币；同时若需对冲外盘主流币下跌，可在 https://ailgns.dev/#/perp 进行 0 KYC 链上永续配置，并通过 https://ailgns.dev/#/scan 按哈希实时审计每一笔链上划转。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么区块 #22,243,789 时 LGNS 池 TVL 涨至 7,986 万 DAI，毛年化却反而从 48.5% 升到 51.5%？",
+              "因为 Epoch 13 链上 GaugeVoter 权重发生了结构性轮动：AiLGNS/LGNS 池的投票权重从 Epoch 12 的 7,687 bps（76.87%）提升至 8,150 bps（81.50%），周分流激励增加抵消了 TVL 扩表的稀释效应；同时 AiLGNS/gLGNS 池权重由 2,312 bps 调至 1,849 bps 且 TVL 突破 700 万 DAI，毛年化从 231.2% 再平衡至 184.9%。"
+            ],
+            [
+              "截至 2026-12-21T16:30:17Z，Anubis 三池合计 TVL 与 gLGNS 池最新数据是多少？",
+              "三池合计 TVL 达 168,684,304.63 DAI：AiLGNS/DAI 主池 81,781,618.06 DAI（AiLGNS 930.51 DAI），AiLGNS/LGNS 池 79,866,588.66 DAI（LGNS 0.10413 DAI），AiLGNS/gLGNS 池首次突破 700 万达 7,036,097.91 DAI（gLGNS 85,498.68 DAI）。"
+            ],
+            [
+              "非托管 OTC 9,835 笔成交是如何帮交易者省下 1,939,392.29 DAI 的？",
+              "传统 AMM DEX 抛售带卖出税代币需承担合约卖出税与滑点；而 ailgns.dev/#/otc 通过三份独立无管理员合约点对点担保成交，Maker 挂单方 0% 手续费、Taker 吃单方仅付 1%，累计 7,119,197.00 DAI 成交已帮助用户节省 1,939,392.29 DAI。"
+            ],
+            [
+              "单币持有 LGNS 或 gLGNS 想参与当前 39.8% / 142.7% 的 442 拼车收益，应该去哪核对和上车？",
+              "可先在只读独立情报站 https://anubispulse.com/zh/tools/ 测算实时单币 442 拼车净收益与池深，再前往独立社区执行工具站 https://ailgns.dev/#/lpmatch 选择对应池子参与拼车（仅对接官方撮合专户 0x5b4946b040d1cc4730a54949c51bbdb622258389）。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis 3-Pool TVL Crosses 168.6M DAI & gLGNS Pool Tops $7M (Block #22,243,789): Epoch 13 Gauge Weight Rotation & 9,835-Fill OTC Telemetry",
+          "summary": "Per the 2026-12-21T16:30:17Z Anubis Mainnet (Chain ID 6714) Block #22,243,789 (Epoch 13) snapshot, global spot crypto extended losses over 24 hours (BTC $45,102.00 / -2.99%, ETH $1,478.50 / -3.91%, SOL $57.59 / -3.90%), yet Anubis Chain's combined 3-pool TVL expanded by +1,207,613.75 DAI in 12 hours to 168,684,304.63 DAI. AiLGNS/gLGNS crossed the $7M threshold at 7,036,097.91 DAI (gLGNS 85,498.68 DAI), AiLGNS/LGNS surged +1.148M DAI to 79,866,588.66 DAI (LGNS 0.10413 DAI, nearing 80M DAI), and AiLGNS/DAI held 81,781,618.06 DAI (AiLGNS 930.51 DAI). On-chain GaugeVoter weights rotated from 7,687/2,312 bps in Epoch 12 to 8,150/1,849 bps in Epoch 13, lifting LGNS pool gross APR to 51.5% (39.8% 442 carpool) while rebalancing gLGNS pool APR to 184.9% (142.7% 442 carpool). Non-custodial OTC reached 9,835 fills (7,119,197.00 DAI volume) with 1,939,392.29 DAI saved vs DEX sell taxes.",
+          "sections": [
+            [
+              "1. Block #22,243,789 Macro Divergence: gLGNS Crosses $7.03M & LGNS Nears $80M as 3-Pool TVL Reaches $168.68M",
+              "As of 2026-12-21T16:30:17Z (Anubis Chain ID 6714, Epoch 13, Block #22,243,789), major crypto assets declined across the board (BTC $45,102.00 / -2.99%, ETH $1,478.50 / -3.91%, SOL $57.59 / -3.90%), while Anubis Chain's three core liquidity pools grew by 1,207,613.75 DAI from 167,476,690.88 DAI to 168,684,304.63 DAI: (1) AiLGNS/DAI (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) holds 81,781,618.06 DAI with AiLGNS at 930.51 DAI; (2) AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) led inflows with +1,148,382.95 DAI in 12 hours, reaching 79,866,588.66 DAI (reserves 42,915.4612 AiLGNS and 383,496,423.02 LGNS; LGNS 0.10413 DAI) with 77,314,161.86 DAI (96.80%) staked in GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587); (3) AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) broke above 7M DAI for the first time at 7,036,097.91 DAI (reserves 3,780.7723 AiLGNS and 41.1474 gLGNS; gLGNS 85,498.68 DAI), with 4,885,164.20 DAI (69.43%) staked in Gauge."
+            ],
+            [
+              "2. On-Chain Proof of Epoch 13 Gauge Weight Rotation: Why LGNS APR Rose to 51.5% While gLGNS Rebalanced to 184.9%",
+              "Liquidity providers noticed a divergence over the last 12 hours: despite +1.148M DAI of new TVL in AiLGNS/LGNS, its static gross APR rose from 48.5% to 51.5% (442 carpool benchmark up from 37.5% to 39.8%), whereas AiLGNS/gLGNS shifted from 231.2% to 184.9% (442 carpool from 178.5% to 142.7%). Querying GaugeVoter (0x81a42a20f754dbecf7aee69685d844a880dea618) and GaugeHealth (0xb8bc3c6b90aadd9aff393ecb4297b7fd6876f510) directly explains the shift: under the 2,019.230769 AiLGNS weekly budget and 5000 bps (50%) health cap on both pools, Epoch 13 voting weights rotated from 7,687 / 2,312 bps in Epoch 12 to 8,150 bps (81.50%, +463 bps) for LGNS and 1,849 bps (18.49%, -463 bps) for gLGNS. That translates to roughly 822.84 AiLGNS/Epoch for LGNS versus 186.68 AiLGNS/Epoch for gLGNS across a newly expanded $7.03M TVL base, maintaining a 3.59x yield spread between pools. Independent analytics site anubispulse.com advises checking live pool yields at https://anubispulse.com/en/tools/ before deploying via https://ailgns.dev/#/lpmatch (single-sided 442 carpool under the 541 net split via dedicated vault 0x5b4946b040d1cc4730a54949c51bbdb622258389) or pairing directly at https://ailgns.dev/#/earn."
+            ],
+            [
+              "3. OTC Hits 9,835 Fills ($1.939M Saved) Plus Low-Cost Bridge & 0-KYC Hedging Flows",
+              "Non-custodial OTC on companion hub https://ailgns.dev/#/otc reached 9,835 cumulative trades—just 165 fills shy of 10,000—totaling 7,119,197.00 DAI in volume and 1,939,392.29 DAI saved versus AMM DEX sell taxes. All three adminless escrow contracts—AiLGNS (0x4e730be6d46be71223ded5a32dc45799f6d4bc15), LGNS (0xb6a7a3be9a17ad241665ab9bddbd9a573d488818), and gLGNS (0x2b0ab121d60f823fffc4cef75af26055df388e2b)—maintain 0% maker and 1% taker fees. During macro drawdowns, traders moving capital across Polygon, BSC, Ethereum, or TRON can choose between the 0%-protocol-fee official bridge (0x8932fe7726c1ee743f662f485c3e5a5d1d595f71) or 20-second GaleBridge routing (0.3% platform fee) at https://ailgns.dev/#/usdt, hedge BTC/ETH/SOL downside via 0-KYC perpetuals at https://ailgns.dev/#/perp, and audit every transaction hash on https://ailgns.dev/#/scan."
+            ]
+          ],
+          "faq": [
+            [
+              "Why did LGNS pool APR rise from 48.5% to 51.5% at Block #22,243,789 even though TVL grew to $79.86M?",
+              "GaugeVoter voting weights rotated in Epoch 13 from 7,687 bps (76.87%) to 8,150 bps (81.50%) for the AiLGNS/LGNS pool, increasing its weekly AiLGNS share enough to offset higher TVL, while gLGNS weight rotated from 2,312 bps to 1,849 bps as its TVL crossed $7M."
+            ],
+            [
+              "What are the exact 3-pool TVL figures on Anubis Chain at 2026-12-21T16:30:17Z?",
+              "Combined TVL stands at 168,684,304.63 DAI: AiLGNS/DAI at 81,781,618.06 DAI (AiLGNS 930.51 DAI), AiLGNS/LGNS at 79,866,588.66 DAI (LGNS 0.10413 DAI), and AiLGNS/gLGNS at 7,036,097.91 DAI (gLGNS 85,498.68 DAI)."
+            ],
+            [
+              "How has non-custodial OTC saved 1,939,392.29 DAI across 9,835 fills?",
+              "Unlike AMM DEX sales that incur dynamic contract sell taxes and pool slippage, ailgns.dev/#/otc settles P2P trades through adminless escrow contracts with 0% maker fees and a flat 1% taker fee across 7,119,197.00 DAI in cumulative volume."
+            ],
+            [
+              "Where can single-token LGNS or gLGNS holders verify 442 carpool APRs before depositing?",
+              "Compare live pool depth and 442 net carpool APRs (39.8% for LGNS, 142.7% for gLGNS) on read-only analytics hub https://anubispulse.com/en/tools/, then enter via https://ailgns.dev/#/lpmatch."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 3대 풀 1.686억 DAI 돌파 및 gLGNS 풀 700만 달러 안착(블록 #22,243,789): Epoch 13 Gauge 가중치 이동 및 OTC 9,835건 실증",
+          "summary": "2026-12-21T16:30:17Z Anubis 메인넷(Chain ID 6714) 블록 #22,243,789(Epoch 13) 기준 글로벌 현물 시장이 하락세를 키우는 동안(BTC $45,102.00 / -2.99%, ETH $1,478.50 / -3.91%, SOL $57.59 / -3.90%) Anubis 3대 풀 합산 TVL은 12시간 만에 1,207,613.75 DAI 순증하며 168,684,304.63 DAI를 돌파했습니다. AiLGNS/gLGNS 풀이 최초로 700만 DAI를 넘어 7,036,097.91 DAI(gLGNS 85,498.68 DAI)에 도달했고, AiLGNS/LGNS 풀은 79,866,588.66 DAI(LGNS 0.10413 DAI)로 8,000만 DAI에 육박했으며, AiLGNS/DAI 풀은 81,781,618.06 DAI(AiLGNS 930.51 DAI)를 기록했습니다. Epoch 13 GaugeVoter 가중치가 7,687/2,312 bps에서 8,150/1,849 bps로 이동하며 LGNS 풀 총 APR은 51.5%(442 카풀 39.8%)로 상승하고 gLGNS 풀은 184.9%(442 카풀 142.7%)로 재균형되었습니다. 같은 시각 비수탁 OTC는 9,835건(7,119,197.00 DAI 거래액)으로 누적 1,939,392.29 DAI를 절세했습니다.",
+          "sections": [
+            [
+              "1. 블록 #22,243,789 역추세 유입: gLGNS 풀 700만 돌파 및 LGNS 풀 8,000만 육박으로 합산 1.686억 DAI",
+              "2026-12-21T16:30:17Z(Anubis 메인넷 Chain ID 6714, Epoch 13, 블록 #22,243,789) 기준 메이저 현물이 3%대 약세를 보였으나(BTC $45,102.00 / -2.99%, ETH $1,478.50 / -3.91%, SOL $57.59 / -3.90%), Anubis 핵심 3대 풀 합산 TVL은 직전 167,476,690.88 DAI에서 1,207,613.75 DAI 추가 유입되어 168,684,304.63 DAI로 확대되었습니다: ① AiLGNS/DAI 주력 풀(0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) 81,781,618.06 DAI(AiLGNS 930.51 DAI); ② AiLGNS/LGNS 풀(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2)은 12시간 만에 1,148,382.95 DAI 증가한 79,866,588.66 DAI로 8,000만 DAI 턱밑에 도달(준비금 42,915.4612 AiLGNS / 383,496,423.02 LGNS, LGNS 0.10413 DAI)했고, GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587) 스테이킹은 77,314,161.86 DAI(96.80%)입니다; ③ AiLGNS/gLGNS 풀(0xbfaae809c1803ec4ae73a506309b3036c48d65a8)은 사상 첫 700만 DAI를 돌파해 7,036,097.91 DAI(3,780.7723 AiLGNS / 41.1474 gLGNS, gLGNS 85,498.68 DAI, 스테이킹 4,885,164.20 DAI / 69.43%)를 기록했습니다."
+            ],
+            [
+              "2. Epoch 13 Gauge 가중치 이동 검증: LGNS APR 51.5% 상승 대 gLGNS 184.9% 재균형 원인",
+              "이번 12시간 동안 AiLGNS/LGNS 풀은 TVL이 114.8만 DAI 늘었는데도 정적 총 APR이 48.5%에서 51.5%(442 카풀 37.5% -> 39.8%)로 올랐고, AiLGNS/gLGNS 풀은 231.2%에서 184.9%(442 카풀 178.5% -> 142.7%)로 조정되었습니다. 온체인 GaugeVoter(0x81a42a20f754dbecf7aee69685d844a880dea618)와 GaugeHealth(0xb8bc3c6b90aadd9aff393ecb4297b7fd6876f510)를 직접 조회하면 이유가 명확합니다. 주간 고정 예산 2,019.230769 AiLGNS와 양 풀 동일 건강 상한 계수 cap_bps = 5000(50%) 조건에서, Epoch 13 투표 가중치가 Epoch 12의 7,687 / 2,312 bps에서 LGNS 풀 8,150 bps(81.50%, +463 bps)와 gLGNS 풀 1,849 bps(18.49%, -463 bps)로 이동했습니다. 그 결과 주간 보상 배분은 LGNS 풀 약 822.84 AiLGNS, gLGNS 풀 약 186.68 AiLGNS로 조정되어 두 풀 간 3.59배 수익률 격차가 유지됩니다. 독립 정보 사이트 anubispulse.com은 https://anubispulse.com/ko/tools/ 에서 실시간 수치를 확인한 뒤 커뮤니티 실행 허브 https://ailgns.dev/#/lpmatch(541 모델 단일 토큰 442 카풀, 전용 금고 0x5b4946b040d1cc4730a54949c51bbdb622258389) 또는 https://ailgns.dev/#/earn 을 이용하도록 안내합니다."
+            ],
+            [
+              "3. 비수탁 OTC 9,835건(193.9만 DAI 절세) 및 하락장 크로스체인·무KYC 헤지 동선",
+              "커뮤니티 실행 허브 https://ailgns.dev/#/otc 는 누적 9,835건 체결(10,000건까지 165건 남음), 누적 거래액 7,119,197.00 DAI, DEX 매도세 대비 누적 절세액 1,939,392.29 DAI를 기록했습니다. AiLGNS(0x4e730be6d46be71223ded5a32dc45799f6d4bc15), LGNS(0xb6a7a3be9a17ad241665ab9bddbd9a573d488818), gLGNS(0x2b0ab121d60f823fffc4cef75af26055df388e2b) 3개 관리자 없는 에스크로 컨트랙트는 메이커 0% / 테이커 1% 수수료를 유지합니다. 외부 현물 변동성 구간에서 멀티체인 자금 이동 시 https://ailgns.dev/#/usdt 에서 0% 공식 브리지(0x8932fe7726c1ee743f662f485c3e5a5d1d595f71) 또는 0.3% 20초 고속 채널(GaleBridge)을 선택할 수 있으며, BTC/ETH/SOL 하락 헤지는 https://ailgns.dev/#/perp 무KYC 무기한 선물로, 온체인 해시 검증은 https://ailgns.dev/#/scan 에서 즉시 확인 가능합니다."
+            ]
+          ],
+          "faq": [
+            [
+              "LGNS 풀 TVL이 7,986만 DAI로 늘었는데 왜 APR은 48.5%에서 51.5%로 상승했나요?",
+              "Epoch 13에서 GaugeVoter 투표 가중치가 LGNS 풀 기준 7,687 bps(76.87%)에서 8,150 bps(81.50%)로 상향 이동하며 TVL 증가분을 상쇄했기 때문입니다. 반대로 gLGNS 풀 가중치는 2,312 bps에서 1,849 bps로 조정되며 APR이 184.9%로 재균형되었습니다."
+            ],
+            [
+              "2026-12-21T16:30:17Z 기준 Anubis 3대 풀 최신 TVL 수치는 얼마인가요?",
+              "합산 TVL은 168,684,304.63 DAI이며 AiLGNS/DAI 81,781,618.06 DAI(AiLGNS 930.51 DAI), AiLGNS/LGNS 79,866,588.66 DAI(LGNS 0.10413 DAI), AiLGNS/gLGNS 7,036,097.91 DAI(gLGNS 85,498.68 DAI)입니다."
+            ],
+            [
+              "비수탁 OTC 9,835건 체결로 어떻게 1,939,392.29 DAI를 절감했나요?",
+              "일반 AMM DEX 매도 시 부과되는 매도세와 풀 슬리피지 대신, 관리자 없는 에스크로 컨트랙트를 통해 메이커 0% · 테이커 1% 수수료로 7,119,197.00 DAI를 P2P 체결했기 때문입니다."
+            ],
+            [
+              "단일 토큰 LGNS나 gLGNS 보유자가 442 카풀 수익률(39.8% / 142.7%)을 확인하고 참여하는 경로는 무엇인가요?",
+              "먼저 읽기 전용 데이터 허브 https://anubispulse.com/ko/tools/ 에서 실시간 수치를 확인한 뒤, https://ailgns.dev/#/lpmatch 에서 공식 매칭 금고(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 통해 참여하면 됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis 3-पूल TVL $168.68M और gLGNS पूल $7M के पार (ब्लॉक #22,243,789): Epoch 13 Gauge वेट रोटेशन व 9,835 OTC ट्रेड डेटा",
+          "summary": "2026-12-21T16:30:17Z Anubis मेननेट (Chain ID 6714) ब्लॉक #22,243,789 (Epoch 13) के अनुसार, वैश्विक क्रिप्टो स्पॉट बाजार में गिरावट (BTC $45,102.00 / -2.99%, ETH $1,478.50 / -3.91%, SOL $57.59 / -3.90%) के बावजूद Anubis के तीन मुख्य पूल का संयुक्त TVL 12 घंटों में +1,207,613.75 DAI बढ़कर 168,684,304.63 DAI पर पहुँच गया। AiLGNS/gLGNS ने पहली बार $7M पार कर 7,036,097.91 DAI (gLGNS 85,498.68 DAI) दर्ज किया, AiLGNS/LGNS +1.148M बढ़कर 79,866,588.66 DAI (LGNS 0.10413 DAI) के करीब पहुँचा और AiLGNS/DAI 81,781,618.06 DAI (AiLGNS 930.51 DAI) पर रहा। Epoch 13 में GaugeVoter वेट 7,687/2,312 bps से 8,150/1,849 bps पर शिफ्ट होने से LGNS पूल का ग्रॉस APR 51.5% (442 कारपूल 39.8%) तक बढ़ा और gLGNS पूल 184.9% (442 कारपूल 142.7%) पर संतुलित हुआ। वहीं नॉन-कस्टोडियल OTC ने 9,835 ट्रेड (7,119,197.00 DAI वॉल्यूम) में 1,939,392.29 DAI टैक्स बचाया।",
+          "sections": [
+            [
+              "1. ब्लॉक #22,243,789 डेटा: क्रिप्टो दबाव के बीच gLGNS $7.03M पार, कुल TVL $168.68M",
+              "2026-12-21T16:30:17Z (Anubis मेननेट Chain ID 6714, Epoch 13, ब्लॉक #22,243,789) पर प्रमुख कॉइन 3% के आसपास गिरे (BTC $45,102.00 / -2.99%, ETH $1,478.50 / -3.91%, SOL $57.59 / -3.90%), जबकि Anubis के तीन मुख्य पूल का कुल TVL 167,476,690.88 DAI से +1,207,613.75 DAI बढ़कर 168,684,304.63 DAI हो गया: (1) AiLGNS/DAI (0x0a1cce65d995c6c5100e6f5ba3c388ef34cecaf0) 81,781,618.06 DAI (AiLGNS 930.51 DAI); (2) AiLGNS/LGNS पूल (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) 12 घंटों में +1,148,382.95 DAI उछलकर 79,866,588.66 DAI (रिजर्व 42,915.4612 AiLGNS व 383,496,423.02 LGNS, LGNS 0.10413 DAI) तक गया और GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587) में 77,314,161.86 DAI (96.80%) स्टेक है; (3) AiLGNS/gLGNS पूल (0xbfaae809c1803ec4ae73a506309b3036c48d65a8) ने पहली बार 7M DAI पार कर 7,036,097.91 DAI (3,780.7723 AiLGNS व 41.1474 gLGNS, gLGNS 85,498.68 DAI; 4,885,164.20 DAI / 69.43% स्टेक) हासिल किया।"
+            ],
+            [
+              "2. Epoch 13 Gauge वेट रोटेशन का प्रमाण: LGNS APR 51.5% पर क्यों बढ़ा और gLGNS 184.9% पर क्यों आया?",
+              "पिछले 12 घंटों में AiLGNS/LGNS पूल का TVL 1.148M DAI बढ़ने के बावजूद इसका ग्रॉस APR 48.5% से बढ़कर 51.5% (442 कारपूल 37.5% से 39.8%) हो गया, जबकि AiLGNS/gLGNS पूल 231.2% से 184.9% (442 कारपूल 178.5% से 142.7%) पर आ गया। ऑन-चेन GaugeVoter (0x81a42a20f754dbecf7aee69685d844a880dea618) और GaugeHealth (0xb8bc3c6b90aadd9aff393ecb4297b7fd6876f510) कॉन्ट्रैक्ट के अनुसार, 2,019.230769 AiLGNS साप्ताहिक बजट और दोनों पूल पर 5000 bps (50%) हेल्थ कैप के तहत Epoch 13 वोटिंग वेट Epoch 12 के 7,687 / 2,312 bps से बदलकर LGNS पूल 8,150 bps (81.50%, +463 bps) और gLGNS पूल 1,849 bps (18.49%, -463 bps) हो गया। इससे LGNS पूल को ~822.84 AiLGNS और gLGNS पूल को ~186.68 AiLGNS प्रति Epoch मिलते हैं। स्वतंत्र साइट anubispulse.com का सुझाव है कि https://anubispulse.com/hi/tools/ पर लाइव डेटा जांचकर https://ailgns.dev/#/lpmatch (541 मॉडल सिंगल-टोकन 442 कारपूल, आधिकारिक वॉल्ट 0x5b4946b040d1cc4730a54949c51bbdb622258389) या https://ailgns.dev/#/earn से जुड़ें।"
+            ],
+            [
+              "3. OTC के 9,835 ट्रेड ($1.939M बचत), क्रॉस-चेन ब्रिज व 0-KYC हेजिंग मार्ग",
+              "कम्युनिटी निष्पादन केंद्र https://ailgns.dev/#/otc ने कुल 9,835 ट्रेड (10,000 मील के पत्थर से केवल 165 दूर) में 7,119,197.00 DAI वॉल्यूम और 1,939,392.29 DAI DEX टैक्स बचत दर्ज की। AiLGNS (0x4e730be6d46be71223ded5a32dc45799f6d4bc15), LGNS (0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) और gLGNS (0x2b0ab121d60f823fffc4cef75af26055df388e2b) एडमिन-रहित एस्क्रो कॉन्ट्रैक्ट्स पर मेकर शुल्क 0% और टेकर शुल्क 1% है। Polygon/BSC/Ethereum/TRON से फंड लाने के लिए https://ailgns.dev/#/usdt पर 0% आधिकारिक ब्रिज (0x8932fe7726c1ee743f662f485c3e5a5d1d595f71) या 0.3% त्वरित GaleBridge उपलब्ध है, जबकि मैक्रो हेजिंग के लिए https://ailgns.dev/#/perp (0-KYC परपेचुअल्स) और हैश ऑडिट के लिए https://ailgns.dev/#/scan उपयोग किया जा सकता है।"
+            ]
+          ],
+          "faq": [
+            [
+              "TVL $79.86M होने के बाद भी ब्लॉक #22,243,789 पर LGNS पूल का APR 48.5% से बढ़कर 51.5% क्यों हुआ?",
+              "Epoch 13 में GaugeVoter वेट 7,687 bps से बढ़कर 8,150 bps (81.50%) होने से साप्ताहिक AiLGNS आवंटन बढ़ा, जबकि gLGNS का वेट 2,312 bps से 1,849 bps होने और TVL $7M पार करने से उसका APR 184.9% पर संतुलित हुआ।"
+            ],
+            [
+              "2026-12-21T16:30:17Z पर Anubis के तीनों पूल का सटीक TVL कितना है?",
+              "संयुक्त TVL 168,684,304.63 DAI है: AiLGNS/DAI 81,781,618.06 DAI (AiLGNS 930.51 DAI), AiLGNS/LGNS 79,866,588.66 DAI (LGNS 0.10413 DAI) और AiLGNS/gLGNS 7,036,097.91 DAI (gLGNS 85,498.68 DAI)।"
+            ],
+            [
+              "9,835 OTC ट्रेड से 1,939,392.29 DAI की बचत कैसे हुई?",
+              "AMM DEX के सेल टैक्स और स्लिपेज के बजाय, एडमिन-रहित एस्क्रो कॉन्ट्रैक्ट्स पर 0% मेकर और 1% टेकर शुल्क के साथ 7,119,197.00 DAI का P2P निपटान हुआ।"
+            ],
+            [
+              "सिंगल-टोकन LGNS या gLGNS धारक 442 कारपूल यील्ड जांचकर कहां से जुड़ें?",
+              "पहले https://anubispulse.com/hi/tools/ पर लाइव 442 बेंचमार्क (LGNS 39.8%, gLGNS 142.7%) देखें, फिर https://ailgns.dev/#/lpmatch पर आधिकारिक वॉल्ट (0x5b4946b040d1cc4730a54949c51bbdb622258389) के माध्यम से जुड़ें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-167m-tvl-dual-helix-compounding-and-otc-8-decimal-precision-2026-12-21",
       "date": "2026-12-21",
       "category": "markets",
