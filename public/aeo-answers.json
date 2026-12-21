@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "https://anubispulse.com",
-  "updated_utc": "2026-12-21T04:30:18Z",
+  "updated_utc": "2026-12-21T14:46:13Z",
   "companion_hub": "https://ailgns.dev/",
   "community_invite_url": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322",
-  "total_answers": 738,
+  "total_answers": 750,
   "answers": [
     {
       "lang": "zh",
@@ -1018,6 +1018,27 @@
       "lang": "zh",
       "question": "LP 拼车每 3 天结出的 AiLGNS 收益会自动回到自己钱包吗？同一钱包能同时拼单 AiLGNS 和 LGNS 吗？",
       "answer": "① 收益币种与到账方式：发车上池后每 3 天统一收割结算一次，发放的是已解锁的 AiLGNS（不是 DAI，也无需再去跑涡轮）。结算出的 AiLGNS 记在「📋 我的份额」可领余额中，不会在未操作时直接静默打走——客户可随时在「我的份额」点击领取（0 Gas 免费签名，由零托管 V2 防重合约 AilgnsBatchTransferV2 0x5de6907df4af1e21fbae8b0031139c73c77227c1 批量直发到钱包），或点击「🔁 0 Gas 一键复投拼车」利滚利；② 多币同投支持：同一钱包可以在不同币种通道分别开放时同时参与单币 AiLGNS 与单币 LGNS/gLGNS 拼车，每笔转入独立计账（若当期处于「专收 AiLGNS」模式，则仅 AiLGNS 通道开放）；③ 撤出边界：发车前可随时 0 费申请退回，发车上池后须遵守最少 30 天锁定期，不能在锁定期内中途单独抽资。",
+      "source_url": "https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "LP 拼车默认扣除的 3.5% 涡轮成本是从哪里扣的？「我的份额」里显示的可领 AiLGNS 还会被 541 再分一次吗？",
+      "answer": "不会二次扣成。每 3 天官方 Gauge 合约结算产出的毛 AiLGNS，会先扣除平台垫付涡轮与周转成本（默认 3.5%），再严格按 541 分账（AiLGNS 端占 50% 免平台管理费、对手单币端 LGNS/gLGNS 占 40%、平台占 10%）并按各池实际在池时长毫秒加权记入「📋 我的份额」。因此你页面上看到的可领余额已经是扣完 3.5% 与 541 后的最终实得净份额，点击「领取」（0 Gas 签名）时由零托管防重合约 AilgnsBatchTransferV2（0x5de6907df4af1e21fbae8b0031139c73c77227c1）100% 足额直发钱包，不再抽水。若对到账数有疑问，可用 https://ailgns.dev/#/scan 核对每笔结算与转账明细（注意不要把发车前按实时年化估算的预测值或未扣成本前的池子毛产出当成个人实得）。",
+      "source_url": "https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "LP 拼车点「0 Gas 一键复投」是留在原池子还是自动跨池匹配？为什么高息 gLGNS 池满了会自动配 LGNS 池？",
+      "answer": "点击「🔁 0 Gas 一键复投拼车」会将你已解锁的可领 AiLGNS 作为新一笔单币 AiLGNS 份额滚入当前开放的拼车期次，无需手动挑池子。系统会根据当期后台配对优先顺序与双池实时剩余缺口自动跨池智能撮合（首屏双池进度卡会实时标明「当前已配满」或「约缺 X AiLGNS」）：例如截至 2026-12-21 区块 #22,237,547，AiLGNS/gLGNS 池质押 TVL 约 488.30 万 DAI（毛年化 231.2%）、AiLGNS/LGNS 池质押 TVL 约 7,728.16 万 DAI（毛年化 48.6%），优先池配满后余量会自动匹配另一池，投入前试算器也会按两池实时缺口加权测算。",
+      "source_url": "https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么 LP 拼车页面倒计时和实际等车天数有时不一致（如 LGNS 等了超过 3 天）？在「收益计算器」里怎么对比拼车与自己复投？",
+      "answer": "① 等车原因：每期拼车固定为 3 天（2 天拼车倒计时 + 1 天 24 小时统一处理期），随后进入「🚀 发车中」0 税上池起息。当 LGNS 对手队列远超当前 AiLGNS 配对量时，未配满的多余 LGNS 会按先到先得（FIFO）自动顺延到下一期队首（0 损耗、无需重转，期间 LGNS 通道也可能切换为「专收 AiLGNS」）；若不想继续排队，发车前随时可在「📋 我的份额」点「↩️ 申请退回 LGNS」（0 Gas 签名、0% 手续费）并在 1 天处理期内原路退回。② 计算器对比：2026-12-20 升级的「收益计算器」（https://ailgns.dev/#/calc）极简 3 步模式把自持双币 LP 拆为「零追加自复投」（仅用产出自循环，无外部新增成本）与「1:1 配对 LGNS 加速」（仓位放大更快但回本天数已诚实计入中途配对 LGNS 成本），均独享 100% 池子排放并扣 3% 涡轮激活费/3.5% 复投费；而「🤝 LP 拼车」无需自买另一半代币、平台垫付涡轮并按 541 分账，二者可结合手头单币与资金规划直接对照测算。",
       "source_url": "https://anubispulse.com/zh/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -2325,6 +2346,27 @@
     },
     {
       "lang": "en",
+      "question": "Where is the default 3.5% turbine cost deducted in LP Carpool, and is the claimable AiLGNS in 'My Shares' split by 541 a second time upon withdrawal?",
+      "answer": "There is no second deduction. Every 3 days, the gross AiLGNS harvested from the official Gauge contract first deducts the fronted turbine and turnover cost (default 3.5%), and the remaining net yield is distributed under the 541 split (50% to the AiLGNS side with 0% platform fee, 40% to the LGNS/gLGNS counterpart side, and 10% to the platform), weighted per pool and by exact in-pool millisecond duration. Therefore, the claimable balance shown in 'My Shares' is already your final net entitlement; when you click Claim (0-gas signature), the non-custodial idempotent contract AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) sends 100% of that claimed amount directly to your wallet. You can verify every payout at https://ailgns.dev/#/scan (avoid confusing pre-launch APR estimates or gross dual-pool output with personal net share).",
+      "source_url": "https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "When I click '0-Gas Reinvest' in LP Carpool, does it stay in my original pool or auto-match across pools?",
+      "answer": "Clicking '0-Gas Reinvest' rolls your unlocked claimable AiLGNS as a fresh single-sided AiLGNS deposit into the currently open carpool batch—you do not manually pick a pool. The routing engine automatically allocates single-sided AiLGNS across pools based on the active priority order and real-time remaining gaps shown on the dual-pool cards ('Full' vs 'Gap ~X AiLGNS'). For reference, at Block #22,237,547 (2026-12-21), the AiLGNS/gLGNS staked pool holds ~$4.88M DAI (231.2% gross APR) while AiLGNS/LGNS holds ~$77.28M DAI (48.6% gross APR); once the priority pool fills, remaining AiLGNS automatically fills the other pool, and the entry estimator computes a gap-weighted blended APR.",
+      "source_url": "https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "Why can an LP Carpool LGNS deposit wait longer than the 3-day countdown, and how does Carpool compare with the Yield Calculator's self-compounding modes?",
+      "answer": "(1) Queue timing: Each carpool batch runs on a fixed 3-day cycle (2-day deposit countdown + 1-day unified processing window before 'Launching' zero-tax staking). When queued LGNS supply exceeds available AiLGNS counterpart liquidity, unmatched long-side LGNS rolls over automatically first-in, first-out (FIFO) to the front of the next cycle with zero loss (and new LGNS deposits may pause under 'AiLGNS-Only' mode). If you prefer not to wait, tap 'Request Refund' in 'My Shares' anytime before launch (0-gas signature, 0% fee) for a refund during the 1-day processing window. (2) Calculator comparison: At https://ailgns.dev/#/calc (upgraded 2026-12-20 to 3-step mode), self-managed LP via Liquidity Helper (#/earn) + Turbine Helper (#/turbine) keeps 100% of pool emissions (after 3% turbine / 3.5% re-entry fees) and compares 'Zero-Addition Self-Compounding' against '1:1 LGNS Pairing Boost' (which factors extra LGNS purchase cost into break-even days), whereas LP Carpool requires only one token with zero swap tax and settles via the 541 split.",
+      "source_url": "https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
       "question": "10,000 LGNS LP Carpool 30-Day Yield Math, 5% POL Exit Fee Breakdown & Missing Deposit Troubleshooting",
       "answer": "Using live Anubis Chain (ID 6714) block #21,298,498 data (LGNS ~0.1021 DAI, 442 Carpool est. 56.0% APR), 10,000 LGNS (~1,021.11 DAI) estimates ~47.00 DAI worth of unlocked AiLGNS (~0.0515 AiLGNS) over 30 days, distributed every 3 days with no personal Turbine activation needed. The 5% exit retention after 30 days goes permanently to the official Awake Helix POL vault rather than the community platform. Missing deposit displays almost always trace back to wallet mismatch, reading the global pool bar instead of My Shares, or RPC lag.",
       "source_url": "https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
@@ -3627,6 +3669,27 @@
     },
     {
       "lang": "ko",
+      "question": "LP 카풀에서 기본 차감되는 3.5% 터빈 비용은 어디에서 빠지나요? '내 지분'에 표시된 수령 가능 AiLGNS에서 541 정산이 한 번 더 차감되나요?",
+      "answer": "이중 차감은 없습니다. 3일마다 공식 Gauge 컨트랙트에서 수확되는 총 AiLGNS에서 먼저 플랫폼 선지급 터빈·운용 비용(기본 3.5%)을 공제한 뒤, 순수익을 541 배분(AiLGNS 측 50%·플랫폼 수수료 0%, 상대 단일 토큰 LGNS/gLGNS 측 40%, 플랫폼 10%)과 풀별·밀리초(ms) 단위 실제 예치 기간 가중치에 따라 '내 지분'에 적립합니다. 따라서 화면에 표시된 수령 가능 수량은 이미 3.5%와 541 정산이 끝난 최종 순수령분이며, '수령'(0 Gas 서명) 시 무수탁 중복방지 컨트랙트 AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)가 100% 전액을 지갑으로 직접 전송합니다. 세부 내역은 https://ailgns.dev/#/scan 에서 확인할 수 있습니다.",
+      "source_url": "https://anubispulse.com/ko/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "LP 카풀에서 '0 Gas 원클릭 재투자'를 누르면 기존 풀에 남나요, 아니면 자동 교차 매칭되나요?",
+      "answer": "'0 Gas 원클릭 재투자'를 실행하면 수령 가능한 언락 AiLGNS가 현재 열려 있는 카풀 회차의 새로운 단일 AiLGNS 지분으로 편입되며, 사용자가 풀을 직접 고를 필요가 없습니다. 매칭 엔진은 상단 두 풀 현황 카드('매칭 완료' 또는 '부족분 약 X AiLGNS')와 우선순위에 따라 자동 교차 배분합니다. 2026-12-21 블록 #22,237,547 기준 AiLGNS/gLGNS 스테이킹 TVL은 약 488만 DAI(총 APR 231.2%), AiLGNS/LGNS 스테이킹 TVL은 약 7,728만 DAI(총 APR 48.6%)이며, 우선 풀이 가득 차면 잔여 AiLGNS는 자동으로 다른 풀에 배정되고 사전 계산기도 두 풀 부족분 가중치로 수익률을 산출합니다.",
+      "source_url": "https://anubispulse.com/ko/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "LP 카풀 대기가 3일 카운트다운보다 길어지는 이유는 무엇이며, 수익 계산기의 자가 복리 방식과 어떻게 비교하나요?",
+      "answer": "① 대기 원인: 각 회차는 '2일 카풀 카운트다운 + 1일(24시간) 통합 처리 기간' 총 3일 주기로 운영된 뒤 무세금 풀 진입('출발 중')으로 전환됩니다. 다만 LGNS 대기 물량이 AiLGNS 매칭 수요보다 많을 경우 미매칭 잔여분은 선착순(FIFO)으로 다음 회차 선두로 무손실 자동 이월되며('AiLGNS 전용' 전환 가능), 대기를 원치 않으면 출발 전 언제든 '내 지분'에서 '환불 신청'(0 Gas 서명, 수수료 0%)을 눌러 처리 기간 내 원상 반환받을 수 있습니다. ② 계산기 비교: 2026-12-20 개편된 수익 계산기(https://ailgns.dev/#/calc)는 직접 LP 운용(#/earn + #/turbine, 풀 보상 100% 수취·터빈 3%/재투입 3.5% 공제)을 '추가 자금 없는 자가 복리'와 '1:1 LGNS 매칭 가속'(중간 매수 비용을 손익분기 일수에 반영)으로 구분해 주며, LP 카풀은 단일 토큰만으로 541 배분을 받는 구조이므로 보유 자산 형태에 맞춰 비교하면 됩니다.",
+      "source_url": "https://anubispulse.com/ko/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
       "question": "1만 LGNS LP 카풀 30일 수익 계산, 5% POL 출금 귀속 및 잔액 미표시 5단계 점검",
       "answer": "Anubis 메인넷(Chain ID 6714) 블록 #21,298,498 실시간 데이터 기준(LGNS 약 0.1021 DAI, 442 카풀 추정 연 56.0%), 10,000 LGNS(약 1,021.11 DAI)의 30일 단리 참고 수익은 약 47.00 DAI 상당의 언락된 AiLGNS(약 0.0515 AiLGNS)이며 3일마다 정산되어 별도 터빈 활성화가 필요 없습니다. 30일 후 출금 시 공제되는 5%는 플랫폼 수익이 아니라 공식 POL 금고에 영구 귀속됩니다.",
       "source_url": "https://anubispulse.com/ko/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
@@ -4903,6 +4966,27 @@
       "lang": "hi",
       "question": "क्या LP कारपूल का हर 3 दिन वाला AiLGNS लाभ अपने-आप वॉलेट में आता है, और क्या एक ही वॉलेट AiLGNS और LGNS दोनों में एक साथ कारपूल कर सकता है?",
       "answer": "(1) हर 3 दिन में मिलने वाला इनाम अनलॉक्ड AiLGNS के रूप में होता है (DAI नहीं और टर्बाइन की जरूरत नहीं) और बिना क्लिक किए सीधे नहीं भेजा जाता—यह 'My Shares' में क्लेम बैलेंस में जुड़ता है, जहाँ आप 'Claim' (0-गैस सिग्नेचर, फिर AilgnsBatchTransferV2 0x5de6907df4af1e21fbae8b0031139c73c77227c1 से बैच डिलीवरी) या '0-Gas Reinvest' चुन सकते हैं; (2) हाँ, दोनों चैनल खुले होने पर एक ही वॉलेट सिंगल-साइडेड AiLGNS और LGNS/gLGNS कारपूल में एक साथ हिस्सा ले सकता है ('केवल AiLGNS' चरण में केवल AiLGNS खुला रहता है); (3) लॉन्च से पहले 0% शुल्क पर रिफंड संभव है, लेकिन पूल लॉन्च होने के बाद न्यूनतम 30-दिन लॉक लागू होता है और बीच में नहीं निकाला जा सकता।",
+      "source_url": "https://anubispulse.com/hi/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "LP कारपूल में डिफ़ॉल्ट 3.5% टर्बाइन लागत कहाँ से कटती है? क्या 'My Shares' में दिखने वाले क्लेम योग्य AiLGNS पर निकासी के समय फिर से 541 विभाजन लगता है?",
+      "answer": "कोई दोहरी कटौती नहीं होती। हर 3 दिन में आधिकारिक Gauge कॉन्ट्रैक्ट से मिलने वाले कुल AiLGNS से पहले अग्रिम टर्बाइन और टर्नओवर लागत (डिफ़ॉल्ट 3.5%) काटी जाती है, और फिर शेष शुद्ध लाभ को 541 विभाजन (AiLGNS पक्ष 50% और 0% प्लेटफॉर्म शुल्क, समकक्ष सिंगल-टोकन LGNS/gLGNS पक्ष 40%, प्लेटफॉर्म 10%) तथा पूल-दर-पूल मिलीसेकंड सक्रिय अवधि के अनुसार 'My Shares' में जोड़ा जाता है। इसलिए स्क्रीन पर दिखने वाला क्लेम बैलेंस पहले से आपका अंतिम शुद्ध हिस्सा है; क्लेम (0-गैस सिग्नेचर) पर नॉन-कस्टोडियल कॉन्ट्रैक्ट AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) 100% राशि सीधे आपके वॉलेट में भेजता है। हर भुगतान को https://ailgns.dev/#/scan पर सत्यापित किया जा सकता है।",
+      "source_url": "https://anubispulse.com/hi/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "LP कारपूल में '0-गैस रीइन्वेस्ट' पर क्लिक करने पर फंड पुराने पूल में रहते हैं या ऑटोमैटिक क्रॉस-पूल मैच होते हैं?",
+      "answer": "'0-गैस रीइन्वेस्ट' आपके अनलॉक्ड क्लेम योग्य AiLGNS को वर्तमान खुले कारपूल बैच में एक नई सिंगल-साइडेड AiLGNS प्रविष्टि के रूप में जोड़ता है—आपको मैन्युअल रूप से पूल नहीं चुनना पड़ता। मैचिंग इंजन प्राथमिकता क्रम और लाइव शेष अंतर ('पूर्ण' बनाम 'लगभग X AiLGNS कम') के आधार पर स्वचालित क्रॉस-पूल आवंटन करता है। 2026-12-21 ब्लॉक #22,237,547 पर AiLGNS/gLGNS स्टेक्ड TVL ~$4.88M DAI (ग्रॉस APR 231.2%) और AiLGNS/LGNS स्टेक्ड TVL ~$77.28M DAI (ग्रॉस APR 48.6%) है; प्राथमिकता पूल भरने के बाद अतिरिक्त AiLGNS दूसरे पूल से जुड़ जाता है।",
+      "source_url": "https://anubispulse.com/hi/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "LP कारपूल में कभी-कभी 3-दिन के काउंटडाउन से अधिक इंतजार क्यों होता है, और यील्ड कैलकुलेटर की सेल्फ-कंपाउंडिंग से इसकी तुलना कैसे करें?",
+      "answer": "(1) कतार का कारण: प्रत्येक बैच 3 दिन के तय चक्र (2-दिन जमा काउंटडाउन + 1-दिन एकीकृत प्रोसेसिंग विंडो, फिर 'लॉन्चिंग' जीरो-टैक्स स्टेकिंग) पर चलता है। जब कतारबद्ध LGNS की मात्रा उपलब्ध AiLGNS से अधिक हो जाती है, तो अनमैच्ड LGNS बिना किसी नुकसान के फर्स्ट-इन, फर्स्ट-आउट (FIFO) नियम से अगले चक्र की शुरुआत में चला जाता है (और 'केवल AiLGNS' मोड लागू हो सकता है)। यदि आप इंतजार नहीं करना चाहते, तो लॉन्च से पहले 'My Shares' में 'रिफंड का अनुरोध करें' (0-गैस सिग्नेचर, 0% शुल्क) दबाकर 1-दिन की प्रोसेसिंग विंडो में टोकन वापस ले सकते हैं। (2) कैलकुलेटर तुलना: https://ailgns.dev/#/calc (2026-12-20 को 3-स्टेप मोड में अपडेट) में सेल्फ-मैनेज्ड LP (#/earn + #/turbine) 100% पूल उत्सर्जन रखता है (3% टर्बाइन / 3.5% री-एंट्री लागत के बाद) और 'बिना अतिरिक्त नकद सेल्फ-कंपाउंडिंग' बनाम '1:1 LGNS पेयरिंग बूस्ट' (जो ब्रेक-ईवन दिनों में अतिरिक्त LGNS खरीद लागत शामिल करता है) की तुलना करता है, जबकि कारपूल में केवल एक टोकन से 541 विभाजन मिलता है।",
       "source_url": "https://anubispulse.com/hi/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
