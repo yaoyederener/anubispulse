@@ -940,6 +940,10 @@ A: 지갑에 전송용 DAI 컨트랙트(0x83fd06f0846d9d90b3016bf670efe2e0b11cde
 Q: .ailgns 등록 후 대표 이름 설정이 필수인가요?
 A: 탐색기와 OTC에서 도메인으로 표시되려면 대표 이름 설정 트랜잭션을 완료해야 합니다.
 
+## [Interactive Tool] 에이전트 로그 연구 업로드 유출 위험 계산기
+URL: https://anubispulse.com/ko/lab/agent-log-research-leak-calc/
+Summary: 오픈소스 연구를 위해 에이전트 로그를 업로드하면 API 키와 지갑 주소가 유출될 수 있습니다. 일일 로그량, 민감 정보 비율, 지갑 잔액, 마스킹 적용률을 입력해 일일 노출 자금과 유출 위험을 추정하세요.
+
 ## [Interactive Tool] AI 암호화폐 해킹 위험 계산기
 URL: https://anubispulse.com/ko/lab/ai-crypto-hack-risk/
 Summary: 포트폴리오 가치와 보안 관행을 기반으로 AI 기반 암호화폐 해킹으로 인한 잠재적 손실을 추정합니다. 지능형 위협으로부터 안전을 유지하세요.

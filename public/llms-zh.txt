@@ -952,6 +952,10 @@ A: 官方桥直连页面本身不收平台额外手续费，仅需支付对应�
 Q: .ailgns 域名注册后还需要做什么才生效？
 A: 在 https://ailgns.dev/#/names 完成「设为主名字」链上确认后，全站账本与交互页才会把你的 0x 地址解析为可读域名。
 
+## [Interactive Tool] Agent 日志研究上传泄露风险计算器
+URL: https://anubispulse.com/zh/lab/agent-log-research-leak-calc/
+Summary: 上传 Agent 日志加速开源研究时，密钥与钱包地址可能随日志外泄。输入日志量、敏感比例、钱包余额与脱敏覆盖率，立即估算每日暴露资金与泄露风险等级。
+
 ## [Interactive Tool] AI加密黑客风险计算器
 URL: https://anubispulse.com/zh/lab/ai-crypto-hack-risk/
 Summary: 基于您的加密货币投资组合和安全习惯，估算AI驱动黑客攻击的潜在损失风险。提高安全意识，保护数字资产。

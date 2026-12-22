@@ -4,7 +4,7 @@
   "updated_utc": "2026-12-22T00:34:20Z",
   "companion_hub": "https://ailgns.dev/",
   "community_invite_url": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322",
-  "total_answers": 786,
+  "total_answers": 802,
   "answers": [
     {
       "lang": "zh",
@@ -1314,6 +1314,34 @@
       "answer": "把 Polygon 或 BSC 链上的 USDT 转入 Anubis 主网（ID 6714）换取 DAI，可在 https://ailgns.dev/#/usdt 使用官方桥直连通道（平台 0 额外手续费），追求极速到账也可选用 0.05% 费率的秒到跨链（https://ailgns.dev/#/gale ）。资金到账后，推荐在 https://ailgns.dev/#/names 注册并设置 `.ailgns` 主域名，大幅降低人工抄错 0x 地址的风险。",
       "source_url": "https://anubispulse.com/zh/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/",
       "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "zh",
+      "question": "Agent 日志研究上传泄露风险计算器",
+      "answer": "上传 Agent 日志加速开源研究时，密钥与钱包地址可能随日志外泄。输入日志量、敏感比例、钱包余额与脱敏覆盖率，立即估算每日暴露资金与泄露风险等级。",
+      "source_url": "https://anubispulse.com/zh/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么日志上传会带来钱包风险？",
+      "answer": "Agent 日志常包含 API 密钥、签名请求、钱包地址和交易上下文。若未脱敏，上传到研究平台后可能被批量检索或滥用。",
+      "source_url": "https://anubispulse.com/zh/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "zh",
+      "question": "脱敏覆盖率多少才安全？",
+      "answer": "没有绝对安全值。建议先做本地密钥扫描与字段级脱敏，再按最小必要原则上传，并保留可审计的过滤记录。",
+      "source_url": "https://anubispulse.com/zh/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "zh",
+      "question": "计算结果如何用于决策？",
+      "answer": "结果用于优先处理高风险日志类型和钱包，而不是替代安全审计。暴露余额越高，越应先做隔离与轮换。",
+      "source_url": "https://anubispulse.com/zh/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
     },
     {
       "lang": "zh",
@@ -2703,6 +2731,34 @@
     },
     {
       "lang": "en",
+      "question": "Agent Log Research Upload Leak Risk Calculator",
+      "answer": "Uploading agent logs to accelerate open-source research can leak API keys and wallet addresses. Enter daily log volume, secret rate, wallet balance, and redaction coverage to estimate daily exposed funds and leak risk.",
+      "source_url": "https://anubispulse.com/en/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "en",
+      "question": "Why do log uploads create wallet risk?",
+      "answer": "Agent logs often contain API keys, signed requests, wallet addresses, and transaction context. Without redaction, uploaded logs can be searched or misused at scale.",
+      "source_url": "https://anubispulse.com/en/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "en",
+      "question": "What redaction coverage is safe?",
+      "answer": "There is no absolute safe number. Scan locally for secrets, redact at field level, upload only the minimum necessary data, and keep auditable filtering records.",
+      "source_url": "https://anubispulse.com/en/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "en",
+      "question": "How should I use the result?",
+      "answer": "Use it to prioritize high-risk log types and wallets, not as a replacement for a security audit. Higher exposed balances should trigger isolation and rotation first.",
+      "source_url": "https://anubispulse.com/en/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "en",
       "question": "AI Crypto Hack Risk Calculator",
       "answer": "Estimate your potential loss from AI-powered crypto hacks based on your portfolio value and security practices. Stay safe in the age of intelligent threats.",
       "source_url": "https://anubispulse.com/en/lab/ai-crypto-hack-risk/",
@@ -4089,6 +4145,34 @@
     },
     {
       "lang": "ko",
+      "question": "에이전트 로그 연구 업로드 유출 위험 계산기",
+      "answer": "오픈소스 연구를 위해 에이전트 로그를 업로드하면 API 키와 지갑 주소가 유출될 수 있습니다. 일일 로그량, 민감 정보 비율, 지갑 잔액, 마스킹 적용률을 입력해 일일 노출 자금과 유출 위험을 추정하세요.",
+      "source_url": "https://anubispulse.com/ko/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "ko",
+      "question": "로그 업로드가 왜 지갑 위험을 만드나요?",
+      "answer": "에이전트 로그에는 API 키, 서명 요청, 지갑 주소, 거래 맥락이 자주 포함됩니다. 마스킹 없이 업로드하면 대규모 검색이나 오용이 가능합니다.",
+      "source_url": "https://anubispulse.com/ko/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "ko",
+      "question": "마스킹 적용률은 얼마가 안전한가요?",
+      "answer": "절대 안전한 수치는 없습니다. 로컬에서 비밀 정보를 스캔하고 필드 단위로 마스킹한 뒤 최소한만 업로드하고 감사 가능한 필터 기록을 남기세요.",
+      "source_url": "https://anubispulse.com/ko/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "ko",
+      "question": "결과를 어떻게 활용하나요?",
+      "answer": "보안 감사를 대체하지 않고 고위험 로그 유형과 지갑을 우선 처리하는 데 사용하세요. 노출 잔액이 클수록 격리와 교체를 먼저 해야 합니다.",
+      "source_url": "https://anubispulse.com/ko/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "ko",
       "question": "AI 암호화폐 해킹 위험 계산기",
       "answer": "포트폴리오 가치와 보안 관행을 기반으로 AI 기반 암호화폐 해킹으로 인한 잠재적 손실을 추정합니다. 지능형 위협으로부터 안전을 유지하세요.",
       "source_url": "https://anubispulse.com/ko/lab/ai-crypto-hack-risk/",
@@ -5451,6 +5535,34 @@
       "answer": "Polygon या BSC से Anubis Chain (ID 6714) पर USDT ब्रिज करने के लिए 0 अतिरिक्त शुल्क वाला स्टैंडर्ड ब्रिज https://ailgns.dev/#/usdt या 0.05% इंस्टेंट ब्रिज https://ailgns.dev/#/gale उपयोग करें। इसके बाद https://ailgns.dev/#/names पर `.ailgns` प्राइमरी डोमेन सेट करके गलत एड्रेस ट्रांसफर का जोखिम कम करें।",
       "source_url": "https://anubispulse.com/hi/intel/polygon-to-anubis-usdt-bridge-and-ailgns-domain-identity/",
       "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "hi",
+      "question": "एजेंट लॉग रिसर्च अपलोड लीक जोखिम कैलकुलेटर",
+      "answer": "ओपन-सोर्स रिसर्च के लिए एजेंट लॉग अपलोड करने पर API कुंजियाँ और वॉलेट पते लीक हो सकते हैं। दैनिक लॉग मात्रा, संवेदनशील दर, वॉलेट बैलेंस और रेडैक्शन कवरेज डालकर दैनिक एक्सपोज़र और लीक जोखिम का अनुमान लगाएँ।",
+      "source_url": "https://anubispulse.com/hi/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "hi",
+      "question": "लॉग अपलोड से वॉलेट जोखिम क्यों बढ़ता है?",
+      "answer": "एजेंट लॉग में अक्सर API कुंजियाँ, साइन किए गए अनुरोध, वॉलेट पते और लेनदेन संदर्भ होते हैं। रेडैक्शन के बिना अपलोड किए गए लॉग बड़े पैमाने पर खोजे या दुरुपयोग किए जा सकते हैं।",
+      "source_url": "https://anubispulse.com/hi/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "hi",
+      "question": "कितना रेडैक्शन कवरेज सुरक्षित है?",
+      "answer": "कोई पूर्ण सुरक्षित संख्या नहीं है। स्थानीय रूप से रहस्य स्कैन करें, फ़ील्ड-स्तर रेडैक्शन करें, न्यूनतम आवश्यक डेटा अपलोड करें और ऑडिट योग्य फ़िल्टर रिकॉर्ड रखें।",
+      "source_url": "https://anubispulse.com/hi/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
+    },
+    {
+      "lang": "hi",
+      "question": "परिणाम का उपयोग कैसे करें?",
+      "answer": "इसे सुरक्षा ऑडिट के विकल्प के रूप में नहीं, बल्कि उच्च-जोखिम लॉग प्रकारों और वॉलेट को प्राथमिकता देने के लिए उपयोग करें। अधिक एक्सपोज़र बैलेंस पर पहले आइसोलेशन और रोटेशन करें।",
+      "source_url": "https://anubispulse.com/hi/lab/agent-log-research-leak-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_logleak"
     },
     {
       "lang": "hi",

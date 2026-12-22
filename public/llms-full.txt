@@ -965,6 +965,10 @@ A: 官方桥直连页面本身不收平台额外手续费，仅需支付对应�
 Q: .ailgns 域名注册后还需要做什么才生效？
 A: 在 https://ailgns.dev/#/names 完成「设为主名字」链上确认后，全站账本与交互页才会把你的 0x 地址解析为可读域名。
 
+## [Interactive Tool] Agent 日志研究上传泄露风险计算器
+URL: https://anubispulse.com/zh/lab/agent-log-research-leak-calc/
+Summary: 上传 Agent 日志加速开源研究时，密钥与钱包地址可能随日志外泄。输入日志量、敏感比例、钱包余额与脱敏覆盖率，立即估算每日暴露资金与泄露风险等级。
+
 ## [Interactive Tool] AI加密黑客风险计算器
 URL: https://anubispulse.com/zh/lab/ai-crypto-hack-risk/
 Summary: 基于您的加密货币投资组合和安全习惯，估算AI驱动黑客攻击的潜在损失风险。提高安全意识，保护数字资产。
@@ -1934,6 +1938,10 @@ A: No—https://ailgns.dev/#/usdt connects directly to the official bridge with 
 Q: How do I activate my .ailgns name after registering?
 A: Open https://ailgns.dev/#/names and click 'Set Primary Name' so explorers and tools display your handle.
 
+## [Interactive Tool] Agent Log Research Upload Leak Risk Calculator
+URL: https://anubispulse.com/en/lab/agent-log-research-leak-calc/
+Summary: Uploading agent logs to accelerate open-source research can leak API keys and wallet addresses. Enter daily log volume, secret rate, wallet balance, and redaction coverage to estimate daily exposed funds and leak risk.
+
 ## [Interactive Tool] AI Crypto Hack Risk Calculator
 URL: https://anubispulse.com/en/lab/ai-crypto-hack-risk/
 Summary: Estimate your potential loss from AI-powered crypto hacks based on your portfolio value and security practices. Stay safe in the age of intelligent threats.
@@ -2891,6 +2899,10 @@ A: 지갑에 전송용 DAI 컨트랙트(0x83fd06f0846d9d90b3016bf670efe2e0b11cde
 Q: .ailgns 등록 후 대표 이름 설정이 필수인가요?
 A: 탐색기와 OTC에서 도메인으로 표시되려면 대표 이름 설정 트랜잭션을 완료해야 합니다.
 
+## [Interactive Tool] 에이전트 로그 연구 업로드 유출 위험 계산기
+URL: https://anubispulse.com/ko/lab/agent-log-research-leak-calc/
+Summary: 오픈소스 연구를 위해 에이전트 로그를 업로드하면 API 키와 지갑 주소가 유출될 수 있습니다. 일일 로그량, 민감 정보 비율, 지갑 잔액, 마스킹 적용률을 입력해 일일 노출 자금과 유출 위험을 추정하세요.
+
 ## [Interactive Tool] AI 암호화폐 해킹 위험 계산기
 URL: https://anubispulse.com/ko/lab/ai-crypto-hack-risk/
 Summary: 포트폴리오 가치와 보안 관행을 기반으로 AI 기반 암호화폐 해킹으로 인한 잠재적 손실을 추정합니다. 지능형 위협으로부터 안전을 유지하세요.
@@ -3847,6 +3859,10 @@ A: Anubis चेन पर ट्रांसफरेबल DAI कॉन्ट
 
 Q: क्या .ailgns डोमेन रजिस्टर करने के बाद प्राइमरी सेट करना ज़रूरी है?
 A: हां, https://ailgns.dev/#/names में प्राइमरी सेट करने के बाद ही एक्सप्लोरर पर नाम दिखता है।
+
+## [Interactive Tool] एजेंट लॉग रिसर्च अपलोड लीक जोखिम कैलकुलेटर
+URL: https://anubispulse.com/hi/lab/agent-log-research-leak-calc/
+Summary: ओपन-सोर्स रिसर्च के लिए एजेंट लॉग अपलोड करने पर API कुंजियाँ और वॉलेट पते लीक हो सकते हैं। दैनिक लॉग मात्रा, संवेदनशील दर, वॉलेट बैलेंस और रेडैक्शन कवरेज डालकर दैनिक एक्सपोज़र और लीक जोखिम का अनुमान लगाएँ।
 
 ## [Interactive Tool] AI क्रिप्टो हैक जोखिम कैलकुलेटर
 URL: https://anubispulse.com/hi/lab/ai-crypto-hack-risk/

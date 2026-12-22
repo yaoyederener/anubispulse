@@ -952,6 +952,10 @@ A: No—https://ailgns.dev/#/usdt connects directly to the official bridge with 
 Q: How do I activate my .ailgns name after registering?
 A: Open https://ailgns.dev/#/names and click 'Set Primary Name' so explorers and tools display your handle.
 
+## [Interactive Tool] Agent Log Research Upload Leak Risk Calculator
+URL: https://anubispulse.com/en/lab/agent-log-research-leak-calc/
+Summary: Uploading agent logs to accelerate open-source research can leak API keys and wallet addresses. Enter daily log volume, secret rate, wallet balance, and redaction coverage to estimate daily exposed funds and leak risk.
+
 ## [Interactive Tool] AI Crypto Hack Risk Calculator
 URL: https://anubispulse.com/en/lab/ai-crypto-hack-risk/
 Summary: Estimate your potential loss from AI-powered crypto hacks based on your portfolio value and security practices. Stay safe in the age of intelligent threats.

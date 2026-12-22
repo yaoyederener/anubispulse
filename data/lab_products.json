@@ -1,8 +1,173 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-18T03:01:58Z",
+  "updated_utc": "2026-12-22T03:02:40Z",
   "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
   "products": [
+    {
+      "slug": "agent-log-research-leak-calc",
+      "kind": "custom_calc",
+      "category": "ai-crypto",
+      "date": "2026-12-22",
+      "council_sponsors": [
+        "Grok 4.7",
+        "DeepSeek V4 Pro",
+        "Meta Muse Spark 1.3"
+      ],
+      "from_tag": "ap_logleak",
+      "cta_url": "https://ailgns.dev/?from=ap_logleak",
+      "pro_dai": 1,
+      "output_multiplier": 0.45,
+      "inputs": [
+        {
+          "id": "log_volume",
+          "label": {
+            "zh": "每日上传的 Agent 日志量（条）",
+            "en": "Daily agent logs uploaded",
+            "ko": "매일 업로드되는 에이전트 로그 수",
+            "hi": "प्रतिदिन अपलोड किए गए एजेंट लॉग"
+          },
+          "min": 100,
+          "max": 50000,
+          "step": 100,
+          "default": 5000,
+          "unit": "logs"
+        },
+        {
+          "id": "secret_rate",
+          "label": {
+            "zh": "日志中含密钥/钱包地址的比例",
+            "en": "Share of logs containing secrets or wallet addresses",
+            "ko": "비밀 정보 또는 지갑 주소가 포함된 로그 비율",
+            "hi": "रहस्य या वॉलेट पते वाले लॉग का हिस्सा"
+          },
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20,
+          "unit": "%"
+        },
+        {
+          "id": "wallet_value",
+          "label": {
+            "zh": "暴露钱包的平均余额",
+            "en": "Average balance of exposed wallets",
+            "ko": "노출된 지갑의 평균 잔액",
+            "hi": "उजागर वॉलेट का औसत बैलेंस"
+          },
+          "min": 0,
+          "max": 100000,
+          "step": 100,
+          "default": 5000,
+          "unit": "USD"
+        },
+        {
+          "id": "redaction",
+          "label": {
+            "zh": "脱敏/过滤覆盖率",
+            "en": "Redaction and filtering coverage",
+            "ko": "마스킹 및 필터링 적용률",
+            "hi": "रेडैक्शन और फ़िल्टरिंग कवरेज"
+          },
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 60,
+          "unit": "%"
+        }
+      ],
+      "keywords": [
+        "Agent日志泄露风险计算器",
+        "agent log leak risk calculator",
+        "에이전트 로그 유출 위험 계산기",
+        "एजेंट लॉग लीक जोखिम कैलकुलेटर"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Agent 日志研究上传泄露风险计算器",
+          "shortName": "日志泄露风险",
+          "summary": "上传 Agent 日志加速开源研究时，密钥与钱包地址可能随日志外泄。输入日志量、敏感比例、钱包余额与脱敏覆盖率，立即估算每日暴露资金与泄露风险等级。",
+          "ctaLabel": "获取脱敏审计清单",
+          "ctaNote": "基于公开研究场景的通用建议，不构成投资或法律意见。",
+          "faq": [
+            [
+              "为什么日志上传会带来钱包风险？",
+              "Agent 日志常包含 API 密钥、签名请求、钱包地址和交易上下文。若未脱敏，上传到研究平台后可能被批量检索或滥用。"
+            ],
+            [
+              "脱敏覆盖率多少才安全？",
+              "没有绝对安全值。建议先做本地密钥扫描与字段级脱敏，再按最小必要原则上传，并保留可审计的过滤记录。"
+            ],
+            [
+              "计算结果如何用于决策？",
+              "结果用于优先处理高风险日志类型和钱包，而不是替代安全审计。暴露余额越高，越应先做隔离与轮换。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Agent Log Research Upload Leak Risk Calculator",
+          "shortName": "Log Leak Risk",
+          "summary": "Uploading agent logs to accelerate open-source research can leak API keys and wallet addresses. Enter daily log volume, secret rate, wallet balance, and redaction coverage to estimate daily exposed funds and leak risk.",
+          "ctaLabel": "Get the redaction checklist",
+          "ctaNote": "General guidance for public research scenarios, not investment or legal advice.",
+          "faq": [
+            [
+              "Why do log uploads create wallet risk?",
+              "Agent logs often contain API keys, signed requests, wallet addresses, and transaction context. Without redaction, uploaded logs can be searched or misused at scale."
+            ],
+            [
+              "What redaction coverage is safe?",
+              "There is no absolute safe number. Scan locally for secrets, redact at field level, upload only the minimum necessary data, and keep auditable filtering records."
+            ],
+            [
+              "How should I use the result?",
+              "Use it to prioritize high-risk log types and wallets, not as a replacement for a security audit. Higher exposed balances should trigger isolation and rotation first."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "에이전트 로그 연구 업로드 유출 위험 계산기",
+          "shortName": "로그 유출 위험",
+          "summary": "오픈소스 연구를 위해 에이전트 로그를 업로드하면 API 키와 지갑 주소가 유출될 수 있습니다. 일일 로그량, 민감 정보 비율, 지갑 잔액, 마스킹 적용률을 입력해 일일 노출 자금과 유출 위험을 추정하세요.",
+          "ctaLabel": "마스킹 점검표 받기",
+          "ctaNote": "공개 연구 시나리오를 위한 일반 안내이며 투자 또는 법률 조언이 아닙니다.",
+          "faq": [
+            [
+              "로그 업로드가 왜 지갑 위험을 만드나요?",
+              "에이전트 로그에는 API 키, 서명 요청, 지갑 주소, 거래 맥락이 자주 포함됩니다. 마스킹 없이 업로드하면 대규모 검색이나 오용이 가능합니다."
+            ],
+            [
+              "마스킹 적용률은 얼마가 안전한가요?",
+              "절대 안전한 수치는 없습니다. 로컬에서 비밀 정보를 스캔하고 필드 단위로 마스킹한 뒤 최소한만 업로드하고 감사 가능한 필터 기록을 남기세요."
+            ],
+            [
+              "결과를 어떻게 활용하나요?",
+              "보안 감사를 대체하지 않고 고위험 로그 유형과 지갑을 우선 처리하는 데 사용하세요. 노출 잔액이 클수록 격리와 교체를 먼저 해야 합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "एजेंट लॉग रिसर्च अपलोड लीक जोखिम कैलकुलेटर",
+          "shortName": "लॉग लीक जोखिम",
+          "summary": "ओपन-सोर्स रिसर्च के लिए एजेंट लॉग अपलोड करने पर API कुंजियाँ और वॉलेट पते लीक हो सकते हैं। दैनिक लॉग मात्रा, संवेदनशील दर, वॉलेट बैलेंस और रेडैक्शन कवरेज डालकर दैनिक एक्सपोज़र और लीक जोखिम का अनुमान लगाएँ।",
+          "ctaLabel": "रेडैक्शन चेकलिस्ट पाएँ",
+          "ctaNote": "सार्वजनिक रिसर्च परिदृश्यों के लिए सामान्य मार्गदर्शन, निवेश या कानूनी सलाह नहीं।",
+          "faq": [
+            [
+              "लॉग अपलोड से वॉलेट जोखिम क्यों बढ़ता है?",
+              "एजेंट लॉग में अक्सर API कुंजियाँ, साइन किए गए अनुरोध, वॉलेट पते और लेनदेन संदर्भ होते हैं। रेडैक्शन के बिना अपलोड किए गए लॉग बड़े पैमाने पर खोजे या दुरुपयोग किए जा सकते हैं।"
+            ],
+            [
+              "कितना रेडैक्शन कवरेज सुरक्षित है?",
+              "कोई पूर्ण सुरक्षित संख्या नहीं है। स्थानीय रूप से रहस्य स्कैन करें, फ़ील्ड-स्तर रेडैक्शन करें, न्यूनतम आवश्यक डेटा अपलोड करें और ऑडिट योग्य फ़िल्टर रिकॉर्ड रखें।"
+            ],
+            [
+              "परिणाम का उपयोग कैसे करें?",
+              "इसे सुरक्षा ऑडिट के विकल्प के रूप में नहीं, बल्कि उच्च-जोखिम लॉग प्रकारों और वॉलेट को प्राथमिकता देने के लिए उपयोग करें। अधिक एक्सपोज़र बैलेंस पर पहले आइसोलेशन और रोटेशन करें।"
+            ]
+          ]
+        }
+      }
+    },
     {
       "slug": "ai-crypto-hack-risk",
       "kind": "custom_calc",
