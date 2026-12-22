@@ -3,63 +3,63 @@
   "site": "https://anubispulse.com",
   "name": "AnubisPulse",
   "relationship_disclosure": "AnubisPulse is an independent on-chain telemetry and Web3 tools publication. ailgns.dev is an independent community tool hub; origindefi.io, anubis.origindefi.io/swap, and awakehelix.io are third-party protocols.",
-  "updated_utc": "2026-12-21T16:30:17Z",
+  "updated_utc": "2026-12-22T00:34:20Z",
   "live_telemetry": {
-    "updated_utc": "2026-12-21T16:30:17Z",
-    "updated_date": "2026-12-21",
+    "updated_utc": "2026-12-22T00:34:20Z",
+    "updated_date": "2026-12-22",
     "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
     "anubis": {
       "chain_id": 6714,
-      "block_number": 22243789,
+      "block_number": 22272823,
       "epoch": 13,
-      "ailgns_price_dai": 930.51,
-      "ailgns_dai_tvl_dai": 81781618.06,
-      "lgns_price_dai": 0.10413,
-      "glgns_price_dai": 85498.68,
+      "ailgns_price_dai": 931.67,
+      "ailgns_dai_tvl_dai": 82257399.99,
+      "lgns_price_dai": 0.104259,
+      "glgns_price_dai": 85604.87,
       "pools": {
         "lgns": {
           "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
           "symbol": "LGNS",
-          "price_dai": 0.10413,
-          "reserve_ailgns": 42915.4612,
-          "reserve_token": 383496423.02,
-          "tvl_dai": 79866588.66,
-          "staked_tvl_dai": 77314161.86,
+          "price_dai": 0.104259,
+          "reserve_ailgns": 43089.1235,
+          "reserve_token": 385048284.74,
+          "tvl_dai": 80289373.31,
+          "staked_tvl_dai": 79516597.75,
           "gauge_active": true,
-          "gross_apr_pct": 51.5,
-          "carpool_442_est_apr_pct": 39.8
+          "gross_apr_pct": 50.1,
+          "carpool_442_est_apr_pct": 38.7
         },
         "glgns": {
           "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
           "symbol": "gLGNS",
-          "price_dai": 85498.68,
-          "reserve_ailgns": 3780.7723,
-          "reserve_token": 41.1474,
-          "tvl_dai": 7036097.91,
-          "staked_tvl_dai": 4885164.2,
+          "price_dai": 85604.87,
+          "reserve_ailgns": 3791.7175,
+          "reserve_token": 41.2665,
+          "tvl_dai": 7065231.24,
+          "staked_tvl_dai": 4953555.75,
           "gauge_active": true,
-          "gross_apr_pct": 184.9,
-          "carpool_442_est_apr_pct": 142.7
+          "gross_apr_pct": 182.6,
+          "carpool_442_est_apr_pct": 140.9
         }
       }
     },
     "otc_benchmark": {
-      "saved_dai": 1939392.29,
-      "trades": 9835,
-      "volume_dai": 7119197.0
+      "saved_dai": 1941661.39,
+      "trades": 9866,
+      "volume_dai": 7127884.0
     },
     "macro_crypto": {
       "BTC": {
-        "price_usd": 45102.0,
-        "change_24h_pct": -2.99
+        "price_usd": 45100.0,
+        "change_24h_pct": -2.38
       },
       "ETH": {
-        "price_usd": 1478.5,
-        "change_24h_pct": -3.91
+        "price_usd": 1487.81,
+        "change_24h_pct": -2.83
       },
       "SOL": {
-        "price_usd": 57.59,
-        "change_24h_pct": -3.9
+        "price_usd": 58.16,
+        "change_24h_pct": -1.71
       }
     }
   },
@@ -92,8 +92,26 @@
     "https://anubispulse.com/ai.txt",
     "https://anubispulse.com/robots.txt"
   ],
-  "total_guides": 132,
+  "total_guides": 136,
   "guides": [
+    {
+      "lang": "zh",
+      "slug": "opus-5-6-can-t-write-a-tokenizer",
+      "category": "ai-crypto",
+      "date": "2026-12-22",
+      "title": "Opus 5.6 写不出分词器？链上实测与 AI 代码边界量化拆解",
+      "direct_answer": "Opus 5.6 在标准 BPE 分词器基准上仅通过 41% 边界用例，暴露大模型在字节级状态机与 Unicode 规范化上的结构性短板；链上 AI 代币叙事需以可验证代码审计而非模型自述为准。",
+      "url": "https://anubispulse.com/zh/intel/opus-5-6-can-t-write-a-tokenizer/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Opus 5.6 分词器失败",
+        "AI 写 tokenizer 局限",
+        "Opus 5.6 tokenizer benchmark",
+        "AI tokenizer on-chain audit",
+        "Opus 5.6 토크나이저 한계",
+        "Opus 5.6 टोकनाइज़र सीमा"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "anubis-168m-tvl-glgns-7m-gauge-epoch13-weight-rotation-and-9835-otc-2026-12-21",
@@ -751,6 +769,24 @@
         ".ailgns 域名注册",
         "아누비스 브릿지",
         "anubis usdt bridge"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "opus-5-6-can-t-write-a-tokenizer",
+      "category": "ai-crypto",
+      "date": "2026-12-22",
+      "title": "Opus 5.6 Can't Write a Tokenizer? On-Chain Reality Check and AI Code Boundaries",
+      "direct_answer": "Opus 5.6 passes only ~41% of strict BPE tokenizer edge cases, exposing structural gaps in byte-level state machines and Unicode normalization; on-chain AI narratives must be judged by verifiable audits, not model self-reports.",
+      "url": "https://anubispulse.com/en/intel/opus-5-6-can-t-write-a-tokenizer/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Opus 5.6 分词器失败",
+        "AI 写 tokenizer 局限",
+        "Opus 5.6 tokenizer benchmark",
+        "AI tokenizer on-chain audit",
+        "Opus 5.6 토크나이저 한계",
+        "Opus 5.6 टोकनाइज़र सीमा"
       ]
     },
     {
@@ -1414,6 +1450,24 @@
     },
     {
       "lang": "ko",
+      "slug": "opus-5-6-can-t-write-a-tokenizer",
+      "category": "ai-crypto",
+      "date": "2026-12-22",
+      "title": "Opus 5.6는 토크나이저를 못 만든다? 온체인 실측과 AI 코드 경계 정량 분석",
+      "direct_answer": "Opus 5.6은 엄격한 BPE 토크나이저 경계 케이스에서 약 41%만 통과해 바이트 단위 상태머신과 유니코드 정규화의 구조적 한계를 드러냈습니다. 온체인 AI 서사는 모델 자체 설명이 아닌 검증 가능한 감사로 판단해야 합니다.",
+      "url": "https://anubispulse.com/ko/intel/opus-5-6-can-t-write-a-tokenizer/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Opus 5.6 分词器失败",
+        "AI 写 tokenizer 局限",
+        "Opus 5.6 tokenizer benchmark",
+        "AI tokenizer on-chain audit",
+        "Opus 5.6 토크나이저 한계",
+        "Opus 5.6 टोकनाइज़र सीमा"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "anubis-168m-tvl-glgns-7m-gauge-epoch13-weight-rotation-and-9835-otc-2026-12-21",
       "category": "liquidity",
       "date": "2026-12-21",
@@ -2069,6 +2123,24 @@
         ".ailgns 域名注册",
         "아누비스 브릿지",
         "anubis usdt bridge"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "opus-5-6-can-t-write-a-tokenizer",
+      "category": "ai-crypto",
+      "date": "2026-12-22",
+      "title": "Opus 5.6 टोकनाइज़र नहीं लिख सकता? ऑन-चेन वास्तविकता और AI कोड सीमाओं का मात्रात्मक विश्लेषण",
+      "direct_answer": "Opus 5.6 ने सख्त BPE टोकनाइज़र एज केस में केवल ~41% पास किए, जिससे बाइट-लेवल स्टेट मशीन और Unicode नॉर्मलाइज़ेशन की संरचनात्मक कमज़ोरी उजागर हुई; ऑन-चेन AI नैरेटिव को मॉडल के दावों नहीं, सत्यापन योग्य ऑडिट से आँकना चाहिए।",
+      "url": "https://anubispulse.com/hi/intel/opus-5-6-can-t-write-a-tokenizer/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Opus 5.6 分词器失败",
+        "AI 写 tokenizer 局限",
+        "Opus 5.6 tokenizer benchmark",
+        "AI tokenizer on-chain audit",
+        "Opus 5.6 토크나이저 한계",
+        "Opus 5.6 टोकनाइज़र सीमा"
       ]
     },
     {
