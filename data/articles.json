@@ -4492,7 +4492,7 @@
     },
     {
       "slug": "lgns-lp-carpool-yield-withdrawal-troubleshooting",
-      "date": "2026-12-10",
+      "date": "2026-12-22",
       "category": "liquidity",
       "target_ailgns_url": "https://ailgns.dev/#/lpmatch",
       "keywords": [
@@ -4587,6 +4587,14 @@
             [
               "为什么 LP 拼车页面倒计时和实际等车天数有时不一致（如 LGNS 等了超过 3 天）？在「收益计算器」里怎么对比拼车与自己复投？",
               "① 等车原因：每期拼车固定为 3 天（2 天拼车倒计时 + 1 天 24 小时统一处理期），随后进入「🚀 发车中」0 税上池起息。当 LGNS 对手队列远超当前 AiLGNS 配对量时，未配满的多余 LGNS 会按先到先得（FIFO）自动顺延到下一期队首（0 损耗、无需重转，期间 LGNS 通道也可能切换为「专收 AiLGNS」）；若不想继续排队，发车前随时可在「📋 我的份额」点「↩️ 申请退回 LGNS」（0 Gas 签名、0% 手续费）并在 1 天处理期内原路退回。② 计算器对比：2026-12-20 升级的「收益计算器」（https://ailgns.dev/#/calc）极简 3 步模式把自持双币 LP 拆为「零追加自复投」（仅用产出自循环，无外部新增成本）与「1:1 配对 LGNS 加速」（仓位放大更快但回本天数已诚实计入中途配对 LGNS 成本），均独享 100% 池子排放并扣 3% 涡轮激活费/3.5% 复投费；而「🤝 LP 拼车」无需自买另一半代币、平台垫付涡轮并按 541 分账，二者可结合手头单币与资金规划直接对照测算。"
+            ],
+            [
+              "按 2026-12-22 区块 #22,323,916 实时数据，拼车 1,000 LGNS 或 4 个 AiLGNS 一个月预计分多少？",
+              "按区块 #22,323,916 实盘（AiLGNS = 931.89 DAI、LGNS = 0.104284 DAI）及 541 分账计算：① 1,000 LGNS（约 104.28 DAI，LGNS 端净 APR 38.75%）30 天单利净产约 3.32 DAI（约 0.00356 AiLGNS）；② 4 AiLGNS（约 3,727.56 DAI，AiLGNS 端享 50% 零抽成）若匹配进 LGNS 池（净 APR 48.44%）30 天约 148.41 DAI（约 0.1593 AiLGNS），若优先匹配进 gLGNS 池（净 APR 176.40%）30 天约 540.42 DAI（约 0.5799 AiLGNS），随双池缺口与链上排放动态变化。"
+            ],
+            [
+              "为什么在「我的份额」撤回 10,000 LGNS 后钱包里还没看到？提示网络繁忙 503 怎么办？",
+              "点击「申请退回」并完成 0 Gas 签名后，您的份额会立即退出发车排队池，但实际退币会在当期 1 天处理期内通过零托管防重合约 AilgnsBatchTransferV2 经双向链上对账后统一原路打回，处理期间钱包尚未显示属正常排队，可在 https://ailgns.dev/#/scan 核验进展；若遇 503 繁忙提示说明节点正在限流缓冲，等待数秒刷新或在 ☰ 更多 → 备用节点切换至 https://rpc.ailgns.dev 即可。"
             ]
           ]
         },
@@ -4671,6 +4679,14 @@
             [
               "Why can an LP Carpool LGNS deposit wait longer than the 3-day countdown, and how does Carpool compare with the Yield Calculator's self-compounding modes?",
               "(1) Queue timing: Each carpool batch runs on a fixed 3-day cycle (2-day deposit countdown + 1-day unified processing window before 'Launching' zero-tax staking). When queued LGNS supply exceeds available AiLGNS counterpart liquidity, unmatched long-side LGNS rolls over automatically first-in, first-out (FIFO) to the front of the next cycle with zero loss (and new LGNS deposits may pause under 'AiLGNS-Only' mode). If you prefer not to wait, tap 'Request Refund' in 'My Shares' anytime before launch (0-gas signature, 0% fee) for a refund during the 1-day processing window. (2) Calculator comparison: At https://ailgns.dev/#/calc (upgraded 2026-12-20 to 3-step mode), self-managed LP via Liquidity Helper (#/earn) + Turbine Helper (#/turbine) keeps 100% of pool emissions (after 3% turbine / 3.5% re-entry fees) and compares 'Zero-Addition Self-Compounding' against '1:1 LGNS Pairing Boost' (which factors extra LGNS purchase cost into break-even days), whereas LP Carpool requires only one token with zero swap tax and settles via the 541 split."
+            ],
+            [
+              "At Dec 22, 2026 block #22,323,916 rates, how much does 1,000 LGNS or 4 AiLGNS earn in 30 days via LP Carpool?",
+              "Using block #22,323,916 telemetry (AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI) and 541 split: (1) 1,000 LGNS (~104.28 DAI, 38.75% net APR) yields ~3.32 DAI (~0.00356 AiLGNS) over 30 days; (2) 4 AiLGNS (~3,727.56 DAI, 0% platform cut on the 50% AiLGNS side) yields ~148.41 DAI (~0.1593 AiLGNS) in the LGNS pool (48.44% net APR) or ~540.42 DAI (~0.5799 AiLGNS) in the gLGNS pool (176.40% net APR), depending on live allocation gaps."
+            ],
+            [
+              "I cancelled 10,000 LGNS under 'My Shares'—why is it not in my wallet yet, and what does 503 mean?",
+              "Signing a 0-gas pre-launch refund removes your deposit from the launch queue immediately, while the actual on-chain transfer executes during the 1-day reconciliation window via AilgnsBatchTransferV2 after two-way ledger checks. Pending display before payout is normal and trackable on https://ailgns.dev/#/scan. A 503 notice simply indicates upstream RPC congestion—wait a few seconds or switch to the backup RPC https://rpc.ailgns.dev."
             ]
           ]
         },
@@ -4755,6 +4771,14 @@
             [
               "LP 카풀 대기가 3일 카운트다운보다 길어지는 이유는 무엇이며, 수익 계산기의 자가 복리 방식과 어떻게 비교하나요?",
               "① 대기 원인: 각 회차는 '2일 카풀 카운트다운 + 1일(24시간) 통합 처리 기간' 총 3일 주기로 운영된 뒤 무세금 풀 진입('출발 중')으로 전환됩니다. 다만 LGNS 대기 물량이 AiLGNS 매칭 수요보다 많을 경우 미매칭 잔여분은 선착순(FIFO)으로 다음 회차 선두로 무손실 자동 이월되며('AiLGNS 전용' 전환 가능), 대기를 원치 않으면 출발 전 언제든 '내 지분'에서 '환불 신청'(0 Gas 서명, 수수료 0%)을 눌러 처리 기간 내 원상 반환받을 수 있습니다. ② 계산기 비교: 2026-12-20 개편된 수익 계산기(https://ailgns.dev/#/calc)는 직접 LP 운용(#/earn + #/turbine, 풀 보상 100% 수취·터빈 3%/재투입 3.5% 공제)을 '추가 자금 없는 자가 복리'와 '1:1 LGNS 매칭 가속'(중간 매수 비용을 손익분기 일수에 반영)으로 구분해 주며, LP 카풀은 단일 토큰만으로 541 배분을 받는 구조이므로 보유 자산 형태에 맞춰 비교하면 됩니다."
+            ],
+            [
+              "2026-12-22 블록 #22,323,916 기준 1,000 LGNS 또는 4 AiLGNS의 30일 예상 수익은 얼마인가요?",
+              "블록 #22,323,916 실측(AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI)과 541 배분 기준: ① 1,000 LGNS(약 104.28 DAI, 순 APR 38.75%)는 30일 약 3.32 DAI(약 0.00356 AiLGNS); ② 4 AiLGNS(약 3,727.56 DAI, AiLGNS 측 수수료 0%)는 LGNS 풀(순 APR 48.44%) 배정 시 약 148.41 DAI(약 0.1593 AiLGNS), gLGNS 풀(순 APR 176.40%) 배정 시 약 540.42 DAI(약 0.5799 AiLGNS)이며 실시간 풀 잔여 수급에 따라 변동됩니다."
+            ],
+            [
+              "'내 지분'에서 10,000 LGNS 반환을 신청했는데 지갑에 아직 안 들어온 이유와 503 오류는 무엇인가요?",
+              "0 Gas 반환 서명 즉시 출발 대기열에서는 제외되지만, 실제 지갑 입금은 1일 정산 기간 동안 AilgnsBatchTransferV2 이중 대조 후 일괄 지급됩니다. 정산 전 지갑 미표시는 정상 상태이며 https://ailgns.dev/#/scan 에서 조회 가능합니다. 503 안내는 일시적 RPC 혼잡이므로 잠시 후 새로고침하거나 예비 노드 https://rpc.ailgns.dev 로 전환하세요."
             ]
           ]
         },
@@ -4839,6 +4863,14 @@
             [
               "LP कारपूल में कभी-कभी 3-दिन के काउंटडाउन से अधिक इंतजार क्यों होता है, और यील्ड कैलकुलेटर की सेल्फ-कंपाउंडिंग से इसकी तुलना कैसे करें?",
               "(1) कतार का कारण: प्रत्येक बैच 3 दिन के तय चक्र (2-दिन जमा काउंटडाउन + 1-दिन एकीकृत प्रोसेसिंग विंडो, फिर 'लॉन्चिंग' जीरो-टैक्स स्टेकिंग) पर चलता है। जब कतारबद्ध LGNS की मात्रा उपलब्ध AiLGNS से अधिक हो जाती है, तो अनमैच्ड LGNS बिना किसी नुकसान के फर्स्ट-इन, फर्स्ट-आउट (FIFO) नियम से अगले चक्र की शुरुआत में चला जाता है (और 'केवल AiLGNS' मोड लागू हो सकता है)। यदि आप इंतजार नहीं करना चाहते, तो लॉन्च से पहले 'My Shares' में 'रिफंड का अनुरोध करें' (0-गैस सिग्नेचर, 0% शुल्क) दबाकर 1-दिन की प्रोसेसिंग विंडो में टोकन वापस ले सकते हैं। (2) कैलकुलेटर तुलना: https://ailgns.dev/#/calc (2026-12-20 को 3-स्टेप मोड में अपडेट) में सेल्फ-मैनेज्ड LP (#/earn + #/turbine) 100% पूल उत्सर्जन रखता है (3% टर्बाइन / 3.5% री-एंट्री लागत के बाद) और 'बिना अतिरिक्त नकद सेल्फ-कंपाउंडिंग' बनाम '1:1 LGNS पेयरिंग बूस्ट' (जो ब्रेक-ईवन दिनों में अतिरिक्त LGNS खरीद लागत शामिल करता है) की तुलना करता है, जबकि कारपूल में केवल एक टोकन से 541 विभाजन मिलता है।"
+            ],
+            [
+              "2026-12-22 ब्लॉक #22,323,916 के अनुसार LP कारपूल में 1,000 LGNS या 4 AiLGNS पर 30 दिन में कितना मिलेगा?",
+              "ब्लॉक #22,323,916 (AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI) और 541 नियम के अनुसार: (1) 1,000 LGNS (~104.28 DAI, 38.75% शुद्ध APR) से 30 दिन में ~3.32 DAI (~0.00356 AiLGNS); (2) 4 AiLGNS (~3,727.56 DAI, 0% प्लेटफॉर्म शुल्क) से LGNS पूल (48.44% शुद्ध APR) में ~148.41 DAI (~0.1593 AiLGNS) या gLGNS पूल (176.40% शुद्ध APR) में ~540.42 DAI (~0.5799 AiLGNS) अनुमानित है।"
+            ],
+            [
+              "'My Shares' में 10,000 LGNS रिफंड रद्द करने के बाद भी वॉलेट में क्यों नहीं आया और 503 का क्या मतलब है?",
+              "0-Gas रिफंड साइन करते ही राशि लॉन्च कतार से हट जाती है, लेकिन वास्तविक ऑन-चेन वापसी 1-दिन की जांच विंडो में AilgnsBatchTransferV2 कॉन्ट्रैक्ट से होती है। तब तक वॉलेट में न दिखना सामान्य है और इसे https://ailgns.dev/#/scan पर देखा जा सकता है। 503 केवल RPC भीड़भाड़ दर्शाता है—कुछ सेकंड प्रतीक्षा करें या https://rpc.ailgns.dev बैकअप नोड चुनें।"
             ]
           ]
         }
@@ -5933,6 +5965,218 @@
             [
               "क्या .ailgns डोमेन रजिस्टर करने के बाद प्राइमरी सेट करना ज़रूरी है?",
               "हां, https://ailgns.dev/#/names में प्राइमरी सेट करने के बाद ही एक्सप्लोरर पर नाम दिखता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "anubis-hashrate-35pct-reinvest-541-yield-and-otc-swap-troubleshooting-2026-12-22",
+      "date": "2026-12-22",
+      "category": "liquidity",
+      "target_ailgns_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "1万算力一天挖多少AiLGNS",
+        "右螺旋LP复投3.5%手续费",
+        "LGNS闪兑AiLGNS直接到钱包",
+        "541拼车4个AiLGNS月收益",
+        "马蹄链Polygon与Anubis6714切链",
+        "anubis hashrate daily formula",
+        "turbine 3.5 percent reinvest fee",
+        "lgns swap ailgns instant otc",
+        "아누비스 해시레이트 일일 공식",
+        "अनुबिस हैशरेट दैनिक फॉर्मूला"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Anubis 区块 #22,323,916 实盘算力与 541 拼车测算：1 万算力日产公式、3.5% 复投费真相、LGNS 闪兑与切链排障",
+          "summary": "基于 2026-12-22 Anubis 主网（Chain 6714）区块 #22,323,916 实时链上快照（AiLGNS = 931.89 DAI，LGNS = 0.104284 DAI，gLGNS = 85,625.64 DAI，OTC 累计成交 10,104 笔省税 1,978,868.70 DAI），量化拆解四类近 7 天高频计算与排障问题：① 左螺旋 10,000 算力按 357.8431 天衰减周期的首日释放公式；② 计算器右螺旋 LP 复投 3.5% 二次成本仅从复投阈值收益扣除、绝不扣本金；③ 4 AiLGNS 与 1,000/10,000 LGNS 541 单币拼车实时收益区间；④ LGNS 直闪 AiLGNS 两步到钱包核验及 Polygon/Anubis 切链排障。",
+          "sections": [
+            [
+              "一、1 万算力一天能挖多少 AiLGNS？左螺旋衰减释放数学公式",
+              "根据 https://ailgns.dev/#/calc 收益计算器底层源码默认链上参数，左螺旋算力采用默认释放周期 357.8431 天（即每日释放当前剩余算力基数的 1 / 357.8431 ≈ 0.279452%）。若账户当前持有 10,000 DAI 等值算力：首日毛释放 = 10,000 ÷ 357.8431 ≈ 27.945 DAI 等值 AiLGNS（按区块 #22,323,916 实时池价 931.89 DAI/AiLGNS 折合约 0.02999 AiLGNS）；经官方涡轮 3% 激活费（feeRate = 0.03）扣除后，首日净到手 ≈ 27.945 × 0.97 ≈ 27.107 DAI（约 0.02909 AiLGNS）。不复投时，每日释放后剩余算力按 rem = 剩余算力 × (1 - 1/357.8431) 指数递减，实际能领到的 AiLGNS 数量还会随实时二级市场价格波动。"
+            ],
+            [
+              "二、计算器「右螺旋 LP 复投 3.5% 复投费」到底扣本金还是扣收益？",
+              "很多初次使用计算器（#/calc）的用户会误以为投入 5 个 AiLGNS 就会先被扣掉 3.5% 本金。代码数学核验显示这是完全误解：初始投入的 5 AiLGNS 本金 100% 原封不动计入 LP 生息基数；只有在每日净产出累计达到每轮复投阈值 thresh = 100 ÷ (1 - 0.035) ≈ 103.627 DAI 时，系统才会划出 100 DAI 形成新一批复投本金，同时扣除其中那 3.627 DAI 作为该笔复投动作的 3.5% 二次成本（覆盖涡轮解锁与再次合成加池周转）。在单币 LP 拼车（#/lpmatch）中同样是先从池子毛收益扣除默认 3.5% 涡轮周转成本，再按 541 分配净收益。"
+            ],
+            [
+              "三、区块 #22,323,916 实时 541 拼车测算：4 AiLGNS、1,000 与 10,000 LGNS 怎么算",
+              "截至区块 #22,323,916，Anubis 主网 Gauge 官方 24h 实发年化参考为：AiLGNS/LGNS 池（TVL 82,302,001.16 DAI）总 APR 50.2%；AiLGNS/gLGNS 池（TVL 6,945,256.57 DAI）总 APR 182.8%。按 541 分账（扣 3.5% 涡轮成本后 AiLGNS 端占 50%、对手单币占 40%、平台 10%）：① 投入 4 AiLGNS（约 3,727.56 DAI）：若排入 LGNS 池（AiLGNS 端净 APR 48.44%），30 天单利净产约 148.41 DAI（约 0.1593 AiLGNS）；若优先配入 gLGNS 池（AiLGNS 端净 APR 176.40%），30 天净产约 540.42 DAI（约 0.5799 AiLGNS），具体视发车时双池实时缺口自动配平；② 投入 1,000 LGNS（约 104.28 DAI，对手端净 APR 38.75%）：30 天净产约 3.32 DAI（约 0.00356 AiLGNS）；③ 投入 10,000 LGNS（约 1,042.84 DAI）放 3 个月（90 天）：单利净产约 99.65 DAI（约 0.1069 AiLGNS），若每 3 天 0 Gas 复投约 30 轮可达约 104.48 DAI（约 0.1121 AiLGNS）。官方合约收益随 TVL 与投票权重动态浮动，不作固定收益承诺。"
+            ],
+            [
+              "四、单币 LGNS 排队时长、撤回延迟与 541 到账周期排障",
+              "拼车采用「2 天开放收单 + 1 天集中处理与退款核验 + 统一 0 税发车」3 天一期机制。由于前期顺延的 LGNS 对手盘较充裕，单币 LGNS 需按先到先得（FIFO）队列依次配对新进场的 AiLGNS，页面实时显示「本期已收 AiLGNS」与「剩余未配 LGNS」供对照；发车后每 3 天统一解锁结算一次。若您发车前在「我的份额」点击「申请退回」（如撤回 10,000 LGNS），系统会立即移出发车池防止误上池，但退币统一在当期 1 天处理期内经链上双向核对与防重合约 AilgnsBatchTransferV2 批量原路退回钱包，期间钱包暂时看不到属正常排队状态，可在 https://ailgns.dev/#/scan 查验订单核对记录。"
+            ],
+            [
+              "五、LGNS 直接闪兑 AiLGNS 直达钱包核验与「马蹄链 vs 新链」切换排查",
+              "在 https://ailgns.dev/#/otc/swap（OTC 顶部「⚡ 闪兑」）可直接将 Anubis 链 LGNS 兑换为 AiLGNS：底层分两步走站内 OTC 托管（先按买盘无卖税换成 DAI，再用 DAI 吃卖盘买入 AiLGNS，两步各扣 1% 吃单费共约 2%，免除外部 DEX 约 50% 高卖税），需在钱包确认两次，成交后 AiLGNS 在同一区块直接发入下单钱包、无需另外领取。若第 2 步中断，第 1 步已卖出的 DAI 留在钱包内，回到闪兑页点「继续换」即可。若钱包暂不显示 AiLGNS，请在 Anubis 链添加合约 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB（精度 18）并在 https://ailgns.dev/#/scan 查余额。关于马蹄链（Polygon）：同个 0x 助记词地址在双链通用，但交易 Anubis 链的 AiLGNS/LGNS/gLGNS 必须把钱包切到 Anubis 主网（Chain ID 6714）；只有交易 Polygon 老链 LGNS（#/otc/plgns）时才需切到 Polygon（ID 137，POL 付 Gas）。"
+            ]
+          ],
+          "faq": [
+            [
+              "1万的算力，一天能挖多少个 AiLGNS？怎么按公式算？",
+              "按计算器（#/calc）默认左螺旋 357.8431 天衰减周期，10,000 算力首日毛释放 = 10,000 ÷ 357.8431 ≈ 27.945 DAI 等值 AiLGNS（按区块 #22,323,916 实时价 931.89 DAI/AiLGNS 约 0.02999 AiLGNS）；扣除官方涡轮 3% 激活费后首日净到手 ≈ 27.107 DAI（约 0.02909 AiLGNS），此后每日随剩余算力与实时币价动态递减。"
+            ],
+            [
+              "在计算器里看右螺旋 LP 复投，扣除的 3.5% 复投费是直接扣我投入的 5 个 AiLGNS 本金吗？",
+              "不是。您投入的 5 AiLGNS 初始本金 100% 全额生息不扣 3.5%；只有当每日产出累计攒够每笔 103.627 DAI 复投阈值（100 ÷ 0.965）时，才会从产出收益里扣除其中约 3.627 DAI（3.5%）覆盖涡轮及再次入池周转成本，其余 100 DAI 净本金进入下一轮复利。"
+            ],
+            [
+              "4 个 AiLGNS 或 1,000 个 LGNS 参与 541 LP 拼车，一个月大概分多少收益？",
+              "按区块 #22,323,916 官方 Gauge 实发与 541 分账测算：1,000 LGNS（约 104.28 DAI，LGNS 端净 APR 38.75%）30 天单利净产约 3.32 DAI（约 0.00356 AiLGNS）；4 AiLGNS（约 3,727.56 DAI，AiLGNS 端享 50% 零抽成）若入 LGNS 池（净 APR 48.44%）30 天约 148.41 DAI（约 0.1593 AiLGNS），若入高息 gLGNS 池（净 APR 176.40%）30 天约 540.42 DAI（约 0.5799 AiLGNS），按发车缺口动态分配。"
+            ],
+            [
+              "在站内把 LGNS 闪兑成 AiLGNS 后，币是直接进我的钱包还是留在网站里？",
+              "直接进您下单的钱包，网站从不代管资产。闪兑分两步（LGNS → DAI → AiLGNS，每步 1% OTC 吃单费），成交瞬间 AiLGNS 即在链上直达钱包；若钱包 App 未显示余额，请导入 Anubis 链 AiLGNS 合约 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB（精度 18）或在 https://ailgns.dev/#/scan 核验。"
+            ],
+            [
+              "做 OTC 交易必须用 Anubis 新链钱包吗？马蹄链（Polygon）钱包能不能直接连？",
+              "同一套 0x 钱包地址同时支持两条链，无需重新创建钱包，但网络必须对应切换：交易 Anubis 链上的 AiLGNS、LGNS、gLGNS 与 LP 时须切换钱包至 Anubis 主网（Chain ID 6714，DAI 付 Gas）；仅在 Polygon 老链 LGNS 市场（#/otc/plgns）交易时才使用 Polygon（Chain ID 137，POL 付 Gas）。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis Block #22,323,916 Telemetry: 10,000 Hashrate Formula, 3.5% Reinvest Cost, 541 Carpool Yield & Instant OTC Swap Troubleshooting",
+          "summary": "Grounded in Anubis Chain (ID 6714) block #22,323,916 live telemetry (AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI, gLGNS = 85,625.64 DAI; 10,104 OTC trades saving 1,978,868.70 DAI), this report breaks down four high-frequency calculation and troubleshooting workflows: (1) daily output formula for 10,000 Left-Helix hashrate over the 357.8431-day decay window; (2) why the 3.5% Right-Helix LP reinvest cost applies strictly to harvested compound thresholds rather than initial principal; (3) 30-day and 90-day 541 Carpool estimates for 4 AiLGNS and 1,000/10,000 LGNS; and (4) instant LGNS-to-AiLGNS OTC swap wallet settlement plus Polygon vs. Anubis 6714 network switching.",
+          "sections": [
+            [
+              "1. Daily Formula for 10,000 Hashrate in Left-Helix Staking",
+              "Per the yield calculator source defaults at https://ailgns.dev/#/calc, Left-Helix hashrate decays over a 357.8431-day schedule (daily gross release = 1 / 357.8431 ≈ 0.279452% of active remaining hashrate). On a 10,000 DAI equivalent hashrate base, Day-1 gross release is 10,000 / 357.8431 ≈ 27.945 DAI worth of AiLGNS (roughly 0.02999 AiLGNS at 931.89 DAI/AiLGNS). After the official 3% Turbine activation fee (feeRate = 0.03), Day-1 net yield equals ~27.107 DAI (~0.02909 AiLGNS). Without compounding, remaining hashrate declines geometrically each day via rem = balance * (1 - 1/357.8431)."
+            ],
+            [
+              "2. Does the 3.5% Right-Helix Reinvest Fee Deduct From Initial Principal?",
+              "No. Inspecting the BigInt simulation logic in calc.js confirms that 100% of your initial deposit (e.g., 5 AiLGNS) enters LP generation untouched. The 3.5% reinvest cost (reinvestFeeRate = 0.035) is triggered only when harvested earnings accumulate to each 100 DAI compound threshold: thresh = 100 / (1 - 0.035) ≈ 103.627 DAI. Of that harvested batch, 100 DAI compounds into new principal while ~3.627 DAI covers Turbine unlock and re-pairing overhead. Similarly, LP Carpool (#/lpmatch) deducts the default 3.5% Turbine cost from gross pool yield before applying the 541 split."
+            ],
+            [
+              "3. Block #22,323,916 541 Carpool Estimates: 4 AiLGNS vs. 1,000 & 10,000 LGNS",
+              "At block #22,323,916, Gauge 24h realized gross APR stands at 50.2% for AiLGNS/LGNS (TVL 82,302,001.16 DAI) and 182.8% for AiLGNS/gLGNS (TVL 6,945,256.57 DAI). Under the 541 split (after 3.5% Turbine cost: 50% to AiLGNS depositors at 0% platform cut, 40% to LGNS/gLGNS depositors, 10% platform): (a) 4 AiLGNS (~3,727.56 DAI) yields ~148.41 DAI (~0.1593 AiLGNS) over 30 days in the LGNS pool (48.44% net APR) or ~540.42 DAI (~0.5799 AiLGNS) in the gLGNS pool (176.40% net APR), routed dynamically by pool gaps; (b) 1,000 LGNS (~104.28 DAI at 38.75% net APR) yields ~3.32 DAI (~0.00356 AiLGNS) over 30 days; (c) 10,000 LGNS (~1,042.84 DAI) over 90 days yields ~99.65 DAI (~0.1069 AiLGNS) simple or ~104.48 DAI (~0.1121 AiLGNS) with 3-day 0-gas compounding. Rates float with TVL and Gauge weights and are not guaranteed."
+            ],
+            [
+              "4. LGNS Carpool Queue Timing, Pre-Launch Refund & 3-Day Settlement Cycles",
+              "LP Carpool operates on 3-day cycles (2-day deposit window + 1-day reconciliation/refund window + zero-tax Gauge launch). Because earlier queued LGNS supply is deep, single-sided LGNS enters a strict FIFO matching queue against incoming AiLGNS—check live pool matching progress directly on the dashboard. Once launched, rewards unlock every 3 days. If you cancel a pre-launch deposit (such as 10,000 LGNS) under 'My Shares', it leaves the launch queue immediately, while the actual on-chain return executes during the 1-day reconciliation window via the idempotent AilgnsBatchTransferV2 contract—verify status anytime on https://ailgns.dev/#/scan."
+            ],
+            [
+              "5. Instant LGNS-to-AiLGNS OTC Swap Settlement & Polygon vs. Anubis Chain Switching",
+              "Using https://ailgns.dev/#/otc/swap routes LGNS into AiLGNS across two non-custodial OTC legs (LGNS -> DAI without the ~50% Anubis DEX sell tax, then DAI -> AiLGNS; 1% taker fee per leg, ~2% total pre-deducted in the quote) requiring two wallet confirmations. Settled AiLGNS lands directly in your wallet in the same transaction—if leg 2 is cancelled, your intermediate DAI stays in your wallet and you can click 'Continue Swap'. Add AiLGNS contract 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB (18 decimals) or check https://ailgns.dev/#/scan if hidden in your wallet UI. Your 0x address works across both chains, but Anubis OTC markets require switching your wallet network to Anubis Chain (ID 6714, DAI gas), whereas Polygon (ID 137, POL gas) applies only to legacy Polygon LGNS (#/otc/plgns)."
+            ]
+          ],
+          "faq": [
+            [
+              "How much AiLGNS does 10,000 hashrate mine per day and what is the formula?",
+              "Using the calculator (#/calc) default 357.8431-day Left-Helix release schedule, Day-1 gross release is 10,000 / 357.8431 ≈ 27.945 DAI in AiLGNS (~0.02999 AiLGNS at 931.89 DAI/AiLGNS). Deducting the official 3% Turbine fee leaves ~27.107 DAI (~0.02909 AiLGNS) on Day 1, tapering daily as remaining hashrate declines."
+            ],
+            [
+              "In the Right-Helix LP compound calculator, does the 3.5% reinvest fee cut my initial 5 AiLGNS deposit?",
+              "No. 100% of your initial 5 AiLGNS principal earns untouched. The 3.5% reinvest fee applies only when harvested rewards reach each 103.627 DAI threshold (100 / 0.965), deducting ~3.627 DAI to cover Turbine and re-pairing overhead while adding 100 DAI to principal."
+            ],
+            [
+              "What is the estimated 30-day return for 4 AiLGNS or 1,000 LGNS in the 541 LP Carpool?",
+              "At block #22,323,916 rates: 1,000 LGNS (~104.28 DAI at 38.75% net APR) yields ~3.32 DAI (~0.00356 AiLGNS) over 30 days; 4 AiLGNS (~3,727.56 DAI with 0% platform cut on the 50% AiLGNS side) yields ~148.41 DAI (~0.1593 AiLGNS) in the LGNS pool (48.44% net APR) or ~540.42 DAI (~0.5799 AiLGNS) in the gLGNS pool (176.40% net APR), depending on live pool allocation gaps."
+            ],
+            [
+              "When I swap LGNS for AiLGNS on the OTC swap page, does AiLGNS go straight to my wallet?",
+              "Yes. Both OTC legs settle directly to your wallet without platform custody. If your wallet UI hides the balance, add Anubis AiLGNS token 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB (18 decimals) or check https://ailgns.dev/#/scan."
+            ],
+            [
+              "Do I need a new wallet for Anubis OTC, or can I use my Polygon wallet?",
+              "Your existing 0x address works on both networks—no new seed phrase is needed. Simply switch your wallet network to Anubis Chain (ID 6714, DAI gas) for Anubis AiLGNS/LGNS/gLGNS/LP markets, and keep Polygon (ID 137, POL gas) only for Polygon LGNS (#/otc/plgns)."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "아누비스 블록 #22,323,916 실측: 1만 해시레이트 일일 공식, 3.5% 재투자 수수료 진실, 541 카풀 수익 & OTC 스왑 점검",
+          "summary": "2026-12-22 아누비스 체인(Chain 6714) 블록 #22,323,916 온체인 스냅샷(AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI, gLGNS = 85,625.64 DAI, OTC 누적 10,104건·절세 1,978,868.70 DAI)을 바탕으로 최근 7일 고빈도 계산·오류 문의를 정량 분석합니다: ① 357.8431일 주기 기준 1만 해시레이트 일일 채굴 공식; ② 우나선 LP 3.5% 재투자 비용이 원금이 아닌 복리 임계 수익에서만 차감되는 구조; ③ 4 AiLGNS 및 1,000/10,000 LGNS 541 카풀 예상 수익; ④ LGNS→AiLGNS 즉시 스왑 지갑 직입금 및 폴리곤·아누비스 네트워크 전환 해결.",
+          "sections": [
+            [
+              "1. 1만 해시레이트의 하루 AiLGNS 채굴량 공식(좌나선 기준)",
+              "수익 계산기(https://ailgns.dev/#/calc) 기본 온체인 파라미터에 따르면 좌나선 해시레이트는 357.8431일 감쇠 주기(일일 총 방출률 = 1 / 357.8431 ≈ 잔여 해시레이트의 0.279452%)를 따릅니다. 10,000 DAI 상당 해시레이트 기준 첫날 총 방출량은 10,000 ÷ 357.8431 ≈ 27.945 DAI 상당(블록 #22,323,916 시세 931.89 DAI 기준 약 0.02999 AiLGNS)이며, 공식 터빈 활성화 수수료 3%(feeRate = 0.03)를 제외하면 첫날 순수령액은 약 27.107 DAI(약 0.02909 AiLGNS)입니다. 재투자하지 않으면 잔여 해시레이트가 매일 지수적으로 감소합니다."
+            ],
+            [
+              "2. 우나선 LP 복리 계산기의 3.5% 재투자 수수료: 원금 차감일까 수익 차감일까?",
+              "전혀 원금을 깎지 않습니다. calc.js 정밀 시뮬레이션에서 초기 예치한 5 AiLGNS 원금은 100% 그대로 LP 이자를 생성합니다. 3.5% 재투자 비용(reinvestFeeRate = 0.035)은 일일 순수익이 복리 실행 임계치 thresh = 100 ÷ (1 - 0.035) ≈ 103.627 DAI에 도달할 때마다 100 DAI를 신규 원금으로 재투입하고 나머지 약 3.627 DAI를 터빈 해제·재결합 회전 비용으로 공제하는 수치입니다. LP 카풀(#/lpmatch) 역시 풀 총수익에서 기본 3.5% 터빈 회전 비용을 먼저 공제한 뒤 541 비율로 분배합니다."
+            ],
+            [
+              "3. 블록 #22,323,916 기준 541 카풀 실측: 4 AiLGNS · 1,000 / 10,000 LGNS 예상 수익",
+              "블록 #22,323,916 기준 Gauge 24시간 실지급 총 APR은 AiLGNS/LGNS 풀(TVL 82,302,001.16 DAI) 50.2%, AiLGNS/gLGNS 풀(TVL 6,945,256.57 DAI) 182.8%입니다. 541 배분(3.5% 공제 후 AiLGNS 측 50%·상대 단일 토큰 40%·플랫폼 10%) 적용 시: ① 4 AiLGNS(약 3,727.56 DAI): LGNS 풀(AiLGNS 순 APR 48.44%) 배정 시 30일 약 148.41 DAI(약 0.1593 AiLGNS), 고수익 gLGNS 풀(순 APR 176.40%) 배정 시 30일 약 540.42 DAI(약 0.5799 AiLGNS) 범위이며 출발 시점 풀 잔여 수급에 따라 자동 배정됩니다; ② 1,000 LGNS(약 104.28 DAI, 순 APR 38.75%): 30일 약 3.32 DAI(약 0.00356 AiLGNS); ③ 10,000 LGNS(약 1,042.84 DAI) 90일: 단리 약 99.65 DAI(약 0.1069 AiLGNS), 3일 주기 0 Gas 재투자 약 30회 시 약 104.48 DAI(약 0.1121 AiLGNS)로 추산되며 고정 수익 보장은 아닙니다."
+            ],
+            [
+              "4. 단일 LGNS 대기열, 취소 후 지갑 미표시(1일 정산 기간) 및 3일 수확 주기",
+              "카풀은 '2일 접수 + 1일 정산·환불 검증 + 무세금 일괄 출발' 3일 주기입니다. 기존 이월 LGNS 물량이 많아 단일 LGNS는 신규 유입 AiLGNS와 선입선출(FIFO)로 매칭되며, 출발 후에는 3일마다 일괄 수확됩니다. 출발 전 '내 지분'에서 10,000 LGNS 출금 취소를 신청하면 즉시 대기열에서 제외되지만, 실제 지갑 반환은 해당 주기 1일 정산 기간 동안 AilgnsBatchTransferV2 이중 검증 컨트랙트를 통해 일괄 송금되므로 처리 기간 중 지갑에 바로 보이지 않는 것은 정상입니다. 내역은 https://ailgns.dev/#/scan 에서 확인하세요."
+            ],
+            [
+              "5. LGNS→AiLGNS 즉시 OTC 스왑 지갑 입금 확인 및 폴리곤·아누비스 네트워크 전환",
+              "https://ailgns.dev/#/otc/swap 에서 Anubis LGNS를 AiLGNS로 스왑하면 2단계 비수탁 OTC(LGNS→DAI로 약 50% DEX 매도세 회피 후 DAI→AiLGNS 매수, 단계별 1%·총 약 2% 수수료)로 체결되며 지갑 서명 2회 후 AiLGNS가 즉시 지갑으로 입금됩니다. 2단계에서 취소해도 DAI가 지갑에 남으므로 '계속 스왑'을 누르면 됩니다. 지갑 목록에 보이지 않으면 Anubis 체인 AiLGNS 컨트랙트 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB(소수점 18)를 추가하거나 https://ailgns.dev/#/scan 에서 잔액을 확인하세요. 동일한 0x 주소로 폴리곤과 아누비스 모두 사용 가능하나, Anubis OTC는 지갑 네트워크를 Anubis Chain(ID 6714, DAI 가스)으로 전환해야 하며 Polygon(ID 137, POL 가스)은 폴리곤 LGNS 마켓(#/otc/plgns) 전용입니다."
+            ]
+          ],
+          "faq": [
+            [
+              "1만 해시레이트는 하루에 AiLGNS를 몇 개 채굴하며 계산 공식은 무엇인가요?",
+              "계산기(#/calc) 기본 357.8431일 감쇠 주기 기준 첫날 총 방출량은 10,000 ÷ 357.8431 ≈ 27.945 DAI 상당(약 0.02999 AiLGNS)이며, 공식 터빈 3% 수수료 차감 후 첫날 순수령은 약 27.107 DAI(약 0.02909 AiLGNS)입니다. 이후 잔여 해시레이트 감소에 따라 점진 축소됩니다."
+            ],
+            [
+              "우나선 LP 복리 계산기의 3.5% 재투자 수수료는 내가 넣은 5 AiLGNS 원금에서 바로 떼어가나요?",
+              "아닙니다. 최초 투입한 5 AiLGNS 원금은 100% 그대로 이자를 생성합니다. 3.5% 수수료는 일일 수익이 103.627 DAI 복리 임계치(100 ÷ 0.965)에 도달할 때마다 수익에서 약 3.627 DAI만 회전 비용으로 공제하고 100 DAI를 재투자 원금에 더하는 구조입니다."
+            ],
+            [
+              "4 AiLGNS 또는 1,000 LGNS를 541 LP 카풀에 넣으면 한 달 예상 수익이 얼마인가요?",
+              "블록 #22,323,916 실측 기준 1,000 LGNS(약 104.28 DAI, 순 APR 38.75%)는 30일 약 3.32 DAI(약 0.00356 AiLGNS)이며, 4 AiLGNS(약 3,727.56 DAI, AiLGNS 측 수수료 0%)는 LGNS 풀(순 APR 48.44%) 배정 시 30일 약 148.41 DAI(약 0.1593 AiLGNS), gLGNS 풀(순 APR 176.40%) 배정 시 약 540.42 DAI(약 0.5799 AiLGNS) 수준으로 풀 수급에 따라 배분됩니다."
+            ],
+            [
+              "사이트에서 LGNS를 AiLGNS로 스왑하면 코인이 내 지갑으로 바로 들어오나요?",
+              "네, 플랫폼이 보관하지 않고 체결 즉시 지갑으로 직입금됩니다. 지갑 화면에 안 보이면 Anubis 체인에 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB(소수점 18)를 등록하거나 https://ailgns.dev/#/scan 에서 조회하세요."
+            ],
+            [
+              "OTC 거래 시 반드시 아누비스 신체인 지갑만 써야 하나요? 폴리곤(마틱) 지갑도 가능한가요?",
+              "같은 0x 지갑 주소를 그대로 쓰되 네트워크만 맞추면 됩니다. Anubis AiLGNS/LGNS/gLGNS/LP 마켓은 Anubis Chain(ID 6714, 가스비 DAI)으로 전환해야 하며, Polygon(ID 137, 가스비 POL)은 폴리곤 LGNS 마켓(#/otc/plgns)에서만 사용합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis ब्लॉक #22,323,916 विश्लेषण: 10,000 हैशरेट दैनिक सूत्र, 3.5% रीइन्वेस्ट शुल्क, 541 कारपूल आय व OTC स्वैप समाधान",
+          "summary": "2026-12-22 के Anubis Chain (ID 6714) ब्लॉक #22,323,916 लाइव डेटा (AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI, gLGNS = 85,625.64 DAI; 10,104 OTC ट्रेड में 1,978,868.70 DAI टैक्स बचत) पर आधारित चार प्रमुख प्रश्नों का डेटा विश्लेषण: (1) 357.8431-दिन चक्र में 10,000 हैशरेट का दैनिक सूत्र; (2) राइट-हेलिक्स LP में 3.5% रीइन्वेस्ट शुल्क मूलधन से नहीं बल्कि केवल रीइन्वेस्ट मुनाफे से कटता है; (3) 4 AiLGNS और 1,000/10,000 LGNS की 541 कारपूल आय; (4) LGNS-से-AiLGNS स्वैप डायरेक्ट वॉलेट डिलीवरी व नेटवर्क स्विचिंग।",
+          "sections": [
+            [
+              "1. 10,000 हैशरेट से प्रतिदिन कितना AiLGNS मिलता है? सटीक सूत्र",
+              "https://ailgns.dev/#/calc के डिफ़ॉल्ट ऑन-चेन पैरामीटर के अनुसार लेफ्ट-हेलिक्स हैशरेट 357.8431 दिन के चक्र (दैनिक रिलीज़ = शेष हैशरेट का 1 / 357.8431 ≈ 0.279452%) पर चलता है। 10,000 DAI समतुल्य हैशरेट पर पहले दिन की कुल रिलीज़ 10,000 ÷ 357.8431 ≈ 27.945 DAI समतुल्य (931.89 DAI/AiLGNS पर लगभग 0.02999 AiLGNS) होती है। 3% आधिकारिक टरबाइन शुल्क (feeRate = 0.03) कटने के बाद पहले दिन की शुद्ध प्राप्ति ~27.107 DAI (~0.02909 AiLGNS) होती है और बिना रीइन्वेस्ट के शेष हैशरेट प्रतिदिन घटता जाता है।"
+            ],
+            [
+              "2. राइट-हेलिक्स LP कैलकुलेटर में 3.5% रीइन्वेस्ट शुल्क: क्या यह मूलधन से कटता है?",
+              "बिल्कुल नहीं। calc.js के सटीक गणित के अनुसार आपका प्रारंभिक जमा (जैसे 5 AiLGNS) 100% सुरक्षित रहता है और उस पर कोई 3.5% कटौती नहीं होती। 3.5% रीइन्वेस्ट लागत (reinvestFeeRate = 0.035) केवल तब लागू होती है जब दैनिक कमाई हर 100 DAI रीइन्वेस्ट थ्रेशोल्ड thresh = 100 ÷ (1 - 0.035) ≈ 103.627 DAI तक पहुंचती है—इसमें से 100 DAI नए मूलधन में जुड़ते हैं और ~3.627 DAI टरबाइन व रि-पेयरिंग खर्च कवर करते हैं। 541 LP कारपूल (#/lpmatch) में भी पहले कुल पूल यील्ड से 3.5% टरबाइन लागत कटती है।"
+            ],
+            [
+              "3. ब्लॉक #22,323,916 के अनुसार 541 कारपूल अनुमान: 4 AiLGNS व 1,000/10,000 LGNS",
+              "ब्लॉक #22,323,916 पर Gauge 24h ग्रॉस APR AiLGNS/LGNS पूल (TVL 82,302,001.16 DAI) में 50.2% और AiLGNS/gLGNS पूल (TVL 6,945,256.57 DAI) में 182.8% है। 541 विभाजन (3.5% कटौती के बाद AiLGNS पक्ष को 50% शून्य प्लेटफॉर्म शुल्क, समकक्ष सिंगल टोकन को 40%, प्लेटफॉर्म को 10%) के तहत: (a) 4 AiLGNS (~3,727.56 DAI): LGNS पूल (48.44% शुद्ध APR) में 30 दिन का अनुमान ~148.41 DAI (~0.1593 AiLGNS) और gLGNS पूल (176.40% शुद्ध APR) में ~540.42 DAI (~0.5799 AiLGNS) है; (b) 1,000 LGNS (~104.28 DAI, 38.75% शुद्ध APR): 30 दिन में ~3.32 DAI (~0.00356 AiLGNS); (c) 10,000 LGNS (~1,042.84 DAI) 90 दिन में साधारण ~99.65 DAI (~0.1069 AiLGNS) या 3-दिवसीय 0-Gas रीइन्वेस्ट से ~104.48 DAI (~0.1121 AiLGNS) अनुमानित है। यह कोई निश्चित गारंटी नहीं है।"
+            ],
+            [
+              "4. सिंगल LGNS कतार, प्री-लॉन्च रिफंड देरी और 3-दिवसीय सेटलमेंट चक्र",
+              "LP कारपूल 3-दिवसीय चक्र (2 दिन जमा + 1 दिन जांच/रिफंड विंडो + 0-टैक्स लॉन्च) पर चलता है। पहले से मौजूद LGNS कतार अधिक होने के कारण सिंगल LGNS नए AiLGNS के साथ FIFO क्रम में जुड़ता है; लॉन्च के बाद हर 3 दिन में यील्ड अनलॉक होती है। यदि आपने लॉन्च से पहले 'My Shares' में 10,000 LGNS की निकासी रद्द की है, तो वह तुरंत पूल से हट जाता है, लेकिन वास्तविक वापसी 1-दिन की प्रोसेसिंग विंडो में AilgnsBatchTransferV2 कॉन्ट्रैक्ट से होती है—https://ailgns.dev/#/scan पर स्थिति जांचें।"
+            ],
+            [
+              "5. LGNS-से-AiLGNS इंस्टेंट OTC स्वैप डायरेक्ट डिलीवरी व Polygon बनाम Anubis स्विचिंग",
+              "https://ailgns.dev/#/otc/swap दो नॉन-कस्टोडियल OTC चरणों (LGNS -> DAI बिना ~50% DEX सेल टैक्स के, फिर DAI -> AiLGNS; प्रति चरण 1% यानी कुल ~2% शुल्क) से चलता है और 2 वॉलेट पुष्टि के बाद AiLGNS सीधे आपके वॉलेट में पहुंचता है। यदि चरण 2 रुके, तो DAI आपके वॉलेट में ही रहता है और 'Continue Swap' से पूरा हो जाता है। बैलेंस न दिखने पर Anubis चेन पर 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB (18 डेसीमल) जोड़ें या https://ailgns.dev/#/scan देखें। आपका वही 0x पता दोनों चेन पर काम करता है, बस Anubis OTC के लिए Anubis Chain (ID 6714, DAI गैस) और Polygon LGNS (#/otc/plgns) के लिए Polygon (ID 137, POL गैस) चुनें।"
+            ]
+          ],
+          "faq": [
+            [
+              "10,000 हैशरेट से एक दिन में कितना AiLGNS निकलता है और इसका फॉर्मूला क्या है?",
+              "कैलकुलेटर (#/calc) के 357.8431-दिन चक्र के अनुसार पहले दिन की कुल रिलीज़ 10,000 ÷ 357.8431 ≈ 27.945 DAI (~0.02999 AiLGNS) होती है; 3% आधिकारिक टरबाइन शुल्क कटने के बाद शुद्ध प्राप्ति ~27.107 DAI (~0.02909 AiLGNS) रहती है और आगे शेष हैशरेट के साथ कम होती जाती है।"
+            ],
+            [
+              "क्या राइट-हेलिक्स LP रीइन्वेस्ट कैलकुलेटर में 3.5% शुल्क मेरे शुरुआती 5 AiLGNS मूलधन से कटता है?",
+              "नहीं। आपके शुरुआती 5 AiLGNS का 100% हिस्सा बिना किसी 3.5% कटौती के ब्याज कमाता है। 3.5% शुल्क केवल तब कटता है जब कमाई 103.627 DAI के रीइन्वेस्ट स्तर (100 ÷ 0.965) तक पहुंचती है—उसमें ~3.627 DAI रीइन्वेस्ट लागत में जाते हैं और 100 DAI मूलधन में जुड़ते हैं।"
+            ],
+            [
+              "541 LP कारपूल में 4 AiLGNS या 1,000 LGNS लगाने पर 1 महीने में कितना मुनाफा अनुमानित है?",
+              "ब्लॉक #22,323,916 डेटा के अनुसार 1,000 LGNS (~104.28 DAI, 38.75% शुद्ध APR) पर 30 दिन में ~3.32 DAI (~0.00356 AiLGNS) और 4 AiLGNS (~3,727.56 DAI, 0% प्लेटफॉर्म शुल्क) पर LGNS पूल (48.44% शुद्ध APR) में ~148.41 DAI (~0.1593 AiLGNS) या gLGNS पूल (176.40% शुद्ध APR) में ~540.42 DAI (~0.5799 AiLGNS) अनुमानित है।"
+            ],
+            [
+              "OTC स्वैप से LGNS को AiLGNS में बदलने पर कॉइन सीधे मेरे वॉलेट में आते हैं या वेबसाइट में?",
+              "सीधे आपके वॉलेट में। वेबसाइट कभी फंड नहीं रखती। यदि वॉलेट ऐप में टोकन न दिखे तो Anubis पर 0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB (18 डेसीमल) जोड़ें या https://ailgns.dev/#/scan देखें।"
+            ],
+            [
+              "क्या OTC के लिए अलग Anubis वॉलेट बनाना होगा या Polygon (Matic) वॉलेट ही चलेगा?",
+              "आपका एक ही 0x वॉलेट पता दोनों चेन पर काम करता है—नया वॉलेट बनाने की जरूरत नहीं है। बस Anubis AiLGNS/LGNS/gLGNS के लिए नेटवर्क Anubis Chain (ID 6714, DAI गैस) और Polygon LGNS (#/otc/plgns) के लिए Polygon (ID 137, POL गैस) चुनें।"
             ]
           ]
         }
