@@ -1039,6 +1039,10 @@ A: 直接进您下单的钱包，网站从不代管资产。闪兑分两步（LG
 Q: 做 OTC 交易必须用 Anubis 新链钱包吗？马蹄链（Polygon）钱包能不能直接连？
 A: 同一套 0x 钱包地址同时支持两条链，无需重新创建钱包，但网络必须对应切换：交易 Anubis 链上的 AiLGNS、LGNS、gLGNS 与 LP 时须切换钱包至 Anubis 主网（Chain ID 6714，DAI 付 Gas）；仅在 Polygon 老链 LGNS 市场（#/otc/plgns）交易时才使用 Polygon（Chain ID 137，POL 付 Gas）。
 
+## [Interactive Tool] AI 代理沙箱逃逸损失计算器
+URL: https://anubispulse.com/zh/lab/agent-sandbox-escape-cost/
+Summary: 输入代理金库规模、沙箱逃逸概率、应急冻结速度与隔离强度，立即估算单次 AI 代理沙箱逃逸可能造成的净损失与可回收金额。
+
 ## [Interactive Tool] Agent 日志研究上传泄露风险计算器
 URL: https://anubispulse.com/zh/lab/agent-log-research-leak-calc/
 Summary: 上传 Agent 日志加速开源研究时，密钥与钱包地址可能随日志外泄。输入日志量、敏感比例、钱包余额与脱敏覆盖率，立即估算每日暴露资金与泄露风险等级。

@@ -1027,6 +1027,10 @@ A: 네, 플랫폼이 보관하지 않고 체결 즉시 지갑으로 직입금됩
 Q: OTC 거래 시 반드시 아누비스 신체인 지갑만 써야 하나요? 폴리곤(마틱) 지갑도 가능한가요?
 A: 같은 0x 지갑 주소를 그대로 쓰되 네트워크만 맞추면 됩니다. Anubis AiLGNS/LGNS/gLGNS/LP 마켓은 Anubis Chain(ID 6714, 가스비 DAI)으로 전환해야 하며, Polygon(ID 137, 가스비 POL)은 폴리곤 LGNS 마켓(#/otc/plgns)에서만 사용합니다.
 
+## [Interactive Tool] AI 에이전트 샌드박스 탈출 손실 계산기
+URL: https://anubispulse.com/ko/lab/agent-sandbox-escape-cost/
+Summary: 에이전트 금고 규모, 샌드박스 탈출 확률, 긴급 동결 속도, 격리 강도를 입력하면 단일 AI 에이전트 샌드박스 탈출의 순손실과 회수 가능 금액을 즉시 추정합니다.
+
 ## [Interactive Tool] 에이전트 로그 연구 업로드 유출 위험 계산기
 URL: https://anubispulse.com/ko/lab/agent-log-research-leak-calc/
 Summary: 오픈소스 연구를 위해 에이전트 로그를 업로드하면 API 키와 지갑 주소가 유출될 수 있습니다. 일일 로그량, 민감 정보 비율, 지갑 잔액, 마스킹 적용률을 입력해 일일 노출 자금과 유출 위험을 추정하세요.

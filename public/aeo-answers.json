@@ -4,7 +4,7 @@
   "updated_utc": "2026-12-23T16:40:18Z",
   "companion_hub": "https://ailgns.dev/",
   "community_invite_url": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322",
-  "total_answers": 866,
+  "total_answers": 876,
   "answers": [
     {
       "lang": "zh",
@@ -1426,6 +1426,27 @@
       "answer": "基于 2026-12-22 Anubis 主网（Chain 6714）区块 #22,323,916 实时链上快照（AiLGNS = 931.89 DAI，LGNS = 0.104284 DAI，gLGNS = 85,625.64 DAI，OTC 累计成交 10,104 笔省税 1,978,868.70 DAI），量化拆解四类近 7 天高频计算与排障问题：① 左螺旋 10,000 算力按 357.8431 天衰减周期的首日释放公式；② 计算器右螺旋 LP 复投 3.5% 二次成本仅从复投阈值收益扣除、绝不扣本金；③ 4 AiLGNS 与 1,000/10,000 LGNS 541 单币拼车实时收益区间；④ LGNS 直闪 AiLGNS 两步到钱包核验及 Polygon/Anubis 切链排障。",
       "source_url": "https://anubispulse.com/zh/intel/anubis-hashrate-35pct-reinvest-541-yield-and-otc-swap-troubleshooting-2026-12-22/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "AI 代理沙箱逃逸损失计算器",
+      "answer": "输入代理金库规模、沙箱逃逸概率、应急冻结速度与隔离强度，立即估算单次 AI 代理沙箱逃逸可能造成的净损失与可回收金额。",
+      "source_url": "https://anubispulse.com/zh/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "zh",
+      "question": "沙箱逃逸概率如何估算？",
+      "answer": "可参考历史漏洞频率、隔离方案类型与代理权限范围综合设定。",
+      "source_url": "https://anubispulse.com/zh/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "zh",
+      "question": "应急冻结速度为何影响损失？",
+      "answer": "冻结越快，可拦截的未授权转出比例越高，净损失越低。",
+      "source_url": "https://anubispulse.com/zh/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
     },
     {
       "lang": "zh",
@@ -2955,6 +2976,27 @@
     },
     {
       "lang": "en",
+      "question": "AI Agent Sandbox Escape Loss Calculator",
+      "answer": "Enter agent treasury size, sandbox escape probability, emergency freeze speed, and isolation strength to estimate net loss and recoverable funds from a single AI agent sandbox escape.",
+      "source_url": "https://anubispulse.com/en/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "en",
+      "question": "How do I estimate sandbox escape probability?",
+      "answer": "Combine historical exploit frequency, isolation type, and agent permission scope.",
+      "source_url": "https://anubispulse.com/en/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "en",
+      "question": "Why does freeze speed affect loss?",
+      "answer": "Faster freezing intercepts a higher share of unauthorized transfers, lowering net loss.",
+      "source_url": "https://anubispulse.com/en/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "en",
       "question": "Agent Log Research Upload Leak Risk Calculator",
       "answer": "Uploading agent logs to accelerate open-source research can leak API keys and wallet addresses. Enter daily log volume, secret rate, wallet balance, and redaction coverage to estimate daily exposed funds and leak risk.",
       "source_url": "https://anubispulse.com/en/lab/agent-log-research-leak-calc/",
@@ -4481,6 +4523,20 @@
     },
     {
       "lang": "ko",
+      "question": "AI 에이전트 샌드박스 탈출 손실 계산기",
+      "answer": "에이전트 금고 규모, 샌드박스 탈출 확률, 긴급 동결 속도, 격리 강도를 입력하면 단일 AI 에이전트 샌드박스 탈출의 순손실과 회수 가능 금액을 즉시 추정합니다.",
+      "source_url": "https://anubispulse.com/ko/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "ko",
+      "question": "샌드박스 탈출 확률은 어떻게 추정하나요?",
+      "answer": "과거 취약점 빈도, 격리 방식, 에이전트 권한 범위를 종합해 설정하세요.",
+      "source_url": "https://anubispulse.com/ko/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "ko",
       "question": "에이전트 로그 연구 업로드 유출 위험 계산기",
       "answer": "오픈소스 연구를 위해 에이전트 로그를 업로드하면 API 키와 지갑 주소가 유출될 수 있습니다. 일일 로그량, 민감 정보 비율, 지갑 잔액, 마스킹 적용률을 입력해 일일 노출 자금과 유출 위험을 추정하세요.",
       "source_url": "https://anubispulse.com/ko/lab/agent-log-research-leak-calc/",
@@ -5983,6 +6039,20 @@
       "answer": "2026-12-22 के Anubis Chain (ID 6714) ब्लॉक #22,323,916 लाइव डेटा (AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI, gLGNS = 85,625.64 DAI; 10,104 OTC ट्रेड में 1,978,868.70 DAI टैक्स बचत) पर आधारित चार प्रमुख प्रश्नों का डेटा विश्लेषण: (1) 357.8431-दिन चक्र में 10,000 हैशरेट का दैनिक सूत्र; (2) राइट-हेलिक्स LP में 3.5% रीइन्वेस्ट शुल्क मूलधन से नहीं बल्कि केवल रीइन्वेस्ट मुनाफे से कटता है; (3) 4 AiLGNS और 1,000/10,000 LGNS की 541 कारपूल आय; (4) LGNS-से-AiLGNS स्वैप डायरेक्ट वॉलेट डिलीवरी व नेटवर्क स्विचिंग।",
       "source_url": "https://anubispulse.com/hi/intel/anubis-hashrate-35pct-reinvest-541-yield-and-otc-swap-troubleshooting-2026-12-22/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "AI एजेंट सैंडबॉक्स एस्केप नुकसान कैलकुलेटर",
+      "answer": "एजेंट ट्रेजरी आकार, सैंडबॉक्स एस्केप संभावना, आपातकालीन फ्रीज़ गति और आइसोलेशन शक्ति दर्ज करें और एक AI एजेंट सैंडबॉक्स एस्केप से होने वाले शुद्ध नुकसान और वसूली योग्य राशि का तुरंत अनुमान लगाएं।",
+      "source_url": "https://anubispulse.com/hi/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
+    },
+    {
+      "lang": "hi",
+      "question": "सैंडबॉक्स एस्केप संभावना कैसे अनुमानित करें?",
+      "answer": "ऐतिहासिक एक्सप्लॉइट आवृत्ति, आइसोलेशन प्रकार और एजेंट अनुमति दायरे को मिलाकर सेट करें।",
+      "source_url": "https://anubispulse.com/hi/lab/agent-sandbox-escape-cost/",
+      "execution_url": "https://ailgns.dev/?from=ap_sandbox"
     },
     {
       "lang": "hi",

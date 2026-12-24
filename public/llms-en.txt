@@ -1039,6 +1039,10 @@ A: Yes. Both OTC legs settle directly to your wallet without platform custody. I
 Q: Do I need a new wallet for Anubis OTC, or can I use my Polygon wallet?
 A: Your existing 0x address works on both networks—no new seed phrase is needed. Simply switch your wallet network to Anubis Chain (ID 6714, DAI gas) for Anubis AiLGNS/LGNS/gLGNS/LP markets, and keep Polygon (ID 137, POL gas) only for Polygon LGNS (#/otc/plgns).
 
+## [Interactive Tool] AI Agent Sandbox Escape Loss Calculator
+URL: https://anubispulse.com/en/lab/agent-sandbox-escape-cost/
+Summary: Enter agent treasury size, sandbox escape probability, emergency freeze speed, and isolation strength to estimate net loss and recoverable funds from a single AI agent sandbox escape.
+
 ## [Interactive Tool] Agent Log Research Upload Leak Risk Calculator
 URL: https://anubispulse.com/en/lab/agent-log-research-leak-calc/
 Summary: Uploading agent logs to accelerate open-source research can leak API keys and wallet addresses. Enter daily log volume, secret rate, wallet balance, and redaction coverage to estimate daily exposed funds and leak risk.

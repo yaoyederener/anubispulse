@@ -1,8 +1,149 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-22T03:02:40Z",
+  "updated_utc": "2026-12-24T03:02:31Z",
   "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
   "products": [
+    {
+      "slug": "agent-sandbox-escape-cost",
+      "kind": "custom_calc",
+      "category": "ai-crypto",
+      "date": "2026-12-24",
+      "council_sponsors": [
+        "Grok 4.7",
+        "DeepSeek V4 Pro",
+        "Meta Muse Spark 1.3"
+      ],
+      "from_tag": "ap_sandbox",
+      "cta_url": "https://ailgns.dev/?from=ap_sandbox",
+      "pro_dai": 1,
+      "output_multiplier": 0.45,
+      "inputs": [
+        {
+          "id": "treasury",
+          "label": {
+            "zh": "代理金库规模",
+            "en": "Agent Treasury Size",
+            "ko": "에이전트 금고 규모",
+            "hi": "एजेंट ट्रेजरी आकार"
+          },
+          "min": 100,
+          "max": 50000,
+          "step": 100,
+          "default": 5000,
+          "unit": "USD"
+        },
+        {
+          "id": "escape_prob",
+          "label": {
+            "zh": "沙箱逃逸概率",
+            "en": "Sandbox Escape Probability",
+            "ko": "샌드박스 탈출 확률",
+            "hi": "सैंडबॉक्स एस्केप संभावना"
+          },
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 20,
+          "unit": "%"
+        },
+        {
+          "id": "recovery_speed",
+          "label": {
+            "zh": "应急冻结速度",
+            "en": "Emergency Freeze Speed",
+            "ko": "긴급 동결 속도",
+            "hi": "आपातकालीन फ्रीज़ गति"
+          },
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 60,
+          "unit": "%"
+        },
+        {
+          "id": "sandbox_isolation",
+          "label": {
+            "zh": "隔离强度",
+            "en": "Isolation Strength",
+            "ko": "격리 강도",
+            "hi": "आइसोलेशन शक्ति"
+          },
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 70,
+          "unit": "%"
+        }
+      ],
+      "keywords": [
+        "AI代理沙箱逃逸成本",
+        "agent sandbox escape cost",
+        "에이전트 샌드박스 탈출 비용",
+        "एजेंट सैंडबॉक्स एस्केप लागत"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI 代理沙箱逃逸损失计算器",
+          "shortName": "沙箱逃逸成本",
+          "summary": "输入代理金库规模、沙箱逃逸概率、应急冻结速度与隔离强度，立即估算单次 AI 代理沙箱逃逸可能造成的净损失与可回收金额。",
+          "ctaLabel": "获取沙箱安全评估",
+          "ctaNote": "基于隔离强度与冻结速度给出风险分级建议。",
+          "faq": [
+            [
+              "沙箱逃逸概率如何估算？",
+              "可参考历史漏洞频率、隔离方案类型与代理权限范围综合设定。"
+            ],
+            [
+              "应急冻结速度为何影响损失？",
+              "冻结越快，可拦截的未授权转出比例越高，净损失越低。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI Agent Sandbox Escape Loss Calculator",
+          "shortName": "Sandbox Escape Cost",
+          "summary": "Enter agent treasury size, sandbox escape probability, emergency freeze speed, and isolation strength to estimate net loss and recoverable funds from a single AI agent sandbox escape.",
+          "ctaLabel": "Get Sandbox Security Assessment",
+          "ctaNote": "Risk grading based on isolation strength and freeze speed.",
+          "faq": [
+            [
+              "How do I estimate sandbox escape probability?",
+              "Combine historical exploit frequency, isolation type, and agent permission scope."
+            ],
+            [
+              "Why does freeze speed affect loss?",
+              "Faster freezing intercepts a higher share of unauthorized transfers, lowering net loss."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 에이전트 샌드박스 탈출 손실 계산기",
+          "shortName": "샌드박스 탈출 비용",
+          "summary": "에이전트 금고 규모, 샌드박스 탈출 확률, 긴급 동결 속도, 격리 강도를 입력하면 단일 AI 에이전트 샌드박스 탈출의 순손실과 회수 가능 금액을 즉시 추정합니다.",
+          "ctaLabel": "샌드박스 보안 평가 받기",
+          "ctaNote": "격리 강도와 동결 속도를 기반으로 위험 등급을 제시합니다.",
+          "faq": [
+            [
+              "샌드박스 탈출 확률은 어떻게 추정하나요?",
+              "과거 취약점 빈도, 격리 방식, 에이전트 권한 범위를 종합해 설정하세요."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI एजेंट सैंडबॉक्स एस्केप नुकसान कैलकुलेटर",
+          "shortName": "सैंडबॉक्स एस्केप लागत",
+          "summary": "एजेंट ट्रेजरी आकार, सैंडबॉक्स एस्केप संभावना, आपातकालीन फ्रीज़ गति और आइसोलेशन शक्ति दर्ज करें और एक AI एजेंट सैंडबॉक्स एस्केप से होने वाले शुद्ध नुकसान और वसूली योग्य राशि का तुरंत अनुमान लगाएं।",
+          "ctaLabel": "सैंडबॉक्स सुरक्षा मूल्यांकन प्राप्त करें",
+          "ctaNote": "आइसोलेशन शक्ति और फ्रीज़ गति के आधार पर जोखिम ग्रेडिंग।",
+          "faq": [
+            [
+              "सैंडबॉक्स एस्केप संभावना कैसे अनुमानित करें?",
+              "ऐतिहासिक एक्सप्लॉइट आवृत्ति, आइसोलेशन प्रकार और एजेंट अनुमति दायरे को मिलाकर सेट करें।"
+            ]
+          ]
+        }
+      }
+    },
     {
       "slug": "agent-log-research-leak-calc",
       "kind": "custom_calc",
