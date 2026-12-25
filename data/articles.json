@@ -2,6 +2,150 @@
   "version": 1,
   "articles": [
     {
+      "slug": "anubis-24",
+      "date": "2026-12-25",
+      "category": "anubis",
+      "target_ailgns_url": "https://ailgns.dev/#/turbine",
+      "keywords": [
+        "Anubis 链 涡轮排放 计算器",
+        "LGNS 复投收益 0 Gas",
+        "Anubis Chain turbine emissions",
+        "LGNS compounding yield calculator",
+        "Anubis 터빈 배출 복리 계산기",
+        "Anubis टर्बाइन एमिशन कैलकुलेटर"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Anubis 链 24 小时涡轮排放与复投收益计算器（2026-12-25 快照）",
+          "summary": "Anubis Chain 区块 #22553318，涡轮排放无固定 APY，需按实时通胀率与复投周期计算；ailgns.dev/#/turbine 提供 0 Gas 复投与 OTC 省税对比，当前累计 OTC 节省 2065865.05 DAI。",
+          "sections": [
+            [
+              "一、核心数据与热点拆解",
+              "截至 2026-12-25 Anubis Chain 主网区块高度 #22553318。涡轮排放收益并非固定 APR，其实际年化取决于链上实时通胀率、LGNS 质押权重与复投频率。ailgns.dev/#/turbine 计算器允许输入本金（LGNS）、复投周期（如每日/每小时）并以 0 Gas 执行复合，将节省的 Gas 成本直接转化为额外收益。当前平台累计 OTC 节省已达 2,065,865.05 DAI，说明退出环节通过非托管 OTC 做市可显著降低 45-50% 的 DEX 卖税侵蚀。"
+            ],
+            [
+              "二、量化对比与成本机制",
+              "量化角度，若日排放率为 r，年化无复投收益为 r×365；日复投 n 次时有效年化 ≈ (1+r/n)^(n×365)-1，n 越大因 0 Gas 而越高。对比退出成本：DEX 卖出 LGNS 税 45-50%，而 ailgns.dev OTC 做市 0%、吃单 1%。以 1,000 DAI 本金退出为例，DEX 税后约 500-550 DAI，OTC 吃单税后约 990 DAI，差额即复投收益的净保存。但需注意 r 随链上通胀动态变化，计算器仅反映输入时刻的瞬时率。"
+            ],
+            [
+              "三、可执行操作与风控建议",
+              "操作步骤：1) 打开 https://ailgns.dev/#/turbine?from=ap_art；2) 输入拟复投的 LGNS 数量与周期；3) 观察实时排放率并保存快照；4) 若需退出，优先使用 OTC 挂单（做市 0% 手续费）而非直接 swap；5) 定期回访区块高度与累计节省数据校验平台健康度。风控：涡轮排放无本金担保，勿将全部流动性押注单一策略，确保私钥离线保存。"
+            ]
+          ],
+          "faq": [
+            [
+              "涡轮排放收益是否固定？",
+              "不固定，由 Anubis Chain 链上通胀率与质押权重决定，需用实时计算器核验；当前区块 #22553318 仅作快照。"
+            ],
+            [
+              "复投与不复投差多少？",
+              "复投通过节省 Gas（0 Gas 机制）提高频率可放大复合效应，但无法离线给出确定 APY，需在计算器输入实际排放率。"
+            ],
+            [
+              "如何避免退出时被 DEX 高额税吞噬？",
+              "使用 ailgns.dev OTC 挂单/吃单，做市 0% / 吃单 1%，对比 DEX 45-50% 卖税，可节省大量成本；当前累计节省 2065865.05 DAI。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis Chain 24-Hour Turbine Emissions & Reinvestment Yield Calculator (2026-12-25 Snapshot)",
+          "summary": "Anubis Chain block #22553318: turbine APY not fixed—use live rate & compounding; 0-gas plus 2,065,865.05 DAI OTC saved.",
+          "sections": [
+            [
+              "1. Core Data & Key Breakdown",
+              "As of 2026-12-25, Anubis Chain mainnet block height is #22553318. Turbine emissions carry no fixed APR; realized annual yield depends on live on-chain inflation, LGNS staking weight, and compounding frequency. The ailgns.dev/#/turbine calculator accepts LGNS principal and compounding interval (e.g., daily/hourly) and executes with 0 gas, converting saved gas into extra yield. Cumulative OTC savings now stand at 2,065,865.05 DAI, proving that non-custodial OTC exits drastically reduce the 45-50% DEX sell tax."
+            ],
+            [
+              "2. Quantitative Comparison & Cost Structure",
+              "Quantitatively, if daily emission rate is r, non-compounded annual yield ≈ r×365; with n compounding periods per day, effective annual yield ≈ (1+r/n)^(n×365)-1, and n increases because gas is zero. Comparing exit fees: DEX sell tax on LGNS is 45-50%, while ailgns.dev OTC charges 0% maker / 1% taker. For a 1,000 DAI principal exit, DEX leaves ~500-550 DAI, OTC taker leaves ~990 DAI—the difference preserves reinvestment gains. r is dynamic; the calculator reflects the instantaneous rate at input time."
+            ],
+            [
+              "3. Actionable Steps & Risk Management",
+              "Action plan: 1) Open https://ailgns.dev/#/turbine?from=ap_art; 2) Enter LGNS amount and compounding period; 3) Read live emission rate and snapshot; 4) For exits, prefer OTC maker (0% fee) over direct swaps; 5) Periodically check block height and cumulative savings. Risk: turbine emissions offer no principal guarantee; diversify and keep keys offline."
+            ]
+          ],
+          "faq": [
+            [
+              "Is turbine emission yield fixed?",
+              "No. It depends on live on-chain inflation and LGNS staking weight; block #22553318 is only a snapshot."
+            ],
+            [
+              "How much difference does compounding make?",
+              "With 0 gas, higher compounding frequency increases effective yield, but no fixed APY can be quoted offline—use the live calculator."
+            ],
+            [
+              "How to avoid high DEX tax on exit?",
+              "Use ailgns.dev OTC maker 0% / taker 1% vs typical 45-50% DEX sell tax; cumulative savings are 2,065,865.05 DAI."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 체인 24시간 터빈 배출 및 복리 수익 계산기 (2026-12-25 스냅샷)",
+          "summary": "Anubis Chain 블록 #22553318: 터빈 APY 고정 아님—실시간 배출률과 복리 빈도 사용; 0가스 재투자 및 누적 OTC 절감 2,065,865.05 DAI.",
+          "sections": [
+            [
+              "1. 핵심 데이터 및 분석",
+              "2026-12-25 기준 Anubis Chain 메인넷 블록 높이 #22553318. 터빈 배출 수익은 고정 APR이 아니며 실제 연간 수익률은 라이브 온체인 인플레이션율, LGNS 스테이킹 가중치, 복리 빈도에 따라 달라집니다. ailgns.dev/#/turbine 계산기는 LGNS 원금과 복리 주기(예: 매일/매시간)를 입력받아 0가스로 실행하여 절감된 가스를 추가 수익으로 전환합니다. 누적 OTC 절감액은 2,065,865.05 DAI로, 비수탁 OTC 출금이 45-50% DEX 판매세를 크게 줄인다는 것을 입증합니다."
+            ],
+            [
+              "2. 정량 비교 및 비용 구조",
+              "정량적으로 일일 배출률 r일 때 무복리 연환산 ≈ r×365, 하루 n회 복리 시 유효 연환산 ≈ (1+r/n)^(n×365)-1이며 0가스로 n이 증가할 수 있습니다. 출금 수수료 비교: LGNS DEX 판매세 45-50% vs ailgns.dev OTC 메이커 0%/테이커 1%. 1,000 DAI 원금 출금 시 DEX는 약 500-550 DAI, OTC 테이커는 약 990 DAI를 남겨 복리 이익을 보존합니다. r은 동적이므로 계산기는 입력 시점의 순간 비율만 반영합니다."
+            ],
+            [
+              "3. 실행 단계 및 리스크 관리",
+              "실행 단계: 1) https://ailgns.dev/#/turbine?from=ap_art 열기; 2) LGNS 수량과 복리 주기 입력; 3) 라이브 배출률 확인 및 스냅샷; 4) 출금 시 직접 스왑 대신 OTC 메이커(0% 수수료) 선호; 5) 블록 높이와 누적 절감액을 주기적으로 점검. 리스크: 터빈 배출은 원금 보장이 없으므로 분산하고 키는 오프라인 보관하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "터빈 배출 수익은 고정인가요?",
+              "아니요. 라이브 온체인 인플레이션과 LGNS 스테이킹 가중치에 따라 달라지며, 블록 #22553318은 스냅샷일 뿐입니다."
+            ],
+            [
+              "복리와 비복리의 차이는 얼마나 되나요?",
+              "0가스로 복리 빈도를 높이면 유효 수익률이 증가하지만 고정 APY를 오프라인에서 제시할 수 없으므로 라이브 계산기를 사용하세요."
+            ],
+            [
+              "출금 시 높은 DEX 세금을 피하려면?",
+              "ailgns.dev OTC 메이커 0%/테이커 1%를 사용하세요. 일반적인 45-50% DEX 판매세 대비 누적 절감액은 2,065,865.05 DAI입니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis Chain 24-घंटे टर्बाइन एमिशन और रीइन्वेस्टमेंट यील्ड कैलकुलेटर (2026-12-25 स्नैपशॉट)",
+          "summary": "Anubis Chain block #22553318: turbine APY fix nahi—live rate aur compounding use karein; 0-gas reinvest aur 2,065,865.05 DAI OTC saved.",
+          "sections": [
+            [
+              "1. कोर डेटा और विश्लेषण",
+              "2026-12-25 ko Anubis Chain mainnet block height #22553318 hai. Turbine emissions ka koi fixed APR nahi hai; actual annual yield live on-chain inflation, LGNS staking weight aur compounding frequency par depend karta hai. ailgns.dev/#/turbine calculator LGNS principal aur compounding interval (jaise daily/hourly) leta hai aur 0 gas ke saath execute karta hai, jisse bacha gas extra yield ban jata hai. Cumulative OTC savings ab 2,065,865.05 DAI hai, jo prove karta hai ki non-custodial OTC exits 45-50% DEX sell tax ko drastically kam karte hain."
+            ],
+            [
+              "2. मात्रात्मक तुलना और लागत संरचना",
+              "Quantitatively, daily emission rate r ho to non-compounded annual yield ≈ r×365; din mein n compounding periods ke saath effective annual yield ≈ (1+r/n)^(n×365)-1, aur gas zero hone se n badh sakta hai. Exit fee compare: LGNS DEX sell tax 45-50% vs ailgns.dev OTC maker 0%/taker 1%. 1,000 DAI principal exit par DEX ~500-550 DAI chhodta hai, OTC taker ~990 DAI chhodta hai—yeh difference reinvestment gains ko preserve karta hai. r dynamic hai; calculator input time ki instantaneous rate reflect karta hai."
+            ],
+            [
+              "3. कार्रवाई योग्य कदम और जोखिम प्रबंधन",
+              "Action plan: 1) https://ailgns.dev/#/turbine?from=ap_art kholen; 2) LGNS amount aur compounding period enter karein; 3) Live emission rate padhein aur snapshot lein; 4) Exit ke liye direct swap ki jagah OTC maker (0% fee) prefer karein; 5) Block height aur cumulative savings periodically check karein. Risk: Turbine emissions principal guarantee nahi dete; diversify karein aur keys offline rakhein."
+            ]
+          ],
+          "faq": [
+            [
+              "क्या turbine emission yield fixed है?",
+              "नहीं। यह live on-chain inflation aur LGNS staking weight par depend करता है; block #22553318 केवल snapshot है।"
+            ],
+            [
+              "Compounding और non-compounding में कितना अंतर है?",
+              "0 gas ke saath compounding frequency badhane se effective yield badhta hai, lekin offline fixed APY nahi diya ja sakta—live calculator use karein."
+            ],
+            [
+              "DEX high tax se kaise bachein?",
+              "ailgns.dev OTC maker 0% / taker 1% use karein vs 45-50% DEX sell tax; cumulative savings 2,065,865.05 DAI hai."
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "open-source-ai-backers-are-organizing-for-a-washington-fight",
       "date": "2026-12-25",
       "category": "ai-crypto",
