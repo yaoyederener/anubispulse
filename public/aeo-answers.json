@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "https://anubispulse.com",
-  "updated_utc": "2026-12-25T06:32:10Z",
+  "updated_utc": "2026-12-25T14:46:10Z",
   "companion_hub": "https://ailgns.dev/",
   "community_invite_url": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322",
-  "total_answers": 924,
+  "total_answers": 940,
   "answers": [
     {
       "lang": "zh",
@@ -1037,6 +1037,20 @@
     },
     {
       "lang": "zh",
+      "question": "打开网站提示「显示钱包已失效」、连不上钱包或一直没有弹出钱包签名怎么办？",
+      "answer": "① 请务必使用 Web3 钱包 App（OKX、Bitget Wallet、TokenPocket、MetaMask 等）内置的「发现 / DApp 浏览器」打开 https://ailgns.dev ，不要在微信、QQ 或手机自带浏览器里直接打开；② 若欧易（OKX）当前切在「AA 智能账户」或「观察钱包」，请切回普通的「助记词 / 私钥 EVM 钱包」；③ 切换账户或网络后若仍提示钱包已失效，先点击页面右上角断开重连或刷新页面，即可重新弹出 0 Gas 免费签名窗口。",
+      "source_url": "https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "zh",
+      "question": "欧易（OKX）钱包提示「不支持该网络」时，如何手动添加 Anubis（Chain ID 6714）自定义网络？",
+      "answer": "在确认已切回普通 EVM 助记词/私钥钱包（非 AA 智能账户）后，打开欧易钱包顶部网络选择 →「自定义网络 → 添加网络」，按以下官方参数准确填写并保存：网络名称填「Anubis」，RPC URL 填「https://rpc.anubispace.org」（备用专线「https://rpc.ailgns.dev」），链 ID（Chain ID）填「6714」，货币符号填「DAI」，区块浏览器填「https://ailgns.dev」。保存并切到 Anubis 链后，重新在欧易 DApp 浏览器打开 https://ailgns.dev 即可正常交互。",
+      "source_url": "https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "zh",
       "question": "Anubis 跨链桥到账延迟、钱包不显示币与 rpc.ailgns.dev 节点卡顿排障指南",
       "answer": "排查 Anubis 链（Chain ID 6714）跨链延迟与余额未显示，需区分双向确认深度与合约显示规则：Polygon USDT 进 Anubis 官方桥约 2 分钟到账，而从 Anubis 提回 Polygon 须等待 7,200 个区块确认（约 2 小时 10 分钟，0 平台费）。钱包未显示刚买入的代币时，可直接在中文账本 https://ailgns.dev/#/scan 核对链上实时余额并按 9/18 位精度添加代币合约；官方节点拥堵时可在 #/rpc 实测并切换至 https://rpc.ailgns.dev。",
       "source_url": "https://anubispulse.com/zh/intel/bridge-rpc-balance-delay-troubleshooting/",
@@ -1130,6 +1144,20 @@
       "lang": "zh",
       "question": "OTC「🧹 一键扫单」是什么意思？交易前后如何检测并清理钱包授权安全？",
       "answer": "「🧹 一键扫单」是指从 OTC 盘口最优价开始，自动在现行对手第 1 档价格的 5% 价差保护带内连续吃进多张挂单（单次最多扫全盘可成交量的 90%），差价超过 5% 的高溢价/低出价挂单会被自动跳过并标注「另有 N 张差得太多，不扫」，防止大额扫单滑点亏损。在 OTC 交易前或怀疑误点过外部链接时，请打开 https://ailgns.dev/#/scan 输入钱包地址，点击页面顶部高亮的「🔑 授权检查」（🔍 查一下这个钱包的授权），即可免费扫描全链生效的 ERC-20 授权并一键撤销风险或未知合约（🧹 一键取消，仅需极少 Anubis Gas）。",
+      "source_url": "https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "OTC 页面显示的绿色「买入」列表是卖单还是买单？刚挂了一笔 44 DAI 的 LGNS 买单去哪里查「我的币子押上了没」？",
+      "answer": "① 在 https://ailgns.dev/#/otc 盘口中，绿色列表展示的是买家挂出的「买单」（如果您手里有币想直接变现，点该行「卖出」即立刻卖给这位买家，由主动吃单方承担 1% 费）；如果您想自己定价买入或卖出并享 0% 挂单费，请点击「⚡ 一键挂单 / 发布挂单」切换「我要买 / 我要卖」。② OTC 挂单最低门槛为 1 DAI，因此 44 DAI 的 LGNS 买单可以正常挂单上链，您的 DAI 会锁进 OTC 无管理员托管合约；打开 https://ailgns.dev/#/scan 输入钱包地址，在「在本站的事」即可核对是否已成功质押托管（或在 OTC 切换到 LGNS 市场看「我的挂单」）。提示：免费赠送初级 VIP 与荣耀榜仅统计单笔/整单成交满 50 DAI 的订单。",
+      "source_url": "https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "AWAKE NFT 卡牌在 OTC 随时都可以交易吗？买完卡牌多久到钱包、在哪里查看？",
+      "answer": "① 只要卡牌未被官方协议装配锁定且未处于官方暂停转账窗口，https://ailgns.dev/#/otc/nft 市场全年 24 小时均可自由买卖；② 在盘口直接点「买入」现成挂单属于链上原子交割（买家付标价 + 3% 手续费），交易确认后几秒内卡牌直达您的钱包；若您发布的是「我要求购（求购任意一张）」买单，则 DAI 暂托管在合约里等待卖家接单成交（未成交前随时可免费撤单退回 DAI）；③ 多数钱包 App 暂不显示 AWAKE NFT 图片，请打开 https://ailgns.dev/#/scan 输入钱包地址，在「账户余额」下方「🃏 我的卡牌」栏即可按链上真实编号核验到账。",
       "source_url": "https://anubispulse.com/zh/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
       "execution_url": "https://ailgns.dev/#/otc"
     },
@@ -2668,6 +2696,20 @@
     },
     {
       "lang": "en",
+      "question": "What should I do if the site says 'Wallet expired/invalid', fails to connect, or never triggers the wallet signature prompt?",
+      "answer": "(1) Always open https://ailgns.dev inside a Web3 wallet's built-in DApp browser (OKX, Bitget Wallet, TokenPocket, or MetaMask) rather than WeChat, Safari, or a standalone mobile browser; (2) If you are using an OKX AA smart account or watch-only wallet, switch back to a standard mnemonic/private-key EVM wallet; (3) After switching accounts or chains, disconnect and reconnect or refresh the page to re-trigger the 0-gas signature prompt.",
+      "source_url": "https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "en",
+      "question": "How do I manually add the Anubis Chain (Chain ID 6714) custom network in OKX Wallet if it says 'Network not supported'?",
+      "answer": "First confirm you are on a standard EVM mnemonic/private-key wallet (not an AA smart account). Then open the network selector in OKX Wallet -> Custom Network -> Add Network and enter: Network Name: Anubis; RPC URL: https://rpc.anubispace.org (fallback: https://rpc.ailgns.dev); Chain ID: 6714; Currency Symbol: DAI; Block Explorer: https://ailgns.dev. Save, switch to Anubis, and reopen https://ailgns.dev in OKX's DApp browser.",
+      "source_url": "https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "en",
       "question": "Troubleshooting Anubis Bridge Delays, Missing Wallet Token Balances & rpc.ailgns.dev Switching",
       "answer": "Resolving Anubis Chain (ID 6714) delays depends on direction and token display rules: Polygon USDT into Anubis arrives in ~2 minutes, whereas Anubis back to Polygon via the official bridge requires 7,200 block confirmations (~2 hours 10 minutes, 0% platform fee). Verify live on-chain balances immediately at https://ailgns.dev/#/scan, add custom token contracts with exact 9/18 decimals if hidden by your wallet app, and switch congested RPCs manually to https://rpc.ailgns.dev when prompted on #/rpc.",
       "source_url": "https://anubispulse.com/en/intel/bridge-rpc-balance-delay-troubleshooting/",
@@ -2761,6 +2803,20 @@
       "lang": "en",
       "question": "What does 'One-Click Sweep' mean in OTC, and how do I check or revoke wallet token approvals?",
       "answer": "'One-Click Sweep' automatically fills multiple consecutive OTC orders starting from the best quote within a strict 5% price-protection band (capping at 90% of available book depth); any order worse than 5% from the top opposite quote is skipped so buyers and sellers never suffer deep slippage. To audit token allowances before or after trading, open https://ailgns.dev/#/scan, enter your wallet address, and tap the highlighted 'Approval Check' button to scan active ERC-20 allowances for free and revoke any flagged or unfamiliar contract (gas-only).",
+      "source_url": "https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Are the green 'Buy' rows on OTC buy orders or sell orders, and where can I verify if my 44 DAI LGNS order is locked on-chain?",
+      "answer": "(1) On https://ailgns.dev/#/otc, green rows represent active Buy orders placed by buyers—clicking 'Sell' on a green row immediately sells your tokens into that bid (1% taker fee). To post your own limit buy or sell order at 0% maker fee, use the order form ('One-Click List / Classic Limit'). (2) The minimum OTC order is 1 DAI, so a 44 DAI LGNS buy order locks your DAI safely in the admin-less OTC escrow contract. Paste your address into https://ailgns.dev/#/scan ('Active on Site') or check 'My Orders' under the LGNS market to confirm. Note: Free Junior VIP and Honor Hall volume tracking require single fills >= 50 DAI.",
+      "source_url": "https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Can AWAKE NFT cards be traded 24/7 on OTC, and how long does delivery take after purchase?",
+      "answer": "(1) Unless a card is equipped/locked by the official protocol or during an official transfer pause, https://ailgns.dev/#/otc/nft operates 24/7 on-chain. (2) Buying an existing listed card settles atomically in the same transaction (buyer pays list price + 3% fee), delivering the NFT to your wallet within seconds. If you post a 'Buy Any Card' bid, your DAI remains in escrow until a seller fills it (cancel anytime for 0 fee). (3) Many wallet apps do not render card artwork; verify your card IDs under 'My Cards' at https://ailgns.dev/#/scan.",
       "source_url": "https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
       "execution_url": "https://ailgns.dev/#/otc"
     },
@@ -4299,6 +4355,20 @@
     },
     {
       "lang": "ko",
+      "question": "사이트에 '지갑 만료/유효하지 않음'이 뜨거나 지갑 연결·서명 창이 뜨지 않을 때 어떻게 해결하나요?",
+      "answer": "① 일반 브라우저나 메신저가 아닌 Web3 지갑 앱(OKX, Bitget Wallet, TokenPocket, MetaMask 등) 내장 DApp 브라우저에서 https://ailgns.dev 를 열어야 합니다. ② OKX AA 스마트 계정이나 관찰 지갑을 사용 중이라면 일반 니모닉/개인키 EVM 지갑으로 전환하세요. ③ 계정·네트워크 변경 후 오류가 계속되면 연결 해제 후 재연결하거나 새로고침하여 0가스 서명을 다시 호출하세요.",
+      "source_url": "https://anubispulse.com/ko/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "ko",
+      "question": "OKX 지갑에서 '지원하지 않는 네트워크'가 뜰 때 Anubis(Chain ID 6714) 사용자 지정 네트워크를 수동으로 추가하는 방법은?",
+      "answer": "먼저 AA 스마트 계정이 아닌 일반 EVM 지갑인지 확인한 뒤, OKX 상단 네트워크 선택 → '사용자 지정 네트워크 → 네트워크 추가'에서 다음과 같이 입력하세요: 네트워크 이름 Anubis, RPC URL https://rpc.anubispace.org (예비 https://rpc.ailgns.dev), 체인 ID 6714, 통화 기호 DAI, 블록 탐색기 https://ailgns.dev. 저장 후 Anubis 체인으로 전환하고 OKX DApp 브라우저에서 https://ailgns.dev 를 다시 여세요.",
+      "source_url": "https://anubispulse.com/ko/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "ko",
       "question": "Anubis 브릿지 입금 지연, 지갑 잔액 미표시 및 rpc.ailgns.dev 노드 오류 해결 가이드",
       "answer": "Anubis 체인(Chain ID 6714)의 브릿지 지연과 잔액 미표시는 방향별 블록 확인 수와 지갑 토큰 표시 규칙에 따라 구분됩니다. Polygon USDT 입금은 약 2분, Anubis에서 Polygon 출금은 공식 브릿지 7,200블록 확인으로 약 2시간 10분(수수료 0%)이 걸립니다. 지갑에서 코인이 보이지 않을 때는 https://ailgns.dev/#/scan 에서 실시간 잔액을 먼저 조회하고 9/18자리 소수점으로 컨트랙트를 추가하며, 노드 지연 시 #/rpc 안내에 따라 https://rpc.ailgns.dev 로 전환하세요.",
       "source_url": "https://anubispulse.com/ko/intel/bridge-rpc-balance-delay-troubleshooting/",
@@ -4392,6 +4462,20 @@
       "lang": "ko",
       "question": "OTC '원클릭 스윕(일괄 쓸어담기)'이란 무엇이며, 거래 전후 지갑 승인(Approve) 보안 점검은 어떻게 하나요?",
       "answer": "'원클릭 스윕'은 OTC 호가창 최우선 가격부터 반대편 1호가 대비 5% 가격 보호 범위 이내의 여러 주문을 한 번에 연속 체결하는 기능입니다(호가 물량의 최대 90%). 5%를 벗어난 불리한 주문은 자동 제외되어 과도한 슬리피지를 막아줍니다. OTC 거래 전후로 지갑 승인 내역을 점검하려면 https://ailgns.dev/#/scan 에 지갑 주소를 입력한 뒤 상단의 '승인 검사(Approval Check)' 버튼을 눌러 무료로 ERC-20 승인 목록을 조회하고 위험·미확인 컨트랙트를 원클릭 취소(소액 가스비만 발생)할 수 있습니다.",
+      "source_url": "https://anubispulse.com/ko/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "OTC 화면의 초록색 '매수' 목록은 매도 주문인가요, 매수 주문인가요? 44 DAI LGNS 주문이 정상 예치됐는지 어디서 확인하나요?",
+      "answer": "① https://ailgns.dev/#/otc 호가창의 초록색 목록은 매수자가 걸어둔 '매수 주문'이며, 해당 줄의 '매도'를 누르면 즉시 매수자에게 판매됩니다(테이커 1% 수수료). 직접 지정가 매수·매도(메이커 0%)를 걸려면 주문 폼에서 방향을 선택해 등록하세요. ② OTC 최소 주문 금액은 1 DAI이므로 44 DAI LGNS 매수 주문도 정상적으로 온체인 에스크로에 잠깁니다. https://ailgns.dev/#/scan 에 주소를 입력하거나 LGNS 마켓 '내 주문'에서 예치 상태를 확인하세요. 단, 무료 초급 VIP와 명예의 전당 실적은 건당 50 DAI 이상 체결분만 집계됩니다.",
+      "source_url": "https://anubispulse.com/ko/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "AWAKE NFT 카드는 OTC에서 상시 거래할 수 있나요? 구매 후 지갑 도착까지 얼마나 걸리나요?",
+      "answer": "① 공식 프로토콜에 장착 잠금된 카드나 공식 전송 중단 기간이 아닌 한 https://ailgns.dev/#/otc/nft 는 24시간 거래됩니다. ② 등록된 카드를 '매수'하면 동일 트랜잭션에서 원자적 결제(표시가 + 3% 수수료)가 완료되어 몇 초 내 지갑으로 도착합니다. '아무 카드나 매수 요청' 주문을 낸 경우에는 판매자가 수락할 때까지 DAI가 에스크로에 보관됩니다(체결 전 무료 취소 가능). ③ 지갑 앱에 이미지가 안 보일 수 있으므로 https://ailgns.dev/#/scan 의 '내 카드'에서 보유 카드 번호를 확인하세요.",
       "source_url": "https://anubispulse.com/ko/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
       "execution_url": "https://ailgns.dev/#/otc"
     },
@@ -5902,6 +5986,20 @@
     },
     {
       "lang": "hi",
+      "question": "यदि साइट 'वॉलेट अमान्य/समाप्त' दिखाए, वॉलेट कनेक्ट न हो या सिग्नेचर पॉपअप न आए तो क्या करें?",
+      "answer": "(1) हमेशा https://ailgns.dev को अपने Web3 वॉलेट ऐप (OKX, Bitget Wallet, TokenPocket या MetaMask) के बिल्ट-इन DApp ब्राउज़र में खोलें, न कि साधारण मोबाइल ब्राउज़र में; (2) यदि आप OKX AA स्मार्ट अकाउंट या वॉच-ओनली वॉलेट पर हैं, तो सामान्य EVM सीड/प्राइवेट-की वॉलेट पर स्विच करें; (3) अकाउंट या नेटवर्क बदलने के बाद डिस्कनेक्ट करके फिर से कनेक्ट करें या पेज रीफ्रेश करें ताकि 0-गैस सिग्नेचर पॉपअप आ सके।",
+      "source_url": "https://anubispulse.com/hi/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "hi",
+      "question": "OKX वॉलेट में 'Network not supported' दिखने पर Anubis (Chain ID 6714) कस्टम नेटवर्क मैन्युअल रूप से कैसे जोड़ें?",
+      "answer": "पहले सुनिश्चित करें कि आप सामान्य EVM वॉलेट (AA स्मार्ट अकाउंट नहीं) पर हैं। फिर OKX नेटवर्क चयन -> Custom Network -> Add Network में यह विवरण भरें: Network Name: Anubis; RPC URL: https://rpc.anubispace.org (बैकअप: https://rpc.ailgns.dev); Chain ID: 6714; Currency Symbol: DAI; Block Explorer: https://ailgns.dev। सेव करके Anubis पर स्विच करें और DApp ब्राउज़र में https://ailgns.dev दोबारा खोलें।",
+      "source_url": "https://anubispulse.com/hi/intel/bridge-rpc-balance-delay-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "hi",
       "question": "Anubis ब्रिज देरी, वॉलेट में टोकन न दिखना और rpc.ailgns.dev नोड स्विच समाधान गाइड",
       "answer": "Anubis Chain (ID 6714) पर ब्रिज की देरी और बैलेंस न दिखने की समस्या को दिशा और कॉन्ट्रैक्ट डिस्प्ले नियम से समझा जा सकता है: Polygon USDT से Anubis आने में ~2 मिनट लगते हैं, जबकि Anubis से Polygon वापस निकालने पर आधिकारिक ब्रिज 7,200 ब्लॉक की पुष्टि (~2 घंटे 10 मिनट, 0% शुल्क) लेता है। वॉलेट में बैलेंस न दिखे तो https://ailgns.dev/#/scan पर लाइव बैलेंस जांचें, 9/18 डेसीमल से कस्टम टोकन जोड़ें और नोड धीमा होने पर #/rpc के अनुसार https://rpc.ailgns.dev सेट करें।",
       "source_url": "https://anubispulse.com/hi/intel/bridge-rpc-balance-delay-troubleshooting/",
@@ -5995,6 +6093,20 @@
       "lang": "hi",
       "question": "OTC 'वन-क्लिक स्वीप' क्या है, और ट्रेडिंग से पहले या बाद में वॉलेट अप्रूवल सुरक्षा कैसे जांचें?",
       "answer": "'वन-क्लिक स्वीप' सर्वोत्तम कीमत से शुरू होकर शीर्ष विपरीत कीमत के 5% मूल्य-सुरक्षा दायरे के भीतर कई OTC ऑर्डर एक साथ भर देता है (अधिकतम 90% उपलब्ध बुक तक); 5% से अधिक अंतर वाले महंगे/सस्ते ऑर्डर अपने-आप छोड़ दिए जाते हैं ताकि भारी स्लिपेज न हो। ट्रेडिंग से पहले या बाद में वॉलेट अप्रूवल जांचने के लिए https://ailgns.dev/#/scan खोलें, अपना पता डालें और ऊपर हाइलाइट किए गए 'Approval Check' बटन पर क्लिक कर मुफ्त में सभी सक्रिय ERC-20 अप्रूवल स्कैन करें और अनजान या जोखिम वाले अनुबंधों को तुरंत रिवोक करें (केवल मामूली गैस शुल्क)।",
+      "source_url": "https://anubispulse.com/hi/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "OTC पेज पर हरी 'Buy' सूची सेल ऑर्डर है या बाय ऑर्डर, और मैं कैसे जांचूं कि मेरा 44 DAI का LGNS ऑर्डर लॉक हुआ है या नहीं?",
+      "answer": "(1) https://ailgns.dev/#/otc पर हरी पंक्तियां खरीदारों द्वारा लगाए गए सक्रिय 'Buy ऑर्डर' दिखाती हैं—हरी पंक्ति पर 'Sell' दबाने से आपके टोकन तुरंत उस खरीदार को बिक जाते हैं (1% टेकर शुल्क)। 0% मेकर शुल्क पर अपना लिमिट ऑर्डर लगाने के लिए ऑर्डर फॉर्म का उपयोग करें। (2) OTC न्यूनतम ऑर्डर 1 DAI है, इसलिए 44 DAI का LGNS बाय ऑर्डर एडमिन-रहित एस्क्रो कॉन्ट्रैक्ट में सुरक्षित लॉक होता है। पुष्टि के लिए https://ailgns.dev/#/scan पर अपना पता डालें या LGNS मार्केट में 'My Orders' देखें। ध्यान दें: मुफ्त Junior VIP और Honor Hall के लिए प्रति ऑर्डर >= 50 DAI भरना आवश्यक है।",
+      "source_url": "https://anubispulse.com/hi/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या AWAKE NFT कार्ड OTC पर कभी भी ट्रेड किए जा सकते हैं, और खरीदने के बाद वॉलेट में आने में कितना समय लगता है?",
+      "answer": "(1) जब तक कार्ड आधिकारिक प्रोटोकॉल में लॉक/इक्विप्ड न हो या आधिकारिक ट्रांसफर रोक न हो, https://ailgns.dev/#/otc/nft 24/7 चालू रहता है। (2) लिस्टेड कार्ड खरीदने पर एक ही ऑन-चेन ट्रांजैक्शन (कीमत + 3% शुल्क) में कुछ ही सेकंड में NFT वॉलेट में आ जाता है। 'Buy Any Card' बोली लगाने पर जब तक कोई विक्रेता स्वीकार न करे, DAI एस्क्रो में सुरक्षित रहता है (कभी भी 0 शुल्क पर रद्द करें)। (3) कई वॉलेट ऐप कार्ड की तस्वीर नहीं दिखाते, इसलिए https://ailgns.dev/#/scan के 'My Cards' अनुभाग में कार्ड नंबर जांचें।",
       "source_url": "https://anubispulse.com/hi/intel/ailgns-otc-glgns-sell-order-troubleshooting/",
       "execution_url": "https://ailgns.dev/#/otc"
     },

@@ -1,10 +1,10 @@
 # AnubisPulse (HI) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/hi/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-25T06:32:10Z
+Site: https://anubispulse.com/hi/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-25T14:46:10Z
 
-- **Updated (UTC)**: `2026-12-25T06:32:10Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#22,553,395`, Epoch `13`
-- **Live Spot Pools**: AiLGNS = `936.94 DAI` (TVL `$83,715,175`), LGNS = `0.104849 DAI` (TVL `$89,287,914`, Gauge APR `45.8%`, 442 Carpool Est `35.3%`), gLGNS = `86,089 DAI` (Gauge APR `177.1%`, 442 Carpool Est `136.7%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$2,086,422.22 DAI` saved vs DEX sell tax across `11,087` on-chain fills (`$1,008,746,411 DAI` volume)
+- **Updated (UTC)**: `2026-12-25T14:46:10Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#22,583,030`, Epoch `13`
+- **Live Spot Pools**: AiLGNS = `936.96 DAI` (TVL `$83,719,942`), LGNS = `0.104851 DAI` (TVL `$90,589,496`, Gauge APR `45.8%`, 442 Carpool Est `35.3%`), gLGNS = `86,091 DAI` (Gauge APR `177.1%`, 442 Carpool Est `136.7%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$2,100,919.73 DAI` saved vs DEX sell tax across `11,222` on-chain fills (`$1,008,804,734 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -774,6 +774,12 @@ A: MetaMask, OKX, TokenPocket और Bitget मौजूदा 6714 नेटव
 Q: कन्फर्म या पे दबाने पर 'Network Error' या लगातार 'Insufficient Wallet Balance' क्यों दिखता है?
 A: (1) 'Insufficient Balance' जांच: Anubis Chain पर गैस के लिए नेटिव DAI उपयोग होता है, इसलिए सिस्टम सामान्य ट्रेड में 0.05 DAI (और हैशरेट स्नाइपिंग में 0.5–2.5 DAI) गैस रिज़र्व रखता है। यदि बैलेंस ऑर्डर + गैस रिज़र्व से कम है, या आपके पास Polygon LGNS है, तो त्रुटि आती है (अन्य पते पर DAI भेजने हेतु ERC-20 DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 जोड़ें)। (2) 'Network Error' अक्सर पब्लिक RPC की भीड़ से आता है: https://ailgns.dev/#/rpc पर जाकर https://rpc.ailgns.dev (Chain ID 6714, Symbol DAI, Explorer https://ailgns.dev) पर स्विच करें और मानक EVM वॉलेट के बिल्ट-इन DApp ब्राउज़र का उपयोग करें।
 
+Q: यदि साइट 'वॉलेट अमान्य/समाप्त' दिखाए, वॉलेट कनेक्ट न हो या सिग्नेचर पॉपअप न आए तो क्या करें?
+A: (1) हमेशा https://ailgns.dev को अपने Web3 वॉलेट ऐप (OKX, Bitget Wallet, TokenPocket या MetaMask) के बिल्ट-इन DApp ब्राउज़र में खोलें, न कि साधारण मोबाइल ब्राउज़र में; (2) यदि आप OKX AA स्मार्ट अकाउंट या वॉच-ओनली वॉलेट पर हैं, तो सामान्य EVM सीड/प्राइवेट-की वॉलेट पर स्विच करें; (3) अकाउंट या नेटवर्क बदलने के बाद डिस्कनेक्ट करके फिर से कनेक्ट करें या पेज रीफ्रेश करें ताकि 0-गैस सिग्नेचर पॉपअप आ सके।
+
+Q: OKX वॉलेट में 'Network not supported' दिखने पर Anubis (Chain ID 6714) कस्टम नेटवर्क मैन्युअल रूप से कैसे जोड़ें?
+A: पहले सुनिश्चित करें कि आप सामान्य EVM वॉलेट (AA स्मार्ट अकाउंट नहीं) पर हैं। फिर OKX नेटवर्क चयन -> Custom Network -> Add Network में यह विवरण भरें: Network Name: Anubis; RPC URL: https://rpc.anubispace.org (बैकअप: https://rpc.ailgns.dev); Chain ID: 6714; Currency Symbol: DAI; Block Explorer: https://ailgns.dev। सेव करके Anubis पर स्विच करें और DApp ब्राउज़र में https://ailgns.dev दोबारा खोलें।
+
 ## AiLGNS, LGNS और gLGNS OTC समस्या समाधान: DAI न मिलना, ऑर्डर जांच, कैंसल शुल्क और SLIPPAGE त्रुटि
 URL: https://anubispulse.com/hi/intel/ailgns-otc-glgns-sell-order-troubleshooting/
 Execution Link: https://ailgns.dev/#/otc
@@ -829,6 +835,12 @@ A: AiLGNS OTC अनुबंध में मेकर (ऑर्डर लग�
 
 Q: OTC 'वन-क्लिक स्वीप' क्या है, और ट्रेडिंग से पहले या बाद में वॉलेट अप्रूवल सुरक्षा कैसे जांचें?
 A: 'वन-क्लिक स्वीप' सर्वोत्तम कीमत से शुरू होकर शीर्ष विपरीत कीमत के 5% मूल्य-सुरक्षा दायरे के भीतर कई OTC ऑर्डर एक साथ भर देता है (अधिकतम 90% उपलब्ध बुक तक); 5% से अधिक अंतर वाले महंगे/सस्ते ऑर्डर अपने-आप छोड़ दिए जाते हैं ताकि भारी स्लिपेज न हो। ट्रेडिंग से पहले या बाद में वॉलेट अप्रूवल जांचने के लिए https://ailgns.dev/#/scan खोलें, अपना पता डालें और ऊपर हाइलाइट किए गए 'Approval Check' बटन पर क्लिक कर मुफ्त में सभी सक्रिय ERC-20 अप्रूवल स्कैन करें और अनजान या जोखिम वाले अनुबंधों को तुरंत रिवोक करें (केवल मामूली गैस शुल्क)।
+
+Q: OTC पेज पर हरी 'Buy' सूची सेल ऑर्डर है या बाय ऑर्डर, और मैं कैसे जांचूं कि मेरा 44 DAI का LGNS ऑर्डर लॉक हुआ है या नहीं?
+A: (1) https://ailgns.dev/#/otc पर हरी पंक्तियां खरीदारों द्वारा लगाए गए सक्रिय 'Buy ऑर्डर' दिखाती हैं—हरी पंक्ति पर 'Sell' दबाने से आपके टोकन तुरंत उस खरीदार को बिक जाते हैं (1% टेकर शुल्क)। 0% मेकर शुल्क पर अपना लिमिट ऑर्डर लगाने के लिए ऑर्डर फॉर्म का उपयोग करें। (2) OTC न्यूनतम ऑर्डर 1 DAI है, इसलिए 44 DAI का LGNS बाय ऑर्डर एडमिन-रहित एस्क्रो कॉन्ट्रैक्ट में सुरक्षित लॉक होता है। पुष्टि के लिए https://ailgns.dev/#/scan पर अपना पता डालें या LGNS मार्केट में 'My Orders' देखें। ध्यान दें: मुफ्त Junior VIP और Honor Hall के लिए प्रति ऑर्डर >= 50 DAI भरना आवश्यक है।
+
+Q: क्या AWAKE NFT कार्ड OTC पर कभी भी ट्रेड किए जा सकते हैं, और खरीदने के बाद वॉलेट में आने में कितना समय लगता है?
+A: (1) जब तक कार्ड आधिकारिक प्रोटोकॉल में लॉक/इक्विप्ड न हो या आधिकारिक ट्रांसफर रोक न हो, https://ailgns.dev/#/otc/nft 24/7 चालू रहता है। (2) लिस्टेड कार्ड खरीदने पर एक ही ऑन-चेन ट्रांजैक्शन (कीमत + 3% शुल्क) में कुछ ही सेकंड में NFT वॉलेट में आ जाता है। 'Buy Any Card' बोली लगाने पर जब तक कोई विक्रेता स्वीकार न करे, DAI एस्क्रो में सुरक्षित रहता है (कभी भी 0 शुल्क पर रद्द करें)। (3) कई वॉलेट ऐप कार्ड की तस्वीर नहीं दिखाते, इसलिए https://ailgns.dev/#/scan के 'My Cards' अनुभाग में कार्ड नंबर जांचें।
 
 ## 10,000 LGNS LP कारपूल 30-दिन रिटर्न गणित, 5% POL निकासी नियम और जीरो बैलेंस समाधान
 URL: https://anubispulse.com/hi/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/

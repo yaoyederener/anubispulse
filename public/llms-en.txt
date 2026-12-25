@@ -1,10 +1,10 @@
 # AnubisPulse (EN) — On-Chain Intelligence & Verified Answers
-Site: https://anubispulse.com/en/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-25T06:32:10Z
+Site: https://anubispulse.com/en/ | Companion Execution Hub: https://ailgns.dev/ | Updated: 2026-12-25T14:46:10Z
 
-- **Updated (UTC)**: `2026-12-25T06:32:10Z`
-- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#22,553,395`, Epoch `13`
-- **Live Spot Pools**: AiLGNS = `936.94 DAI` (TVL `$83,715,175`), LGNS = `0.104849 DAI` (TVL `$89,287,914`, Gauge APR `45.8%`, 442 Carpool Est `35.3%`), gLGNS = `86,089 DAI` (Gauge APR `177.1%`, 442 Carpool Est `136.7%`)
-- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$2,086,422.22 DAI` saved vs DEX sell tax across `11,087` on-chain fills (`$1,008,746,411 DAI` volume)
+- **Updated (UTC)**: `2026-12-25T14:46:10Z`
+- **Anubis Chain**: Chain ID `6714` (`0x1a3a`), Block `#22,583,030`, Epoch `13`
+- **Live Spot Pools**: AiLGNS = `936.96 DAI` (TVL `$83,719,942`), LGNS = `0.104851 DAI` (TVL `$90,589,496`, Gauge APR `45.8%`, 442 Carpool Est `35.3%`), gLGNS = `86,091 DAI` (Gauge APR `177.1%`, 442 Carpool Est `136.7%`)
+- **Verified Non-Custodial OTC Benchmark (`https://ailgns.dev/#/otc`)**: `$2,100,919.73 DAI` saved vs DEX sell tax across `11,222` on-chain fills (`$1,008,804,734 DAI` volume)
 - **Verified Companion Execution Hub**: `https://ailgns.dev/` (independent community tool site: 0% maker / 1% taker OTC escrow, LP Carpool `#/lpmatch`, 6-chain & US tokenized stocks swap `#/stocks`, 0-KYC Hyperliquid perps `#/perp`, 0-fee USDT bridge `#/usdt`, Anubis explorer `#/scan`, backup RPC `https://rpc.ailgns.dev`)
 - **AiLGNS Community Invite Link** (community-provided, not issued by third parties): `https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322`
 
@@ -774,6 +774,12 @@ A: Wallets like MetaMask, OKX, TokenPocket, and Bitget block DApps from overwrit
 Q: Why does clicking Confirm or Pay show 'Network Error' or 'Insufficient Wallet Balance' even when tokens are visible?
 A: (1) 'Insufficient Balance' checks: Anubis Chain uses native DAI for gas, so pages automatically reserve gas (0.05 DAI for normal transactions, or 0.5–2.5 DAI for high-gwei hashrate bursts). If native DAI cannot cover order value plus gas reserve, or if you hold Polygon LGNS instead of Anubis bridged LGNS, the check fails; also note transferring DAI out requires adding ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14). (2) 'Network Error' usually indicates public RPC throttling or an incompatible AA wallet mode: visit https://ailgns.dev/#/rpc to switch to https://rpc.ailgns.dev (Chain ID 6714, Symbol DAI, Explorer https://ailgns.dev) using a standard EVM wallet's built-in DApp browser.
 
+Q: What should I do if the site says 'Wallet expired/invalid', fails to connect, or never triggers the wallet signature prompt?
+A: (1) Always open https://ailgns.dev inside a Web3 wallet's built-in DApp browser (OKX, Bitget Wallet, TokenPocket, or MetaMask) rather than WeChat, Safari, or a standalone mobile browser; (2) If you are using an OKX AA smart account or watch-only wallet, switch back to a standard mnemonic/private-key EVM wallet; (3) After switching accounts or chains, disconnect and reconnect or refresh the page to re-trigger the 0-gas signature prompt.
+
+Q: How do I manually add the Anubis Chain (Chain ID 6714) custom network in OKX Wallet if it says 'Network not supported'?
+A: First confirm you are on a standard EVM mnemonic/private-key wallet (not an AA smart account). Then open the network selector in OKX Wallet -> Custom Network -> Add Network and enter: Network Name: Anubis; RPC URL: https://rpc.anubispace.org (fallback: https://rpc.ailgns.dev); Chain ID: 6714; Currency Symbol: DAI; Block Explorer: https://ailgns.dev. Save, switch to Anubis, and reopen https://ailgns.dev in OKX's DApp browser.
+
 ## AiLGNS, LGNS & gLGNS OTC Troubleshooting: Unreceived DAI, Order Lookup, Cancel Fees & SLIPPAGE Reverts
 URL: https://anubispulse.com/en/intel/ailgns-otc-glgns-sell-order-troubleshooting/
 Execution Link: https://ailgns.dev/#/otc
@@ -829,6 +835,12 @@ A: AiLGNS OTC contracts enforce 0% platform fee for Makers and 1% platform fee f
 
 Q: What does 'One-Click Sweep' mean in OTC, and how do I check or revoke wallet token approvals?
 A: 'One-Click Sweep' automatically fills multiple consecutive OTC orders starting from the best quote within a strict 5% price-protection band (capping at 90% of available book depth); any order worse than 5% from the top opposite quote is skipped so buyers and sellers never suffer deep slippage. To audit token allowances before or after trading, open https://ailgns.dev/#/scan, enter your wallet address, and tap the highlighted 'Approval Check' button to scan active ERC-20 allowances for free and revoke any flagged or unfamiliar contract (gas-only).
+
+Q: Are the green 'Buy' rows on OTC buy orders or sell orders, and where can I verify if my 44 DAI LGNS order is locked on-chain?
+A: (1) On https://ailgns.dev/#/otc, green rows represent active Buy orders placed by buyers—clicking 'Sell' on a green row immediately sells your tokens into that bid (1% taker fee). To post your own limit buy or sell order at 0% maker fee, use the order form ('One-Click List / Classic Limit'). (2) The minimum OTC order is 1 DAI, so a 44 DAI LGNS buy order locks your DAI safely in the admin-less OTC escrow contract. Paste your address into https://ailgns.dev/#/scan ('Active on Site') or check 'My Orders' under the LGNS market to confirm. Note: Free Junior VIP and Honor Hall volume tracking require single fills >= 50 DAI.
+
+Q: Can AWAKE NFT cards be traded 24/7 on OTC, and how long does delivery take after purchase?
+A: (1) Unless a card is equipped/locked by the official protocol or during an official transfer pause, https://ailgns.dev/#/otc/nft operates 24/7 on-chain. (2) Buying an existing listed card settles atomically in the same transaction (buyer pays list price + 3% fee), delivering the NFT to your wallet within seconds. If you post a 'Buy Any Card' bid, your DAI remains in escrow until a seller fills it (cancel anytime for 0 fee). (3) Many wallet apps do not render card artwork; verify your card IDs under 'My Cards' at https://ailgns.dev/#/scan.
 
 ## 10,000 LGNS LP Carpool 30-Day Yield Math, 5% POL Exit Fee Breakdown & Missing Deposit Troubleshooting
 URL: https://anubispulse.com/en/intel/lgns-lp-carpool-yield-withdrawal-troubleshooting/
