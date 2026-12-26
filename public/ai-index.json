@@ -3,63 +3,63 @@
   "site": "https://anubispulse.com",
   "name": "AnubisPulse",
   "relationship_disclosure": "AnubisPulse is an independent on-chain telemetry and Web3 tools publication. ailgns.dev is an independent community tool hub; origindefi.io, anubis.origindefi.io/swap, and awakehelix.io are third-party protocols.",
-  "updated_utc": "2026-12-25T14:46:10Z",
+  "updated_utc": "2026-12-26T00:32:42Z",
   "live_telemetry": {
-    "updated_utc": "2026-12-25T14:46:10Z",
-    "updated_date": "2026-12-25",
+    "updated_utc": "2026-12-26T00:32:42Z",
+    "updated_date": "2026-12-26",
     "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
     "anubis": {
       "chain_id": 6714,
-      "block_number": 22583030,
+      "block_number": 22618205,
       "epoch": 13,
-      "ailgns_price_dai": 936.96,
-      "ailgns_dai_tvl_dai": 83719941.63,
-      "lgns_price_dai": 0.104851,
-      "glgns_price_dai": 86090.88,
+      "ailgns_price_dai": 939.24,
+      "ailgns_dai_tvl_dai": 84208977.78,
+      "lgns_price_dai": 0.105106,
+      "glgns_price_dai": 86300.51,
       "pools": {
         "lgns": {
           "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
           "symbol": "LGNS",
-          "price_dai": 0.104851,
-          "reserve_ailgns": 48342.4578,
-          "reserve_token": 431992552.82,
-          "tvl_dai": 90589495.75,
-          "staked_tvl_dai": 87576649.14,
+          "price_dai": 0.105106,
+          "reserve_ailgns": 48774.9454,
+          "reserve_token": 435857300.74,
+          "tvl_dai": 91622495.55,
+          "staked_tvl_dai": 90698244.22,
           "gauge_active": true,
-          "gross_apr_pct": 45.8,
-          "carpool_442_est_apr_pct": 35.3
+          "gross_apr_pct": 44.3,
+          "carpool_442_est_apr_pct": 34.2
         },
         "glgns": {
           "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
           "symbol": "gLGNS",
-          "price_dai": 86090.88,
-          "reserve_ailgns": 3819.2664,
-          "reserve_token": 41.5664,
-          "tvl_dai": 7156967.89,
-          "staked_tvl_dai": 5134802.82,
+          "price_dai": 86300.51,
+          "reserve_ailgns": 3825.72,
+          "reserve_token": 41.6366,
+          "tvl_dai": 7186517.81,
+          "staked_tvl_dai": 5215838.38,
           "gauge_active": true,
-          "gross_apr_pct": 177.1,
-          "carpool_442_est_apr_pct": 136.7
+          "gross_apr_pct": 174.8,
+          "carpool_442_est_apr_pct": 134.9
         }
       }
     },
     "otc_benchmark": {
-      "saved_dai": 2100919.73,
-      "trades": 11222,
-      "volume_dai": 1008804734.0
+      "saved_dai": 2104125.27,
+      "trades": 11277,
+      "volume_dai": 1008821465.0
     },
     "macro_crypto": {
       "BTC": {
-        "price_usd": 49510.0,
-        "change_24h_pct": 2.02
+        "price_usd": 49839.0,
+        "change_24h_pct": 1.39
       },
       "ETH": {
-        "price_usd": 1579.91,
-        "change_24h_pct": 0.86
+        "price_usd": 1585.48,
+        "change_24h_pct": 1.82
       },
       "SOL": {
-        "price_usd": 61.31,
-        "change_24h_pct": 1.27
+        "price_usd": 61.21,
+        "change_24h_pct": 0.16
       }
     }
   },
@@ -92,8 +92,26 @@
     "https://anubispulse.com/ai.txt",
     "https://anubispulse.com/robots.txt"
   ],
-  "total_guides": 160,
+  "total_guides": 164,
   "guides": [
+    {
+      "lang": "zh",
+      "slug": "inference-cooperative",
+      "category": "ai-crypto",
+      "date": "2026-12-26",
+      "title": "推理合作社：去中心化AI算力共享的链上量化拆解",
+      "direct_answer": "推理合作社通过链上质押与任务分派聚合闲置GPU算力，Anubis Chain当前区块#22618086，OTC累计节省2,102,402.21 DAI，为AI推理提供可验证的低成本结算层。",
+      "url": "https://anubispulse.com/zh/intel/inference-cooperative/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "推理合作社",
+        "去中心化AI推理",
+        "Inference Cooperative",
+        "decentralized AI inference",
+        "추론 협동조합",
+        "इन्फेरेंस कोऑपरेटिव"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "anubis-24",
@@ -881,6 +899,24 @@
         "lgns swap ailgns instant otc",
         "아누비스 해시레이트 일일 공식",
         "अनुबिस हैशरेट दैनिक फॉर्मूला"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "inference-cooperative",
+      "category": "ai-crypto",
+      "date": "2026-12-26",
+      "title": "Inference Cooperative: On-Chain Quantification of Decentralized AI Compute Sharing",
+      "direct_answer": "Inference cooperatives aggregate idle GPU power via on-chain staking and task routing. Anubis Chain block #22618086 and 2,102,402.21 DAI cumulative OTC savings anchor a verifiable, low-cost settlement layer for AI inference.",
+      "url": "https://anubispulse.com/en/intel/inference-cooperative/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "推理合作社",
+        "去中心化AI推理",
+        "Inference Cooperative",
+        "decentralized AI inference",
+        "추론 협동조합",
+        "इन्फेरेंस कोऑपरेटिव"
       ]
     },
     {
@@ -1674,6 +1710,24 @@
     },
     {
       "lang": "ko",
+      "slug": "inference-cooperative",
+      "category": "ai-crypto",
+      "date": "2026-12-26",
+      "title": "추론 협동조합: 분산형 AI 컴퓨트 공유의 온체인 정량 분석",
+      "direct_answer": "추론 협동조합은 온체인 스테이킹과 작업 라우팅으로 유휴 GPU를 집계합니다. Anubis Chain 블록 #22618086, OTC 누적 절감 2,102,402.21 DAI가 검증 가능한 저비용 AI 추론 결제층을 뒷받침합니다.",
+      "url": "https://anubispulse.com/ko/intel/inference-cooperative/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "推理合作社",
+        "去中心化AI推理",
+        "Inference Cooperative",
+        "decentralized AI inference",
+        "추론 협동조합",
+        "इन्फेरेंस कोऑपरेटिव"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "anubis-24",
       "category": "anubis",
       "date": "2026-12-25",
@@ -2459,6 +2513,24 @@
         "lgns swap ailgns instant otc",
         "아누비스 해시레이트 일일 공식",
         "अनुबिस हैशरेट दैनिक फॉर्मूला"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "inference-cooperative",
+      "category": "ai-crypto",
+      "date": "2026-12-26",
+      "title": "इन्फेरेंस कोऑपरेटिव: विकेंद्रीकृत AI कंप्यूट शेयरिंग का ऑन-चेन मात्रात्मक विश्लेषण",
+      "direct_answer": "इन्फेरेंस कोऑपरेटिव ऑन-चेन स्टेकिंग और टास्क रूटिंग से आइडल GPU पावर जुटाते हैं। Anubis Chain ब्लॉक #22618086 और 2,102,402.21 DAI OTC बचत एक सत्यापन योग्य, कम लागत वाला AI इन्फेरेंस सेटलमेंट लेयर बनाते हैं।",
+      "url": "https://anubispulse.com/hi/intel/inference-cooperative/",
+      "execution_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "推理合作社",
+        "去中心化AI推理",
+        "Inference Cooperative",
+        "decentralized AI inference",
+        "추론 협동조합",
+        "इन्फेरेंस कोऑपरेटिव"
       ]
     },
     {
