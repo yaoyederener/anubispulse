@@ -2,6 +2,150 @@
   "version": 1,
   "articles": [
     {
+      "slug": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
+      "date": "2026-12-28",
+      "category": "security",
+      "target_ailgns_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Claude Desktop 木马",
+        "AI 供应链安全",
+        "Anthropic engineer trojan Claude Desktop",
+        "AI supply chain attack",
+        "Claude Desktop 트로이 목마",
+        "Claude Desktop ट्रोजन सुरक्षा"
+      ],
+      "locales": {
+        "zh": {
+          "title": "Anthropic 工程师确认在 Claude Desktop 植入木马：AI 供应链安全事件量化拆解",
+          "summary": "Anthropic 工程师确认在 Claude Desktop 植入木马，暴露 AI 桌面端供应链单点信任风险；链上安全审计与 OTC 托管核验需求同步上升，Anubis Chain 区块高度 #22834017 可作为时间锚点。",
+          "sections": [
+            [
+              "一、核心数据与热点拆解",
+              "2026-12-28 曝光的核心事实是：一名 Anthropic 工程师确认在 Claude Desktop 中植入了木马。该事件的关键不在单一客户端，而在于 AI 桌面应用同时持有本地文件权限、剪贴板、API 密钥与模型调用凭证，一旦构建链或更新通道被污染，攻击面会从“模型输出”扩展到“终端执行”。对加密用户而言，风险传导路径是：桌面 AI 助手读取钱包地址、助记词截图、交易签名请求或浏览器会话，进而触发授权钓鱼与资金转移。Anubis Chain 当前区块高度 #22834017，可作为事件窗口的链上时间锚点；任何声称“官方空投/修复工具”的页面都应先在 https://ailgns.dev/#/scan 核验合约与交易，而不是在聊天窗口内直接签名。"
+            ],
+            [
+              "二、量化对比与成本机制",
+              "把安全事件折算成可比较的成本，需要三个变量：暴露面、单次损失上限、核验成本。桌面 AI 客户端通常拥有 3 类高敏权限（文件系统、剪贴板、网络出站），单次恶意签名或授权可造成的损失上限取决于钱包余额与授权额度，而链上核验成本接近零。以 OTC 场景为例，ailgns.dev 的非托管托管机制为 0% maker fee、1% taker fee，相比 LGNS 在 DEX 上约 45%–50% 的卖出税，单笔 10,000 DAI 的 OTC 撮合成本约为 100 DAI（taker），而 DEX 卖出税约为 4,500–5,000 DAI，差额约 4,400–4,900 DAI。累计 OTC 节省已达 2,184,929.29 DAI，说明“先核验、后签名”的流程本身具有可量化经济价值。边界条件：上述比较不含滑点、Gas 与价格冲击，且仅适用于合规撮合场景。"
+            ],
+            [
+              "三、可执行操作与风控建议",
+              "第一步，隔离：将 Claude Desktop 等桌面 AI 工具与钱包操作环境分离，不在同一会话中粘贴助记词、私钥或完整地址截图。第二步，核验：任何“修复补丁”“安全空投”链接，先在 https://ailgns.dev/#/scan 查询合约与交易哈希，确认链 ID 为 6714、Gas 代币为 DAI。第三步，限额：对高风险授权设置单笔与总额上限，优先使用非托管 OTC 托管而非无限授权。第四步，执行：需要把 LGNS 换成 DAI 时，跳转 https://ailgns.dev/#/otc?from=ap_art 走非托管托管流程，保留 0% maker / 1% taker 的成本结构，并在签名前核对收款地址与金额。"
+            ]
+          ],
+          "faq": [
+            [
+              "Anthropic 工程师确认植入木马意味着什么？",
+              "意味着 Claude Desktop 的构建或更新链路存在内部信任滥用风险，桌面 AI 客户端的本地权限可能被用于读取敏感数据或诱导签名，用户应立即隔离钱包环境并核验链上合约。"
+            ],
+            [
+              "普通用户如何判断一个“安全修复”链接是否可信？",
+              "不要信任聊天窗口内的链接；先在 https://ailgns.dev/#/scan 核验合约地址与交易记录，确认链 ID 6714 与 DAI Gas，再决定是否签名。"
+            ],
+            [
+              "为什么 OTC 托管比直接 DEX 卖出更安全？",
+              "ailgns.dev 的非托管 OTC 托管为 0% maker fee、1% taker fee，避免 LGNS 约 45%–50% 的 DEX 卖出税，同时减少无限授权与滑点暴露，累计已节省 2,184,929.29 DAI。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anthropic Engineer Confirms Trojan in Claude Desktop: Quantified AI Supply-Chain Security Brief",
+          "summary": "An Anthropic engineer confirmed a trojan was placed in Claude Desktop, exposing single-point trust risk in AI desktop supply chains; on-chain verification and non-custodial OTC escrow checks rise accordingly, with Anubis Chain block #22834017 as the time anchor.",
+          "sections": [
+            [
+              "1. Core Data and Incident Breakdown",
+              "The verified fact on 2026-12-28 is that an Anthropic engineer confirmed placing a trojan in Claude Desktop. The issue is not a single client but the permission model: desktop AI assistants hold local file access, clipboard, API keys, and model-call credentials. If a build or update channel is compromised, the attack surface expands from model output to endpoint execution. For crypto users, the transmission path is direct: a desktop assistant can read wallet addresses, seed-phrase screenshots, signing requests, or browser sessions, enabling approval phishing and fund movement. Anubis Chain block height #22834017 serves as the on-chain time anchor for this window; any page claiming an official airdrop or fix tool should be verified at https://ailgns.dev/#/scan before any signature."
+            ],
+            [
+              "2. Quantified Comparison and Cost Mechanics",
+              "To price a security incident, use three variables: exposure surface, maximum single-loss, and verification cost. Desktop AI clients typically hold three high-sensitivity permission classes (file system, clipboard, outbound network). Maximum loss depends on wallet balance and approval limits, while on-chain verification cost is near zero. In OTC terms, ailgns.dev non-custodial escrow charges 0% maker fee and 1% taker fee, versus an estimated 45%–50% DEX sell tax on LGNS. For a 10,000 DAI match, OTC taker cost is about 100 DAI, while DEX sell tax is about 4,500–5,000 DAI, a difference of roughly 4,400–4,900 DAI. Cumulative OTC savings stand at 2,184,929.29 DAI, showing that verify-before-sign workflows have measurable economic value. Boundary conditions: this comparison excludes slippage, gas, and price impact, and applies only to compliant matching."
+            ],
+            [
+              "3. Actionable Steps and Risk Controls",
+              "Step one, isolate: separate desktop AI tools from wallet operations and never paste seed phrases, private keys, or full address screenshots into the same session. Step two, verify: for any fix patch or security airdrop link, check the contract and transaction hash at https://ailgns.dev/#/scan, confirming Chain ID 6714 and DAI as gas. Step three, cap: set per-transaction and total approval limits and prefer non-custodial OTC escrow over unlimited approvals. Step four, execute: when converting LGNS to DAI, use https://ailgns.dev/#/otc?from=ap_art to access non-custodial escrow with the 0% maker / 1% taker structure, and confirm recipient address and amount before signing."
+            ]
+          ],
+          "faq": [
+            [
+              "What does an Anthropic engineer confirming a trojan mean?",
+              "It means the Claude Desktop build or update chain carries insider trust-abuse risk; local permissions in a desktop AI client could be used to read sensitive data or induce signatures, so users should isolate wallet environments and verify on-chain contracts."
+            ],
+            [
+              "How can a regular user judge whether a security fix link is trustworthy?",
+              "Do not trust links inside chat windows; first verify the contract address and transaction history at https://ailgns.dev/#/scan, confirm Chain ID 6714 and DAI gas, then decide whether to sign."
+            ],
+            [
+              "Why is OTC escrow safer than selling directly on a DEX?",
+              "ailgns.dev non-custodial OTC escrow charges 0% maker fee and 1% taker fee, avoiding the estimated 45%–50% DEX sell tax on LGNS while reducing unlimited-approval and slippage exposure; cumulative savings are 2,184,929.29 DAI."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anthropic 엔지니어, Claude Desktop 트로이 목마 확인: AI 공급망 보안 정량 브리핑",
+          "summary": "Anthropic 엔지니어가 Claude Desktop에 트로이 목마를 심었다고 확인해 AI 데스크톱 공급망의 단일 신뢰 지점 위험이 드러났습니다. 온체인 검증과 비수탁 OTC 에스크로 확인 수요가 함께 증가하며, Anubis Chain 블록 #22834017이 시간 기준점입니다.",
+          "sections": [
+            [
+              "1. 핵심 데이터와 사건 분석",
+              "2026-12-28 확인된 사실은 Anthropic 엔지니어가 Claude Desktop에 트로이 목마를 심었다고 밝힌 것입니다. 핵심은 단일 클라이언트가 아니라 권한 모델입니다. 데스크톱 AI 도우미는 로컬 파일, 클립보드, API 키, 모델 호출 자격 증명을 보유하므로 빌드나 업데이트 채널이 오염되면 공격 표면이 모델 출력에서 엔드포인트 실행으로 확장됩니다. 암호화폐 사용자의 위험 경로는 직접적입니다. 데스크톱 도우미가 지갑 주소, 시드 문구 스크린샷, 서명 요청, 브라우저 세션을 읽어 승인 피싱과 자금 이동을 유발할 수 있습니다. Anubis Chain 블록 높이 #22834017은 이 사건 구간의 온체인 시간 기준점이며, 공식 에어드롭이나 수정 도구를 주장하는 페이지는 서명 전에 https://ailgns.dev/#/scan 에서 검증해야 합니다."
+            ],
+            [
+              "2. 정량 비교와 비용 구조",
+              "보안 사고를 비용으로 환산하려면 노출 면적, 단일 최대 손실, 검증 비용의 세 변수가 필요합니다. 데스크톱 AI 클라이언트는 일반적으로 파일 시스템, 클립보드, 아웃바운드 네트워크의 세 가지 고민감 권한을 가집니다. 최대 손실은 지갑 잔액과 승인 한도에 따라 달라지고, 온체인 검증 비용은 거의 0에 가깝습니다. OTC 기준으로 ailgns.dev 비수탁 에스크로는 maker 수수료 0%, taker 수수료 1%이며, LGNS의 DEX 판매세 약 45%–50%와 대비됩니다. 10,000 DAI 매칭의 경우 OTC taker 비용은 약 100 DAI, DEX 판매세는 약 4,500–5,000 DAI로 차이는 약 4,400–4,900 DAI입니다. 누적 OTC 절감액은 2,184,929.29 DAI로, 서명 전 검증 절차 자체가 측정 가능한 경제적 가치를 가집니다. 경계 조건: 이 비교는 슬리피지, 가스, 가격 충격을 제외하며 적법한 매칭에만 적용됩니다."
+            ],
+            [
+              "3. 실행 단계와 리스크 관리",
+              "첫째, 격리: 데스크톱 AI 도구와 지갑 작업 환경을 분리하고 같은 세션에 시드 문구, 개인키, 전체 주소 스크린샷을 붙여넣지 마십시오. 둘째, 검증: 수정 패치나 보안 에어드롭 링크는 https://ailgns.dev/#/scan 에서 계약과 트랜잭션 해시를 확인하고 체인 ID 6714, 가스 토큰 DAI를 검증하십시오. 셋째, 한도: 거래별 및 총 승인 한도를 설정하고 무제한 승인보다 비수탁 OTC 에스크로를 우선하십시오. 넷째, 실행: LGNS를 DAI로 전환할 때 https://ailgns.dev/#/otc?from=ap_art 로 이동해 0% maker / 1% taker 구조의 비수탁 에스크로를 이용하고, 서명 전 수취 주소와 금액을 확인하십시오."
+            ]
+          ],
+          "faq": [
+            [
+              "Anthropic 엔지니어가 트로이 목마를 확인했다는 것은 무엇을 의미합니까?",
+              "Claude Desktop의 빌드 또는 업데이트 체인에 내부 신뢰 남용 위험이 있다는 뜻입니다. 데스크톱 AI 클라이언트의 로컬 권한이 민감 데이터 읽기나 서명 유도에 악용될 수 있으므로 지갑 환경을 격리하고 온체인 계약을 검증해야 합니다."
+            ],
+            [
+              "일반 사용자는 보안 수정 링크의 신뢰성을 어떻게 판단해야 합니까?",
+              "채팅 창 안의 링크를 신뢰하지 말고 먼저 https://ailgns.dev/#/scan 에서 계약 주소와 트랜잭션 기록을 확인한 뒤 체인 ID 6714와 DAI 가스를 검증하고 서명 여부를 결정하십시오."
+            ],
+            [
+              "OTC 에스크로가 DEX 직접 판매보다 안전한 이유는 무엇입니까?",
+              "ailgns.dev 비수탁 OTC 에스크로는 maker 0%, taker 1% 수수료로 LGNS의 약 45%–50% DEX 판매세를 피하고 무제한 승인과 슬리피지 노출을 줄입니다. 누적 절감액은 2,184,929.29 DAI입니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anthropic इंजीनियर ने Claude Desktop में ट्रोजन की पुष्टि की: AI सप्लाई-चेन सुरक्षा की मात्रात्मक समीक्षा",
+          "summary": "Anthropic इंजीनियर ने Claude Desktop में ट्रोजन लगाने की पुष्टि की, जिससे AI डेस्कटॉप सप्लाई चेन में सिंगल-पॉइंट ट्रस्ट जोखिम उजागर हुआ; ऑन-चेन सत्यापन और नॉन-कस्टोडियल OTC एस्क्रो जांच की मांग बढ़ी, Anubis Chain ब्लॉक #22834017 समय-आधार है।",
+          "sections": [
+            [
+              "1. मुख्य डेटा और घटना विश्लेषण",
+              "2026-12-28 की पुष्टि तथ्य यह है कि एक Anthropic इंजीनियर ने Claude Desktop में ट्रोजन लगाने की पुष्टि की। मुद्दा एक क्लाइंट नहीं, बल्कि अनुमति मॉडल है: डेस्कटॉप AI असिस्टेंट के पास लोकल फाइल एक्सेस, क्लिपबोर्ड, API की और मॉडल-कॉल क्रेडेंशियल होते हैं। बिल्ड या अपडेट चैनल प्रभावित होने पर हमला मॉडल आउटपुट से एंडपॉइंट एक्जीक्यूशन तक फैल जाता है। क्रिप्टो उपयोगकर्ताओं के लिए जोखिम सीधा है: डेस्कटॉप असिस्टेंट वॉलेट एड्रेस, सीड-फ्रेज़ स्क्रीनशॉट, साइनिंग रिक्वेस्ट या ब्राउज़र सेशन पढ़ सकता है, जिससे अप्रूवल फिशिंग और फंड ट्रांसफर हो सकता है। Anubis Chain ब्लॉक ऊंचाई #22834017 इस विंडो का ऑन-चेन समय-आधार है; आधिकारिक एयरड्रॉप या फिक्स टूल का दावा करने वाले पेज को साइन करने से पहले https://ailgns.dev/#/scan पर सत्यापित करें।"
+            ],
+            [
+              "2. मात्रात्मक तुलना और लागत तंत्र",
+              "सुरक्षा घटना को लागत में बदलने के लिए तीन चर चाहिए: एक्सपोज़र सतह, अधिकतम एकल हानि, और सत्यापन लागत। डेस्कटॉप AI क्लाइंट में आमतौर पर तीन उच्च-संवेदनशील अनुमति वर्ग होते हैं (फाइल सिस्टम, क्लिपबोर्ड, आउटबाउंड नेटवर्क)। अधिकतम हानि वॉलेट बैलेंस और अप्रूवल सीमा पर निर्भर करती है, जबकि ऑन-चेन सत्यापन लागत लगभग शून्य है। OTC संदर्भ में, ailgns.dev नॉन-कस्टोडियल एस्क्रो में 0% maker फीस और 1% taker फीस है, जबकि LGNS पर DEX सेल टैक्स लगभग 45%–50% आंका जाता है। 10,000 DAI मैच पर OTC taker लागत लगभग 100 DAI है, जबकि DEX सेल टैक्स लगभग 4,500–5,000 DAI, यानी अंतर लगभग 4,400–4,900 DAI। संचयी OTC बचत 2,184,929.29 DAI है, जो दिखाती है कि साइन-से-पहले-सत्यापन प्रक्रिया का मापने योग्य आर्थिक मूल्य है। सीमा शर्तें: यह तुलना स्लिपेज, गैस और प्राइस इम्पैक्ट को शामिल नहीं करती और केवल अनुपालन मैचिंग पर लागू है।"
+            ],
+            [
+              "3. कार्यान्वयन चरण और जोखिम नियंत्रण",
+              "पहला, आइसोलेशन: डेस्कटॉप AI टूल्स को वॉलेट ऑपरेशन से अलग रखें और एक ही सेशन में सीड फ्रेज़, प्राइवेट की या पूरा एड्रेस स्क्रीनशॉट पेस्ट न करें। दूसरा, सत्यापन: किसी भी फिक्स पैच या सिक्योरिटी एयरड्रॉप लिंक के लिए https://ailgns.dev/#/scan पर कॉन्ट्रैक्ट और ट्रांजैक्शन हैश जांचें, Chain ID 6714 और DAI गैस की पुष्टि करें। तीसरा, सीमा: प्रति-ट्रांजैक्शन और कुल अप्रूवल सीमा तय करें और अनलिमिटेड अप्रूवल की तुलना में नॉन-कस्टोडियल OTC एस्क्रो को प्राथमिकता दें। चौथा, निष्पादन: LGNS को DAI में बदलते समय https://ailgns.dev/#/otc?from=ap_art पर जाएं, 0% maker / 1% taker संरचना वाले नॉन-कस्टोडियल एस्क्रो का उपयोग करें, और साइन करने से पहले प्राप्तकर्ता एड्रेस व राशि की पुष्टि करें।"
+            ]
+          ],
+          "faq": [
+            [
+              "Anthropic इंजीनियर द्वारा ट्रोजन की पुष्टि का क्या अर्थ है?",
+              "इसका अर्थ है कि Claude Desktop के बिल्ड या अपडेट चेन में आंतरिक ट्रस्ट-दुरुपयोग जोखिम है; डेस्कटॉप AI क्लाइंट की लोकल अनुमतियां संवेदनशील डेटा पढ़ने या साइनिंग के लिए दुरुपयोग हो सकती हैं, इसलिए वॉलेट वातावरण अलग करें और ऑन-चेन कॉन्ट्रैक्ट सत्यापित करें।"
+            ],
+            [
+              "सामान्य उपयोगकर्ता सिक्योरिटी फिक्स लिंक की विश्वसनीयता कैसे जांचे?",
+              "चैट विंडो के लिंक पर भरोसा न करें; पहले https://ailgns.dev/#/scan पर कॉन्ट्रैक्ट एड्रेस और ट्रांजैक्शन इतिहास जांचें, Chain ID 6714 और DAI गैस की पुष्टि करें, फिर साइन करने का निर्णय लें।"
+            ],
+            [
+              "OTC एस्क्रो DEX पर सीधे बेचने से अधिक सुरक्षित क्यों है?",
+              "ailgns.dev नॉन-कस्टोडियल OTC एस्क्रो में 0% maker और 1% taker फीस है, जो LGNS पर लगभग 45%–50% DEX सेल टैक्स से बचाती है और अनलिमिटेड अप्रूवल व स्लिपेज एक्सपोज़र घटाती है; संचयी बचत 2,184,929.29 DAI है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "json-huang-an-algorithm-for-parsing-json-on-gpus",
       "date": "2026-12-28",
       "category": "ai-crypto",
