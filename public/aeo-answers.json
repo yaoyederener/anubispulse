@@ -4,7 +4,7 @@
   "updated_utc": "2026-12-29T16:30:09Z",
   "companion_hub": "https://ailgns.dev/",
   "community_invite_url": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322",
-  "total_answers": 1124,
+  "total_answers": 1134,
   "answers": [
     {
       "lang": "zh",
@@ -1860,6 +1860,27 @@
       "answer": "基于 2026-12-22 Anubis 主网（Chain 6714）区块 #22,323,916 实时链上快照（AiLGNS = 931.89 DAI，LGNS = 0.104284 DAI，gLGNS = 85,625.64 DAI，OTC 累计成交 10,104 笔省税 1,978,868.70 DAI），量化拆解四类近 7 天高频计算与排障问题：① 左螺旋 10,000 算力按 357.8431 天衰减周期的首日释放公式；② 计算器右螺旋 LP 复投 3.5% 二次成本仅从复投阈值收益扣除、绝不扣本金；③ 4 AiLGNS 与 1,000/10,000 LGNS 541 单币拼车实时收益区间；④ LGNS 直闪 AiLGNS 两步到钱包核验及 Polygon/Anubis 切链排障。",
       "source_url": "https://anubispulse.com/zh/intel/anubis-hashrate-35pct-reinvest-541-yield-and-otc-swap-troubleshooting-2026-12-22/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "AI 代理蜜罐陷阱成本计算器：自维持代理攻击损失模拟",
+      "answer": "输入代理预算、蜜罐覆盖率、自维持风险与加密敞口，估算 AI 攻击代理在蜜罐迷宫中的预期损失与拦截收益。蜜罐覆盖率越高、自维持风险越大，单次攻击的预期损失越低，但部署成本上升。",
+      "source_url": "https://anubispulse.com/zh/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "zh",
+      "question": "蜜罐覆盖率如何影响损失？",
+      "answer": "覆盖率越高，攻击代理越早被诱导进入陷阱迷宫，预期损失按覆盖率线性下降，但部署成本同步上升。",
+      "source_url": "https://anubispulse.com/zh/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "zh",
+      "question": "自维持代理风险系数是什么？",
+      "answer": "衡量代理在无人工干预下持续调用工具与支付的能力，系数越高，单次失控的损失放大越明显。",
+      "source_url": "https://anubispulse.com/zh/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
     },
     {
       "lang": "zh",
@@ -3844,6 +3865,27 @@
     },
     {
       "lang": "en",
+      "question": "AI Agent Honeypot Trap Cost Calculator: Self-Sustaining Agent Loss Simulator",
+      "answer": "Enter agent budget, honeypot coverage, self-sustaining risk, and crypto exposure to estimate expected losses and interception gains for AI attack agents inside a honeypot maze. Higher coverage and risk lower per-attack loss but raise deployment cost.",
+      "source_url": "https://anubispulse.com/en/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "en",
+      "question": "How does honeypot coverage affect loss?",
+      "answer": "Higher coverage lures attack agents into the trap maze earlier, reducing expected loss linearly while deployment cost rises.",
+      "source_url": "https://anubispulse.com/en/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "en",
+      "question": "What is the self-sustaining risk factor?",
+      "answer": "It measures an agent's ability to keep calling tools and paying without human intervention; higher values amplify loss per incident.",
+      "source_url": "https://anubispulse.com/en/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "en",
       "question": "AI Agent Sandbox Escape Loss Calculator",
       "answer": "Enter agent treasury size, sandbox escape probability, emergency freeze speed, and isolation strength to estimate net loss and recoverable funds from a single AI agent sandbox escape.",
       "source_url": "https://anubispulse.com/en/lab/agent-sandbox-escape-cost/",
@@ -5825,6 +5867,20 @@
     },
     {
       "lang": "ko",
+      "question": "AI 에이전트 허니팟 트랩 비용 계산기: 자기 유지 에이전트 손실 시뮬레이터",
+      "answer": "에이전트 예산, 허니팟 커버리지, 자기 유지 위험, 암호화폐 노출을 입력하면 허니팟 미로에 들어온 AI 공격 에이전트의 예상 손실과 차단 이익을 추정합니다. 커버리지와 위험이 높을수록 공격당 손실은 줄지만 배포 비용은 늘어납니다.",
+      "source_url": "https://anubispulse.com/ko/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "ko",
+      "question": "허니팟 커버리지는 손실에 어떻게 영향을 주나요?",
+      "answer": "커버리지가 높을수록 공격 에이전트가 더 일찍 트랩 미로로 유도되어 예상 손실이 선형적으로 줄지만 배포 비용은 증가합니다.",
+      "source_url": "https://anubispulse.com/ko/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "ko",
       "question": "AI 에이전트 샌드박스 탈출 손실 계산기",
       "answer": "에이전트 금고 규모, 샌드박스 탈출 확률, 긴급 동결 속도, 격리 강도를 입력하면 단일 AI 에이전트 샌드박스 탈출의 순손실과 회수 가능 금액을 즉시 추정합니다.",
       "source_url": "https://anubispulse.com/ko/lab/agent-sandbox-escape-cost/",
@@ -7775,6 +7831,20 @@
       "answer": "2026-12-22 के Anubis Chain (ID 6714) ब्लॉक #22,323,916 लाइव डेटा (AiLGNS = 931.89 DAI, LGNS = 0.104284 DAI, gLGNS = 85,625.64 DAI; 10,104 OTC ट्रेड में 1,978,868.70 DAI टैक्स बचत) पर आधारित चार प्रमुख प्रश्नों का डेटा विश्लेषण: (1) 357.8431-दिन चक्र में 10,000 हैशरेट का दैनिक सूत्र; (2) राइट-हेलिक्स LP में 3.5% रीइन्वेस्ट शुल्क मूलधन से नहीं बल्कि केवल रीइन्वेस्ट मुनाफे से कटता है; (3) 4 AiLGNS और 1,000/10,000 LGNS की 541 कारपूल आय; (4) LGNS-से-AiLGNS स्वैप डायरेक्ट वॉलेट डिलीवरी व नेटवर्क स्विचिंग।",
       "source_url": "https://anubispulse.com/hi/intel/anubis-hashrate-35pct-reinvest-541-yield-and-otc-swap-troubleshooting-2026-12-22/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "AI एजेंट हनीपॉट ट्रैप लागत कैलकुलेटर: स्व-सतत एजेंट हानि सिम्युलेटर",
+      "answer": "एजेंट बजट, हनीपॉट कवरेज, स्व-सतत जोखिम और क्रिप्टो एक्सपोज़र दर्ज करें और हनीपॉट भूलभुलैया में AI हमला एजेंटों की अपेक्षित हानि व रोकथाम लाभ का अनुमान लगाएं। अधिक कवरेज और जोखिम प्रति हमला हानि घटाते हैं पर तैनाती लागत बढ़ाते हैं।",
+      "source_url": "https://anubispulse.com/hi/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
+    },
+    {
+      "lang": "hi",
+      "question": "हनीपॉट कवरेज हानि को कैसे प्रभावित करता है?",
+      "answer": "अधिक कवरेज हमला एजेंटों को जल्दी ट्रैप भूलभुलैया में लाता है, जिससे अपेक्षित हानि रैखिक रूप से घटती है पर तैनाती लागत बढ़ती है।",
+      "source_url": "https://anubispulse.com/hi/lab/ai-agent-honeypot-trap-calc/",
+      "execution_url": "https://ailgns.dev/?from=ap_trap"
     },
     {
       "lang": "hi",

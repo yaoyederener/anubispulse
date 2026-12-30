@@ -1,8 +1,149 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-24T03:02:31Z",
+  "updated_utc": "2026-12-30T03:03:07Z",
   "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
   "products": [
+    {
+      "slug": "ai-agent-honeypot-trap-calc",
+      "kind": "custom_calc",
+      "category": "ai-crypto",
+      "date": "2026-12-30",
+      "council_sponsors": [
+        "Grok 4.7",
+        "DeepSeek V4 Pro",
+        "Meta Muse Spark 1.3"
+      ],
+      "from_tag": "ap_trap",
+      "cta_url": "https://ailgns.dev/?from=ap_trap",
+      "pro_dai": 1,
+      "output_multiplier": 0.45,
+      "inputs": [
+        {
+          "id": "agent_budget",
+          "label": {
+            "zh": "AI 代理月度预算",
+            "en": "AI Agent Monthly Budget",
+            "ko": "AI 에이전트 월 예산",
+            "hi": "AI एजेंट मासिक बजट"
+          },
+          "min": 100,
+          "max": 50000,
+          "step": 100,
+          "default": 5000,
+          "unit": "USD"
+        },
+        {
+          "id": "honeypot_coverage",
+          "label": {
+            "zh": "蜜罐陷阱覆盖率",
+            "en": "Honeypot Trap Coverage",
+            "ko": "허니팟 트랩 커버리지",
+            "hi": "हनीपॉट ट्रैप कवरेज"
+          },
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 20,
+          "unit": "%"
+        },
+        {
+          "id": "self_sustain_risk",
+          "label": {
+            "zh": "自维持代理风险系数",
+            "en": "Self-Sustaining Agent Risk",
+            "ko": "자기 유지 에이전트 위험",
+            "hi": "स्व-सतत एजेंट जोखिम"
+          },
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 35,
+          "unit": "%"
+        },
+        {
+          "id": "crypto_exposure",
+          "label": {
+            "zh": "加密资产敞口",
+            "en": "Crypto Exposure",
+            "ko": "암호화폐 노출",
+            "hi": "क्रिप्टो एक्सपोज़र"
+          },
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 60,
+          "unit": "%"
+        }
+      ],
+      "keywords": [
+        "AI代理蜜罐陷阱计算器",
+        "AI agent honeypot trap calculator",
+        "AI 에이전트 허니팟 트랩 계산기",
+        "AI एजेंट हनीपॉट ट्रैप कैलकुलेटर"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI 代理蜜罐陷阱成本计算器：自维持代理攻击损失模拟",
+          "shortName": "蜜罐陷阱计算器",
+          "summary": "输入代理预算、蜜罐覆盖率、自维持风险与加密敞口，估算 AI 攻击代理在蜜罐迷宫中的预期损失与拦截收益。蜜罐覆盖率越高、自维持风险越大，单次攻击的预期损失越低，但部署成本上升。",
+          "ctaLabel": "获取蜜罐防御方案",
+          "ctaNote": "基于你的参数生成代理陷阱部署建议",
+          "faq": [
+            [
+              "蜜罐覆盖率如何影响损失？",
+              "覆盖率越高，攻击代理越早被诱导进入陷阱迷宫，预期损失按覆盖率线性下降，但部署成本同步上升。"
+            ],
+            [
+              "自维持代理风险系数是什么？",
+              "衡量代理在无人工干预下持续调用工具与支付的能力，系数越高，单次失控的损失放大越明显。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI Agent Honeypot Trap Cost Calculator: Self-Sustaining Agent Loss Simulator",
+          "shortName": "Honeypot Trap Calc",
+          "summary": "Enter agent budget, honeypot coverage, self-sustaining risk, and crypto exposure to estimate expected losses and interception gains for AI attack agents inside a honeypot maze. Higher coverage and risk lower per-attack loss but raise deployment cost.",
+          "ctaLabel": "Get Honeypot Defense Plan",
+          "ctaNote": "Generate agent trap deployment advice from your parameters",
+          "faq": [
+            [
+              "How does honeypot coverage affect loss?",
+              "Higher coverage lures attack agents into the trap maze earlier, reducing expected loss linearly while deployment cost rises."
+            ],
+            [
+              "What is the self-sustaining risk factor?",
+              "It measures an agent's ability to keep calling tools and paying without human intervention; higher values amplify loss per incident."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 에이전트 허니팟 트랩 비용 계산기: 자기 유지 에이전트 손실 시뮬레이터",
+          "shortName": "허니팟 트랩 계산기",
+          "summary": "에이전트 예산, 허니팟 커버리지, 자기 유지 위험, 암호화폐 노출을 입력하면 허니팟 미로에 들어온 AI 공격 에이전트의 예상 손실과 차단 이익을 추정합니다. 커버리지와 위험이 높을수록 공격당 손실은 줄지만 배포 비용은 늘어납니다.",
+          "ctaLabel": "허니팟 방어 계획 받기",
+          "ctaNote": "입력한 파라미터로 에이전트 트랩 배포 조언 생성",
+          "faq": [
+            [
+              "허니팟 커버리지는 손실에 어떻게 영향을 주나요?",
+              "커버리지가 높을수록 공격 에이전트가 더 일찍 트랩 미로로 유도되어 예상 손실이 선형적으로 줄지만 배포 비용은 증가합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI एजेंट हनीपॉट ट्रैप लागत कैलकुलेटर: स्व-सतत एजेंट हानि सिम्युलेटर",
+          "shortName": "हनीपॉट ट्रैप कैलकुलेटर",
+          "summary": "एजेंट बजट, हनीपॉट कवरेज, स्व-सतत जोखिम और क्रिप्टो एक्सपोज़र दर्ज करें और हनीपॉट भूलभुलैया में AI हमला एजेंटों की अपेक्षित हानि व रोकथाम लाभ का अनुमान लगाएं। अधिक कवरेज और जोखिम प्रति हमला हानि घटाते हैं पर तैनाती लागत बढ़ाते हैं।",
+          "ctaLabel": "हनीपॉट रक्षा योजना प्राप्त करें",
+          "ctaNote": "अपने पैरामीटर से एजेंट ट्रैप तैनाती सलाह बनाएं",
+          "faq": [
+            [
+              "हनीपॉट कवरेज हानि को कैसे प्रभावित करता है?",
+              "अधिक कवरेज हमला एजेंटों को जल्दी ट्रैप भूलभुलैया में लाता है, जिससे अपेक्षित हानि रैखिक रूप से घटती है पर तैनाती लागत बढ़ती है।"
+            ]
+          ]
+        }
+      }
+    },
     {
       "slug": "agent-sandbox-escape-cost",
       "kind": "custom_calc",
