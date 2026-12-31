@@ -3,63 +3,63 @@
   "site": "https://anubispulse.com",
   "name": "AnubisPulse",
   "relationship_disclosure": "AnubisPulse is an independent on-chain telemetry and Web3 tools publication. ailgns.dev is an independent community tool hub; origindefi.io, anubis.origindefi.io/swap, and awakehelix.io are third-party protocols.",
-  "updated_utc": "2026-12-29T16:30:09Z",
+  "updated_utc": "2026-12-31T14:46:41Z",
   "live_telemetry": {
-    "updated_utc": "2026-12-29T16:30:09Z",
-    "updated_date": "2026-12-29",
+    "updated_utc": "2026-12-31T14:46:41Z",
+    "updated_date": "2026-12-31",
     "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
     "anubis": {
       "chain_id": 6714,
-      "block_number": 22934734,
+      "block_number": 23101256,
       "epoch": 14,
-      "ailgns_price_dai": 946.25,
-      "ailgns_dai_tvl_dai": 86101820.81,
-      "lgns_price_dai": 0.105891,
-      "glgns_price_dai": 86944.8,
+      "ailgns_price_dai": 948.92,
+      "ailgns_dai_tvl_dai": 86609261.92,
+      "lgns_price_dai": 0.106189,
+      "glgns_price_dai": 87189.74,
       "pools": {
         "lgns": {
           "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
           "symbol": "LGNS",
-          "price_dai": 0.105891,
-          "reserve_ailgns": 52832.5354,
-          "reserve_token": 472116290.68,
-          "tvl_dai": 99985499.34,
-          "staked_tvl_dai": 99441241.13,
+          "price_dai": 0.106189,
+          "reserve_ailgns": 54932.9851,
+          "reserve_token": 490886098.02,
+          "tvl_dai": 104253477.49,
+          "staked_tvl_dai": 101736025.45,
           "gauge_active": true,
-          "gross_apr_pct": 42.6,
-          "carpool_442_est_apr_pct": 32.9
+          "gross_apr_pct": 41.7,
+          "carpool_442_est_apr_pct": 32.2
         },
         "glgns": {
           "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
           "symbol": "gLGNS",
-          "price_dai": 86944.8,
-          "reserve_ailgns": 3913.722,
-          "reserve_token": 42.5943,
-          "tvl_dai": 7406713.44,
-          "staked_tvl_dai": 5436378.19,
+          "price_dai": 87189.74,
+          "reserve_ailgns": 3971.1884,
+          "reserve_token": 43.2198,
+          "tvl_dai": 7536641.17,
+          "staked_tvl_dai": 5486681.03,
           "gauge_active": true,
-          "gross_apr_pct": 135.3,
-          "carpool_442_est_apr_pct": 104.5
+          "gross_apr_pct": 134.5,
+          "carpool_442_est_apr_pct": 103.8
         }
       }
     },
     "otc_benchmark": {
-      "saved_dai": 2249303.77,
-      "trades": 12330,
-      "volume_dai": 1009330841.0
+      "saved_dai": 2329863.76,
+      "trades": 12885,
+      "volume_dai": 1009640709.0
     },
     "macro_crypto": {
       "BTC": {
-        "price_usd": 48112.0,
-        "change_24h_pct": -0.32
+        "price_usd": 50924.0,
+        "change_24h_pct": 4.23
       },
       "ETH": {
-        "price_usd": 1541.8,
-        "change_24h_pct": 0.56
+        "price_usd": 1641.32,
+        "change_24h_pct": 3.82
       },
       "SOL": {
-        "price_usd": 59.56,
-        "change_24h_pct": 1.73
+        "price_usd": 62.31,
+        "change_24h_pct": 3.12
       }
     }
   },
@@ -92,8 +92,30 @@
     "https://anubispulse.com/ai.txt",
     "https://anubispulse.com/robots.txt"
   ],
-  "total_guides": 204,
+  "total_guides": 208,
   "guides": [
+    {
+      "lang": "zh",
+      "slug": "anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31",
+      "category": "anubis",
+      "date": "2026-12-31",
+      "title": "Anubis Epoch 14 LGNS 池破 1.042 亿 DAI、5,100 gwei 销毁抢算力实测与 gasDAI / 5% POL 排障（区块 #23,101,256）",
+      "direct_answer": "基于 2026-12-31T14:46:41Z Anubis 主网（Chain ID 6714）区块 #23,101,256（Epoch 14）实盘快照：AiLGNS/LGNS 池正式突破 1 亿关口达 104,253,477.49 DAI，三大核心池合并 TVL 升至 198,399,380.58 DAI，OTC 累计省税 2,329,863.76 DAI（12,885 笔）。本文同步量化拆解 12 月 31 日上线的「LGNS 销毁 · 自动抢」5,100 gwei 气价实测（62/62 全中 vs 低价 6/38）、0x9E68…8C1b 合约核验、gasDAI 与 ERC-20 DAI 差异及 LP 拼车 5% POL 撤出估算。",
+      "url": "https://anubispulse.com/zh/intel/anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis Epoch 14 LGNS 池破 1 亿 DAI 10425 万",
+        "LGNS 销毁自动抢 5100 gwei 矿工费与 8c1b 合约核验",
+        "LP 拼车 10000 LGNS 5% POL 扣费测算与 gasDAI 排障",
+        "Anubis Epoch 14 104.25M LGNS pool 5100 gwei auto-snipe",
+        "PowerLedger 0x9E68 8C1b gasDAI vs ERC-20 DAI",
+        "LP carpool 5% POL exit calculation and queue check",
+        "Anubis Epoch 14 LGNS 풀 1억425만 DAI 5100 gwei 자동 참여",
+        "Anubis 8c1b 컨트랙트 검증 gasDAI 및 5% POL 계산",
+        "Anubis Epoch 14 LGNS पूल 104.25M DAI 5100 gwei ऑटो-स्नाइप",
+        "PowerLedger 8c1b सत्यापन gasDAI और 5% POL निकासी गणना"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "anubis-193m-tvl-lgns-100m-threshold-epoch14-and-otc-2249k-saved-2026-12-29",
@@ -1101,6 +1123,28 @@
         "lgns swap ailgns instant otc",
         "아누비스 해시레이트 일일 공식",
         "अनुबिस हैशरेट दैनिक फॉर्मूला"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31",
+      "category": "anubis",
+      "date": "2026-12-31",
+      "title": "Anubis Epoch 14 LGNS Pool Crosses 104.25M DAI, 5,100 Gwei Auto-Snipe Telemetry & gasDAI / 5% POL Troubleshooting (Block #23,101,256)",
+      "direct_answer": "Anchored at Anubis Mainnet (Chain ID 6714) block #23,101,256 (Epoch 14, 2026-12-31T14:46:41Z): AiLGNS/LGNS crossed 100M to reach 104,253,477.49 DAI, lifting combined three-pool TVL to 198,399,380.58 DAI while non-custodial OTC savings hit 2,329,863.76 DAI across 12,885 fills. We verify the 0x9E68...8C1b PowerLedger contract, benchmark the 2026-12-31 5,100 gwei auto-snipe upgrade (62/62 filled vs 6/38 at minimum gas), and clarify gasDAI vs ERC-20 DAI and 5% POL LP withdrawal math.",
+      "url": "https://anubispulse.com/en/intel/anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis Epoch 14 LGNS 池破 1 亿 DAI 10425 万",
+        "LGNS 销毁自动抢 5100 gwei 矿工费与 8c1b 合约核验",
+        "LP 拼车 10000 LGNS 5% POL 扣费测算与 gasDAI 排障",
+        "Anubis Epoch 14 104.25M LGNS pool 5100 gwei auto-snipe",
+        "PowerLedger 0x9E68 8C1b gasDAI vs ERC-20 DAI",
+        "LP carpool 5% POL exit calculation and queue check",
+        "Anubis Epoch 14 LGNS 풀 1억425만 DAI 5100 gwei 자동 참여",
+        "Anubis 8c1b 컨트랙트 검증 gasDAI 및 5% POL 계산",
+        "Anubis Epoch 14 LGNS पूल 104.25M DAI 5100 gwei ऑटो-स्नाइप",
+        "PowerLedger 8c1b सत्यापन gasDAI और 5% POL निकासी गणना"
       ]
     },
     {
@@ -2114,6 +2158,28 @@
     },
     {
       "lang": "ko",
+      "slug": "anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31",
+      "category": "anubis",
+      "date": "2026-12-31",
+      "title": "Anubis Epoch 14 LGNS 풀 1억425만 DAI 돌파·5,100 gwei 소각 자동 참여 실측 및 gasDAI/5% POL 점검 (블록 #23,101,256)",
+      "direct_answer": "2026-12-31T14:46:41Z Anubis 메인넷(Chain ID 6714) 블록 #23,101,256(Epoch 14) 기준 AiLGNS/LGNS 풀이 104,253,477.49 DAI로 1억 달러를 돌파했고 3대 풀 합산 TVL은 198,399,380.58 DAI, OTC 누적 절감액은 12,885건 기준 2,329,863.76 DAI입니다. 12월 31일 적용된 5,100 gwei 자동 소각 실측(62/62 전원 체결 vs 최저가 6/38), 0x9E68…8C1b 컨트랙트 검증, gasDAI 구분 및 LP 5% POL 계산법을 정리합니다.",
+      "url": "https://anubispulse.com/ko/intel/anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis Epoch 14 LGNS 池破 1 亿 DAI 10425 万",
+        "LGNS 销毁自动抢 5100 gwei 矿工费与 8c1b 合约核验",
+        "LP 拼车 10000 LGNS 5% POL 扣费测算与 gasDAI 排障",
+        "Anubis Epoch 14 104.25M LGNS pool 5100 gwei auto-snipe",
+        "PowerLedger 0x9E68 8C1b gasDAI vs ERC-20 DAI",
+        "LP carpool 5% POL exit calculation and queue check",
+        "Anubis Epoch 14 LGNS 풀 1억425만 DAI 5100 gwei 자동 참여",
+        "Anubis 8c1b 컨트랙트 검증 gasDAI 및 5% POL 계산",
+        "Anubis Epoch 14 LGNS पूल 104.25M DAI 5100 gwei ऑटो-स्नाइप",
+        "PowerLedger 8c1b सत्यापन gasDAI और 5% POL निकासी गणना"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "anubis-193m-tvl-lgns-100m-threshold-epoch14-and-otc-2249k-saved-2026-12-29",
       "category": "anubis",
       "date": "2026-12-29",
@@ -3119,6 +3185,28 @@
         "lgns swap ailgns instant otc",
         "아누비스 해시레이트 일일 공식",
         "अनुबिस हैशरेट दैनिक फॉर्मूला"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31",
+      "category": "anubis",
+      "date": "2026-12-31",
+      "title": "Anubis Epoch 14 LGNS पूल 104.25M DAI के पार, 5,100 Gwei ऑटो-स्नाइप डेटा और gasDAI / 5% POL निवारण (ब्लॉक #23,101,256)",
+      "direct_answer": "2026-12-31T14:46:41Z Anubis मेननेट (Chain ID 6714) ब्लॉक #23,101,256 (Epoch 14) के लाइव स्नैपशॉट के अनुसार AiLGNS/LGNS पूल 100M की सीमा पार कर 104,253,477.49 DAI पर पहुंच गया और तीनों कोर पूल का कुल TVL 198,399,380.58 DAI तथा OTC बचत 12,885 ट्रेड में 2,329,863.76 DAI हो गई। यह रिपोर्ट 5,100 gwei ऑटो-स्नाइप (62/62 बनाम 6/38), 0x9E68…8C1b कॉन्ट्रैक्ट सत्यापन, gasDAI बनाम ERC-20 DAI और 5% POL LP निकासी गणना स्पष्ट करती है।",
+      "url": "https://anubispulse.com/hi/intel/anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis Epoch 14 LGNS 池破 1 亿 DAI 10425 万",
+        "LGNS 销毁自动抢 5100 gwei 矿工费与 8c1b 合约核验",
+        "LP 拼车 10000 LGNS 5% POL 扣费测算与 gasDAI 排障",
+        "Anubis Epoch 14 104.25M LGNS pool 5100 gwei auto-snipe",
+        "PowerLedger 0x9E68 8C1b gasDAI vs ERC-20 DAI",
+        "LP carpool 5% POL exit calculation and queue check",
+        "Anubis Epoch 14 LGNS 풀 1억425만 DAI 5100 gwei 자동 참여",
+        "Anubis 8c1b 컨트랙트 검증 gasDAI 및 5% POL 계산",
+        "Anubis Epoch 14 LGNS पूल 104.25M DAI 5100 gwei ऑटो-स्नाइप",
+        "PowerLedger 8c1b सत्यापन gasDAI और 5% POL निकासी गणना"
       ]
     },
     {
