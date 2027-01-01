@@ -23,6 +23,22 @@ INDEXNOW_KEY = "anubispulse-indexnow-9e4a7c2d1b6f3850"
 LANGS = ("zh", "en", "ko", "hi")
 HREFLANG = {"zh": "zh-Hans", "en": "en", "ko": "ko", "hi": "hi"}
 
+MARKET_ASSETS = [
+    ("ailgns", "AiLGNS", "AiLGNS (Anubis 6714 Core Pool Asset)"),
+    ("lgns", "LGNS", "Origin LGNS (Anubis Bridged / Polygon)"),
+    ("glgns", "gLGNS", "Governance LGNS (High-APR Gauge Pool)"),
+    ("bitcoin", "BTC", "Bitcoin (Global Crypto Benchmark)"),
+    ("ethereum", "ETH", "Ethereum (Smart Contract Layer 1)"),
+    ("tether", "USDT", "Tether USD (Multi-Chain Stablecoin)"),
+    ("solana", "SOL", "Solana (High-Throughput Layer 1)"),
+    ("bnb", "BNB", "BNB (BNB Smart Chain)"),
+    ("xrp", "XRP", "XRP (XRP Ledger Settlement Asset)"),
+    ("usd-coin", "USDC", "USD Coin (Regulated USD Stablecoin)"),
+    ("chainlink", "LINK", "Chainlink (Decentralized Oracle & CCIP)"),
+    ("bittensor", "TAO", "Bittensor (Decentralized AI Subnets)"),
+    ("uniswap", "UNI", "Uniswap (Multichain AMM DEX)"),
+]
+
 AI_AGENTS = [
     "GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot",
     "Claude-SearchBot", "Claude-User", "Googlebot", "Google-Extended", "Bytespider",
@@ -166,11 +182,18 @@ Updated-UTC: {upd}
         "",
         "## Live On-Chain Telemetry Snapshot",
         telemetry_md,
-        "## Language Hubs & Free Tools",
-        f"- [Chinese Hub (中文)]({ORIGIN}/zh/) | [Free Tools]({ORIGIN}/zh/tools/) | [Dispatches]({ORIGIN}/zh/intel/)",
-        f"- [English Hub]({ORIGIN}/en/) | [Free Tools]({ORIGIN}/en/tools/) | [Dispatches]({ORIGIN}/en/intel/)",
-        f"- [Korean Hub (한국어)]({ORIGIN}/ko/) | [Free Tools]({ORIGIN}/ko/tools/) | [Dispatches]({ORIGIN}/ko/intel/)",
-        f"- [Hindi Hub (हिन्दी)]({ORIGIN}/hi/) | [Free Tools]({ORIGIN}/hi/tools/) | [Dispatches]({ORIGIN}/hi/intel/)",
+        "## Language Hubs, CoinMarket & Free Tools",
+        f"- [Root CoinMarket Hub (/market/)]({ORIGIN}/market/) — SEO · GEO · AEO Crypto Rankings, Converter & Coin Comparison",
+        f"- [Chinese Hub (中文)]({ORIGIN}/zh/) | [CoinMarket 行情榜]({ORIGIN}/zh/market/) | [Free Tools]({ORIGIN}/zh/tools/) | [Dispatches]({ORIGIN}/zh/intel/)",
+        f"- [English Hub]({ORIGIN}/en/) | [CoinMarket]({ORIGIN}/en/market/) | [Free Tools]({ORIGIN}/en/tools/) | [Dispatches]({ORIGIN}/en/intel/)",
+        f"- [Korean Hub (한국어)]({ORIGIN}/ko/) | [CoinMarket]({ORIGIN}/ko/market/) | [Free Tools]({ORIGIN}/ko/tools/) | [Dispatches]({ORIGIN}/ko/intel/)",
+        f"- [Hindi Hub (हिन्दी)]({ORIGIN}/hi/) | [CoinMarket]({ORIGIN}/hi/market/) | [Free Tools]({ORIGIN}/hi/tools/) | [Dispatches]({ORIGIN}/hi/intel/)",
+        "",
+        "## CoinMarket Canonical Entity Pages (SEO / GEO / AEO)",
+        *[
+            f"- [{sym} — {label}]({ORIGIN}/en/market/{slug}/) ([中文]({ORIGIN}/zh/market/{slug}/))"
+            for slug, sym, label in MARKET_ASSETS
+        ],
         "",
         "## Machine-Readable AI Corpora",
         f"- [Chinese Full Corpus]({ORIGIN}/llms-zh.txt)",
@@ -296,6 +319,21 @@ Updated-UTC: {upd}
                     "source_url": lurl,
                     "execution_url": lp.get("cta_url") or f"{AILGNS}/",
                 })
+        for slug, sym, label in MARKET_ASSETS:
+            murl = f"{ORIGIN}/{lang}/market/{slug}/"
+            l_lines.extend([
+                f"## [CoinMarket Entity] {sym} — {label}",
+                f"URL: {murl}",
+                f"Market Hub: {ORIGIN}/{lang}/market/",
+                "",
+            ])
+        aeo_answers.append({
+            "lang": lang,
+            "question": f"Where can I view live Anubis Chain (6714) & global crypto market cap rankings, converter and entity profiles ({lang})?",
+            "answer": f"AnubisPulse CoinMarket ({ORIGIN}/{lang}/market/) publishes SSR-verified Anubis Chain (AiLGNS, LGNS, gLGNS) and global crypto rankings (BTC, ETH, SOL, BNB, XRP, USDT, USDC, LINK, TAO, UNI) with live fiat conversion and coin-vs-coin comparison.",
+            "source_url": f"{ORIGIN}/{lang}/market/",
+            "execution_url": f"{AILGNS}/#/otc",
+        })
         lang_body = "\n".join(l_lines) + "\n"
         write(f"llms-{lang}.txt", lang_body)
         full_chunks.append(lang_body)
@@ -407,6 +445,14 @@ Updated-UTC: {upd}
                         "dateModified": upd,
                         "creator": {"@id": f"{ORIGIN}/#org"},
                     },
+                    {
+                        "@type": "CollectionPage",
+                        "@id": f"{ORIGIN}/#market",
+                        "name": "AnubisPulse Crypto & Anubis Chain (6714) CoinMarket Rankings",
+                        "url": f"{ORIGIN}/market/",
+                        "inLanguage": ["zh-Hans", "en", "ko", "hi"],
+                        "dateModified": upd,
+                    },
                 ],
             },
             ensure_ascii=False,
@@ -440,6 +486,16 @@ Updated-UTC: {upd}
     tools_alts = {"x-default": f"{ORIGIN}/en/tools/", **{HREFLANG[l]: f"{ORIGIN}/{l}/tools/" for l in LANGS}}
     for l in LANGS:
         add_sm(f"{ORIGIN}/{l}/tools/", tools_alts, upd_date, "0.9")
+
+    market_alts = {"x-default": f"{ORIGIN}/en/market/", **{HREFLANG[l]: f"{ORIGIN}/{l}/market/" for l in LANGS}}
+    add_sm(f"{ORIGIN}/market/", market_alts, upd_date, "0.95")
+    for l in LANGS:
+        add_sm(f"{ORIGIN}/{l}/market/", market_alts, upd_date, "0.95")
+
+    for slug, _sym, _label in MARKET_ASSETS:
+        coin_alts = {"x-default": f"{ORIGIN}/en/market/{slug}/", **{HREFLANG[l]: f"{ORIGIN}/{l}/market/{slug}/" for l in LANGS}}
+        for l in LANGS:
+            add_sm(f"{ORIGIN}/{l}/market/{slug}/", coin_alts, upd_date, "0.85")
 
     lab_alts = {"x-default": f"{ORIGIN}/en/lab/", **{HREFLANG[l]: f"{ORIGIN}/{l}/lab/" for l in LANGS}}
     for l in LANGS:

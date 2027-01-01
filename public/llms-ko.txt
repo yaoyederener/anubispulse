@@ -1421,3 +1421,55 @@ Summary: GPT-6.3 Astra, Claude Fable 5.2, Grok 4.7, DeepSeek V4 Pro, Gemini 4 Ne
 URL: https://anubispulse.com/ko/lab/perp-stress-otc-calc/
 Summary: BTC, ETH, SOL, NEAR, PAXG 실시간 시세로 1x~50x 레버리지 청산가와 -30% 급락 시나리오 손익을 10초 만에 계산하고, DEX 매도세 대비 비수탁 OTC 실수령 DAI 차이를 확인하세요.
 
+## [CoinMarket Entity] AiLGNS — AiLGNS (Anubis 6714 Core Pool Asset)
+URL: https://anubispulse.com/ko/market/ailgns/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] LGNS — Origin LGNS (Anubis Bridged / Polygon)
+URL: https://anubispulse.com/ko/market/lgns/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] gLGNS — Governance LGNS (High-APR Gauge Pool)
+URL: https://anubispulse.com/ko/market/glgns/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] BTC — Bitcoin (Global Crypto Benchmark)
+URL: https://anubispulse.com/ko/market/bitcoin/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] ETH — Ethereum (Smart Contract Layer 1)
+URL: https://anubispulse.com/ko/market/ethereum/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] USDT — Tether USD (Multi-Chain Stablecoin)
+URL: https://anubispulse.com/ko/market/tether/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] SOL — Solana (High-Throughput Layer 1)
+URL: https://anubispulse.com/ko/market/solana/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] BNB — BNB (BNB Smart Chain)
+URL: https://anubispulse.com/ko/market/bnb/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] XRP — XRP (XRP Ledger Settlement Asset)
+URL: https://anubispulse.com/ko/market/xrp/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] USDC — USD Coin (Regulated USD Stablecoin)
+URL: https://anubispulse.com/ko/market/usd-coin/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] LINK — Chainlink (Decentralized Oracle & CCIP)
+URL: https://anubispulse.com/ko/market/chainlink/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] TAO — Bittensor (Decentralized AI Subnets)
+URL: https://anubispulse.com/ko/market/bittensor/
+Market Hub: https://anubispulse.com/ko/market/
+
+## [CoinMarket Entity] UNI — Uniswap (Multichain AMM DEX)
+URL: https://anubispulse.com/ko/market/uniswap/
+Market Hub: https://anubispulse.com/ko/market/
+

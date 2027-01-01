@@ -4,15 +4,18 @@ import { AILGNS_ORIGIN, LANGS, LANG_META, UI, type Lang } from "@/lib/i18n";
 
 interface SiteHeaderProps {
   lang: Lang;
-  currentPath?: "home" | "tools" | "lab" | "intel";
+  currentPath?: "home" | "market" | "tools" | "lab" | "intel";
   slug?: string;
 }
 
 export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps) {
   const t = UI[lang];
   const labLabel = lang === "zh" ? "AI 实验室" : lang === "ko" ? "AI 랩" : lang === "hi" ? "AI लैब" : "AI Lab";
+  const marketLabel = lang === "zh" ? "行情榜" : lang === "ko" ? "시세" : lang === "hi" ? "मार्केट" : "Market";
 
   function langHref(target: Lang) {
+    if (currentPath === "market" && slug) return `/${target}/market/${slug}/`;
+    if (currentPath === "market") return `/${target}/market/`;
     if (currentPath === "tools") return `/${target}/tools/`;
     if (currentPath === "lab" && slug) return `/${target}/lab/${slug}/`;
     if (currentPath === "lab") return `/${target}/lab/`;
@@ -59,6 +62,16 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
               }`}
             >
               {t.navHome}
+            </Link>
+            <Link
+              href={`/${lang}/market/`}
+              className={`rounded-lg px-3 py-2 text-sm font-medium no-underline transition-colors ${
+                currentPath === "market"
+                  ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
+                  : "text-[var(--ap-ink-muted)] hover:text-[var(--ap-emerald)]"
+              }`}
+            >
+              {marketLabel}
             </Link>
             <Link
               href={`/${lang}/tools/`}
@@ -141,6 +154,16 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
           }`}
         >
           {t.navHome}
+        </Link>
+        <Link
+          href={`/${lang}/market/`}
+          className={`flex min-h-[40px] flex-1 items-center justify-center rounded-lg text-xs font-semibold no-underline ${
+            currentPath === "market"
+              ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
+              : "text-[var(--ap-ink-muted)]"
+          }`}
+        >
+          {marketLabel}
         </Link>
         <Link
           href={`/${lang}/tools/`}

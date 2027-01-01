@@ -45,6 +45,19 @@
       "creator": {
         "@id": "https://anubispulse.com/#org"
       }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://anubispulse.com/#market",
+      "name": "AnubisPulse Crypto & Anubis Chain (6714) CoinMarket Rankings",
+      "url": "https://anubispulse.com/market/",
+      "inLanguage": [
+        "zh-Hans",
+        "en",
+        "ko",
+        "hi"
+      ],
+      "dateModified": "2026-12-31T14:46:41Z"
     }
   ]
 }
