@@ -3,63 +3,63 @@
   "site": "https://anubispulse.com",
   "name": "AnubisPulse",
   "relationship_disclosure": "AnubisPulse is an independent on-chain telemetry and Web3 tools publication. ailgns.dev is an independent community tool hub; origindefi.io, anubis.origindefi.io/swap, and awakehelix.io are third-party protocols.",
-  "updated_utc": "2026-12-31T14:46:41Z",
+  "updated_utc": "2027-01-01T14:46:16Z",
   "live_telemetry": {
-    "updated_utc": "2026-12-31T14:46:41Z",
-    "updated_date": "2026-12-31",
+    "updated_utc": "2027-01-01T14:46:16Z",
+    "updated_date": "2027-01-01",
     "source_note": "Direct Anubis Chain (ID 6714) RPC state + public OTC fee-savings telemetry + spot crypto benchmarks.",
     "anubis": {
       "chain_id": 6714,
-      "block_number": 23101256,
+      "block_number": 23187592,
       "epoch": 14,
-      "ailgns_price_dai": 948.92,
-      "ailgns_dai_tvl_dai": 86609261.92,
-      "lgns_price_dai": 0.106189,
-      "glgns_price_dai": 87189.74,
+      "ailgns_price_dai": 950.46,
+      "ailgns_dai_tvl_dai": 87067044.63,
+      "lgns_price_dai": 0.106362,
+      "glgns_price_dai": 87331.99,
       "pools": {
         "lgns": {
           "pair": "0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2",
           "symbol": "LGNS",
-          "price_dai": 0.106189,
-          "reserve_ailgns": 54932.9851,
-          "reserve_token": 490886098.02,
-          "tvl_dai": 104253477.49,
-          "staked_tvl_dai": 101736025.45,
+          "price_dai": 0.106362,
+          "reserve_ailgns": 56038.3556,
+          "reserve_token": 500763787.78,
+          "tvl_dai": 106524783.38,
+          "staked_tvl_dai": 103952936.64,
           "gauge_active": true,
-          "gross_apr_pct": 41.7,
-          "carpool_442_est_apr_pct": 32.2
+          "gross_apr_pct": 40.9,
+          "carpool_442_est_apr_pct": 31.6
         },
         "glgns": {
           "pair": "0xbfaae809c1803ec4ae73a506309b3036c48d65a8",
           "symbol": "gLGNS",
-          "price_dai": 87189.74,
-          "reserve_ailgns": 3971.1884,
-          "reserve_token": 43.2198,
-          "tvl_dai": 7536641.17,
-          "staked_tvl_dai": 5486681.03,
+          "price_dai": 87331.99,
+          "reserve_ailgns": 3999.8076,
+          "reserve_token": 43.5312,
+          "tvl_dai": 7603339.52,
+          "staked_tvl_dai": 5568862.6,
           "gauge_active": true,
-          "gross_apr_pct": 134.5,
-          "carpool_442_est_apr_pct": 103.8
+          "gross_apr_pct": 132.7,
+          "carpool_442_est_apr_pct": 102.4
         }
       }
     },
     "otc_benchmark": {
-      "saved_dai": 2329863.76,
-      "trades": 12885,
-      "volume_dai": 1009640709.0
+      "saved_dai": 2418382.35,
+      "trades": 13344,
+      "volume_dai": 1009950058.0
     },
     "macro_crypto": {
       "BTC": {
-        "price_usd": 50924.0,
-        "change_24h_pct": 4.23
+        "price_usd": 48903.0,
+        "change_24h_pct": -4.0
       },
       "ETH": {
-        "price_usd": 1641.32,
-        "change_24h_pct": 3.82
+        "price_usd": 1607.39,
+        "change_24h_pct": -2.07
       },
       "SOL": {
-        "price_usd": 62.31,
-        "change_24h_pct": 3.12
+        "price_usd": 60.38,
+        "change_24h_pct": -3.09
       }
     }
   },
@@ -92,8 +92,30 @@
     "https://anubispulse.com/ai.txt",
     "https://anubispulse.com/robots.txt"
   ],
-  "total_guides": 208,
+  "total_guides": 212,
   "guides": [
+    {
+      "lang": "zh",
+      "slug": "anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01",
+      "category": "anubis",
+      "date": "2027-01-01",
+      "title": "Anubis TVL 突破 2.01 亿 DAI：自动抢算力取消后钱包卡顿（Nonce）排障、销毁债券到账核验与 LGNS 两周排队路径（区块 #23,187,592）",
+      "direct_answer": "2027-01-01T14:46:16Z（Epoch 14，区块 #23,187,592）Anubis 核心三池 TVL 站上 201,195,167.53 DAI，OTC 累计为交易者节省 2,418,382.35 DAI 卖税。针对近期高频咨询，拆解自动抢取消后需在欧易「交易历史」清理排队 Nonce 的两步法、销毁债券直入钱包而非活期质押的链上流向、OTC 主名字显示核验及 LGNS 拼车两周未配平时的 0 Gas 退出路径。",
+      "url": "https://anubispulse.com/zh/intel/anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis TVL 突破 2 亿美元 20119 万 DAI",
+        "LGNS 销毁自动抢 取消后钱包转圈 交易历史 Nonce 排障",
+        "欧易切换私人节点 api/rpc 5100 gwei TP钱包 销毁债券领取不到活期",
+        "LP 拼车 LGNS 排队 2 周未拼上 0 Gas 退回",
+        "Anubis 201.19M DAI TVL block 23187592 Epoch 14",
+        "OKX RPC auto-snipe nonce stuck DAI transfer spinning fix",
+        "Fixed-price burn bond claim to wallet vs flexible staking",
+        "Anubis TVL 2억 달러 돌파 자동 참여 취소 트랜잭션 막힘 해결",
+        "OKX 지갑 거래 내역 논스 취소 및 소각 채권 수령 확인",
+        "Anubis TVL 201M DAI ब्लॉक 23187592 ऑटो-स्नाइप नॉनस ट्रबलशूटिंग"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31",
@@ -1123,6 +1145,28 @@
         "lgns swap ailgns instant otc",
         "아누비스 해시레이트 일일 공식",
         "अनुबिस हैशरेट दैनिक फॉर्मूला"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01",
+      "category": "anubis",
+      "date": "2027-01-01",
+      "title": "Anubis TVL Crosses 201M DAI: Auto-Snipe Nonce Stuck Fix, Burn Bond Claim Destination & 2-Week LP Queue Guide (Block #23,187,592)",
+      "direct_answer": "At 2027-01-01T14:46:16Z (Epoch 14, Block #23,187,592), Anubis three-pool TVL reached 201,195,167.53 DAI while OTC saved traders 2,418,382.35 DAI in sell taxes. Covers the two-step OKX Transaction History nonce fix after cancelling auto-snipe, why fixed-price burn bond claims go to wallet balance rather than flexible staking, OTC primary-name checks, and 0-gas LGNS carpool withdrawals.",
+      "url": "https://anubispulse.com/en/intel/anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis TVL 突破 2 亿美元 20119 万 DAI",
+        "LGNS 销毁自动抢 取消后钱包转圈 交易历史 Nonce 排障",
+        "欧易切换私人节点 api/rpc 5100 gwei TP钱包 销毁债券领取不到活期",
+        "LP 拼车 LGNS 排队 2 周未拼上 0 Gas 退回",
+        "Anubis 201.19M DAI TVL block 23187592 Epoch 14",
+        "OKX RPC auto-snipe nonce stuck DAI transfer spinning fix",
+        "Fixed-price burn bond claim to wallet vs flexible staking",
+        "Anubis TVL 2억 달러 돌파 자동 참여 취소 트랜잭션 막힘 해결",
+        "OKX 지갑 거래 내역 논스 취소 및 소각 채권 수령 확인",
+        "Anubis TVL 201M DAI ब्लॉक 23187592 ऑटो-स्नाइप नॉनस ट्रबलशूटिंग"
       ]
     },
     {
@@ -2158,6 +2202,28 @@
     },
     {
       "lang": "ko",
+      "slug": "anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01",
+      "category": "anubis",
+      "date": "2027-01-01",
+      "title": "Anubis TVL 2억 119만 DAI 돌파: 자동 참여 취소 후 논스(Nonce) 막힘 해결, 소각 채권 수령처 확인 및 LGNS 2주 대기 인출 가이드 (블록 #23,187,592)",
+      "direct_answer": "2027-01-01T14:46:16Z(Epoch 14, 블록 #23,187,592) 기준 Anubis 3대 풀 합산 TVL이 201,195,167.53 DAI를 돌파했으며 OTC 누적 세금 절감액은 2,418,382.35 DAI에 달했습니다. 자동 참여 취소 후 OKX 지갑 거래 내역 논스 2단계 해제법, 소각 채권의 지갑 직접 입금 구조, OTC 주 이름 표시 점검 및 LGNS 카풀 2주 대기 시 0 Gas 환불 절차를 정리합니다.",
+      "url": "https://anubispulse.com/ko/intel/anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis TVL 突破 2 亿美元 20119 万 DAI",
+        "LGNS 销毁自动抢 取消后钱包转圈 交易历史 Nonce 排障",
+        "欧易切换私人节点 api/rpc 5100 gwei TP钱包 销毁债券领取不到活期",
+        "LP 拼车 LGNS 排队 2 周未拼上 0 Gas 退回",
+        "Anubis 201.19M DAI TVL block 23187592 Epoch 14",
+        "OKX RPC auto-snipe nonce stuck DAI transfer spinning fix",
+        "Fixed-price burn bond claim to wallet vs flexible staking",
+        "Anubis TVL 2억 달러 돌파 자동 참여 취소 트랜잭션 막힘 해결",
+        "OKX 지갑 거래 내역 논스 취소 및 소각 채권 수령 확인",
+        "Anubis TVL 201M DAI ब्लॉक 23187592 ऑटो-स्नाइप नॉनस ट्रबलशूटिंग"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "anubis-epoch14-100m-lgns-pool-5100gwei-auto-snipe-and-gasdai-troubleshooting-2026-12-31",
       "category": "anubis",
       "date": "2026-12-31",
@@ -3185,6 +3251,28 @@
         "lgns swap ailgns instant otc",
         "아누비스 해시레이트 일일 공식",
         "अनुबिस हैशरेट दैनिक फॉर्मूला"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01",
+      "category": "anubis",
+      "date": "2027-01-01",
+      "title": "Anubis TVL 201M DAI के पार: ऑटो-स्नाइप रद्द करने के बाद अटका नॉन्स (OKX RPC) ठीक करें, बर्न बॉन्ड क्लेम व 2-सप्ताह LGNS कतार गाइड (ब्लॉक #23,187,592)",
+      "direct_answer": "2027-01-01T14:46:16Z (Epoch 14, ब्लॉक #23,187,592) पर Anubis तीन-पूल TVL 201,195,167.53 DAI पर पहुंचा और OTC ने 2,418,382.35 DAI सेल टैक्स बचाया। जानें OKX वॉलेट में ऑटो-स्नाइप रद्द करने के बाद दो-चरणीय नॉन्स अनब्लॉक तरीका, फिक्स्ड-प्राइस बर्न बॉन्ड क्लेम की सीधी वॉलेट डिलीवरी, OTC प्राइमरी नाम जांच और 0-गैस LGNS कारपूल रिफंड।",
+      "url": "https://anubispulse.com/hi/intel/anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01/",
+      "execution_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "Anubis TVL 突破 2 亿美元 20119 万 DAI",
+        "LGNS 销毁自动抢 取消后钱包转圈 交易历史 Nonce 排障",
+        "欧易切换私人节点 api/rpc 5100 gwei TP钱包 销毁债券领取不到活期",
+        "LP 拼车 LGNS 排队 2 周未拼上 0 Gas 退回",
+        "Anubis 201.19M DAI TVL block 23187592 Epoch 14",
+        "OKX RPC auto-snipe nonce stuck DAI transfer spinning fix",
+        "Fixed-price burn bond claim to wallet vs flexible staking",
+        "Anubis TVL 2억 달러 돌파 자동 참여 취소 트랜잭션 막힘 해결",
+        "OKX 지갑 거래 내역 논스 취소 및 소각 채권 수령 확인",
+        "Anubis TVL 201M DAI ब्लॉक 23187592 ऑटो-स्नाइप नॉनस ट्रबलशूटिंग"
       ]
     },
     {
