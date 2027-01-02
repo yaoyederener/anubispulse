@@ -1,0 +1,1112 @@
+{
+  "version": 1,
+  "attribution_param": "from=anubispulse",
+  "hub": {
+    "zh": {
+      "navLabel": "10 大产品",
+      "badge": "10 款免费链上数据与行情终端",
+      "title": "10 大全网热门加密行情与链上数据情报产品",
+      "subtitle": "围绕币圈高频刚需打造的 10 款零托管交互式工具：覆盖实时币价市值、恐惧贪婪情绪、多链 DEX 热池、池子健康评分、爆仓与资金费率、多周期技术枢轴点、公链基本面对比、Web3 协议估值、预测市场赔率与 24H 气泡热力图，全站免登录直用并直连 AiLGNS 主站执行。",
+      "directAnswer": "AnubisPulse 现已上线 10 款免连钱包的免费加密行情与链上数据产品，对标 CoinGecko、CoinMarketCap、DexScreener、DEXTools、Coinglass、TradingView、Artemis、Token Terminal、Polymarket 与 CryptoBubbles，融合 Anubis 公链（Chain ID 6714）实盘池价与全球公开行情，支持中/英/韩/印四语实时交互。",
+      "openProduct": "打开交互面板",
+      "ctaTitle": "核验完数据，一步直达 AiLGNS 非托管执行主站",
+      "ctaDesc": "0% 挂单费 OTC 担保、LP 442 单币拼车、6 链闪兑与美股代币、0 KYC 永续合约及 Anubis 6714 中文账本，全链路非托管上链。",
+      "ctaBtn": "前往 ailgns.dev 主站",
+      "faqTitle": "产品矩阵数据源与安全说明",
+      "faqs": [
+        [
+          "这 10 款加密数据与行情产品是否免费？需要连接钱包或注册账号吗？",
+          "全部 10 款产品永久免费、无需注册、无需连接钱包且绝不索要助记词或私钥，所有实时行情查询与本地公式测算均在浏览器只读完成。"
+        ],
+        [
+          "产品数据来自哪里？如果公共 API 限流或断网会空白吗？",
+          "Anubis 6714 数据直连主网 RPC 快照；全球行情与情绪优先实时拉取 CoinGecko、Alternative.me、DexScreener、Polymarket 等免费公开接口，并内置经核验的基准快照兜底，确保任何网络环境 0 空白、0 报错。"
+        ],
+        [
+          "分析完行情与风险后，在哪里进行低费率链上交易？",
+          "每款产品页面底部均提供精准直达 AiLGNS 主站（https://ailgns.dev/?from=anubispulse）对应业务入口的链接，包括非托管 OTC、多链/美股闪兑、0 KYC 永续、中文账本与基金/话题生态。"
+        ]
+      ]
+    },
+    "en": {
+      "navLabel": "Products",
+      "badge": "10 Free On-Chain & Market Intelligence Terminals",
+      "title": "10 Live Crypto Analytics & On-Chain Intelligence Products",
+      "subtitle": "Ten zero-custody interactive crypto dashboards inspired by industry benchmarks—live market cap radar, Fear & Greed sector rotation, multi-chain DEX pools, pool health scoring, derivatives funding & liquidations, pivot points, L1/L2 chain fundamentals, protocol P/F & P/S valuation, prediction market Kelly sizing, and a 24H bubble heatmap.",
+      "directAnswer": "AnubisPulse offers 10 free, wallet-free crypto analytics tools benchmarking CoinGecko, CoinMarketCap, DexScreener, DEXTools, Coinglass, TradingView, Artemis, Token Terminal, Polymarket, and CryptoBubbles—unifying Anubis Chain (ID 6714) telemetry with global public market APIs across four languages.",
+      "openProduct": "Launch Terminal",
+      "ctaTitle": "Verified Your Metrics? Execute Non-Custodially on AiLGNS",
+      "ctaDesc": "0% maker OTC escrow, single-token LP 442 carpool, 6-chain & tokenized US stock swaps, 0-KYC perpetuals, and Anubis 6714 block explorer.",
+      "ctaBtn": "Open ailgns.dev Hub",
+      "faqTitle": "Data Sources, Fallbacks & Security FAQ",
+      "faqs": [
+        [
+          "Are all 10 AnubisPulse crypto analytics products free and wallet-free?",
+          "Yes. Every product is 100% free, read-only, and non-custodial—no login, no wallet signature, and zero private-key exposure."
+        ],
+        [
+          "How do live public API feeds work if an upstream endpoint rate-limits?",
+          "Each terminal queries live free public APIs (CoinGecko, Alternative.me, DexScreener, Polymarket) with short timeouts and automatically falls back to verified baseline snapshots so tables and charts never render blank."
+        ],
+        [
+          "Where can I execute OTC, swaps, or perpetuals after analyzing data?",
+          "Every product links directly to the matching non-custodial execution route on AiLGNS (https://ailgns.dev/?from=anubispulse), including OTC escrow, 6-chain swaps, 0-KYC perps, and Anubis Chain explorer."
+        ]
+      ]
+    },
+    "ko": {
+      "navLabel": "10대 제품",
+      "badge": "10종 무료 온체인 · 시세 인텔리전스 터미널",
+      "title": "글로벌 인기 암호화폐 시세 · 온체인 데이터 분석 제품 10선",
+      "subtitle": "지갑 연결 없이 즉시 사용하는 10종 무료 인터랙티브 크립토 대시보드: 실시간 시총 레이더, 공포·탐욕 및 섹터 로테이션, 멀티체인 DEX 풀, 풀 건전성 점수, 청산·펀딩비 계산기, 기술적 피벗 포인트, 메인넷 펀더멘털 비교, 프로토콜 P/F·P/S 밸류에이션, 예측시장 켈리 계산기, 24H 버블 히트맵.",
+      "directAnswer": "AnubisPulse는 CoinGecko·CoinMarketCap·DexScreener·DEXTools·Coinglass·TradingView·Artemis·Token Terminal·Polymarket·CryptoBubbles 핵심 기능을 지갑 연결 없는 10종 무료 도구로 통합하고 Anubis 체인(ID 6714) 실시간 데이터를 결합해 4개 언어로 제공합니다.",
+      "openProduct": "터미널 열기",
+      "ctaTitle": "데이터 검증 완료 후 AiLGNS 비수탁 허브에서 바로 실행",
+      "ctaDesc": "메이커 0% OTC 에스크로, 단일토큰 LP 442 카풀, 6체인·미국주식 스왑, 무KYC 무기한 선물, Anubis 6714 탐색기를 한곳에서 이용하세요.",
+      "ctaBtn": "ailgns.dev 바로가기",
+      "faqTitle": "데이터 출처 및 보안 자주 묻는 질문",
+      "faqs": [
+        [
+          "10종 분석 제품은 모두 무료이며 지갑 연결이 필요 없나요?",
+          "네. 회원가입·지갑 서명 없이 100% 무료 읽기 전용으로 이용할 수 있으며 자금이나 개인키에 일절 접근하지 않습니다."
+        ],
+        [
+          "외부 공개 API 호출이 제한되면 화면이 비어 보이나요?",
+          "각 도구는 공개 API를 우선 조회하고 지연·제한 시 검증된 기준 스냅샷으로 즉시 전환해 항상 안정적으로 데이터를 표시합니다."
+        ],
+        [
+          "분석 후 실제 온체인 거래나 탐색기 조회는 어디서 하나요?",
+          "각 제품 하단의 검증된 링크(https://ailgns.dev/?from=anubispulse)를 통해 OTC, 스왑, 무기한 선물, 체인 탐색기로 바로 이동할 수 있습니다."
+        ]
+      ]
+    },
+    "hi": {
+      "navLabel": "10 प्रोडक्ट्स",
+      "badge": "10 मुफ़्त ऑन-चेन और मार्केट इंटेलिजेंस टर्मिनल",
+      "title": "10 लाइव क्रिप्टो एनालिटिक्स और ऑन-चेन डेटा प्रोडक्ट्स",
+      "subtitle": "बिना वॉलेट कनेक्ट किए 10 इंटरैक्टिव क्रिप्टो डैशबोर्ड: लाइव मार्केट कैप रडार, फियर एंड ग्रीड इंडेक्स, मल्टी-चेन DEX पूल, पूल हेल्थ स्कोर, फंडिंग व लिक्विडेशन, तकनीकी पिवट पॉइंट्स, चेन फंडामेंटल तुलना, प्रोटोकॉल P/F-P/S मूल्यांकन, प्रेडिक्शन ऑड्स/केली कैलकुलेटर और 24H बबल हीटमैप।",
+      "directAnswer": "AnubisPulse 10 मुफ़्त नॉन-कस्टोडियल क्रिप्टो डेटा टूल प्रदान करता है जो CoinGecko, CoinMarketCap, DexScreener, DEXTools, Coinglass, TradingView, Artemis, Token Terminal, Polymarket और CryptoBubbles की मुख्य क्षमताओं को Anubis Chain (6714) डेटा के साथ 4 भाषाओं में जोड़ते हैं।",
+      "openProduct": "टर्मिनल खोलें",
+      "ctaTitle": "डेटा सत्यापन के बाद AiLGNS नॉन-कस्टोडियल हब पर ट्रेड करें",
+      "ctaDesc": "0% मेकर OTC एस्क्रो, LP 442 कारपूल, 6-चेन व यूएस स्टॉक स्वैप, 0-KYC पर्प्स और Anubis 6714 एक्सप्लोरर एक ही स्थान पर।",
+      "ctaBtn": "ailgns.dev हब खोलें",
+      "faqTitle": "डेटा स्रोत और सुरक्षा प्रश्नोत्तर",
+      "faqs": [
+        [
+          "क्या ये सभी 10 क्रिप्टो एनालिटिक्स टूल मुफ़्त और वॉलेट-फ्री हैं?",
+          "हाँ, सभी 10 टूल 100% मुफ़्त और रीड-ओनली हैं। कोई लॉगिन, वॉलेट सिग्नेचर या प्राइवेट की नहीं मांगी जाती।"
+        ],
+        [
+          "यदि पब्लिक API धीमा हो या सीमित हो जाए तो क्या डेटा गायब हो जाएगा?",
+          "नहीं। हर टूल लाइव पब्लिक API के साथ सत्यापित बेसलाइन स्नैपशॉट फ़ॉलबैक रखता है ताकि स्क्रीन कभी खाली न रहे।"
+        ],
+        [
+          "डेटा जांचने के बाद ऑन-चेन ट्रेड कहां करें?",
+          "प्रत्येक प्रोडक्ट पेज पर AiLGNS (https://ailgns.dev/?from=anubispulse) के संबंधित नॉन-कस्टोडियल रूट का सीधा लिंक उपलब्ध है।"
+        ]
+      ]
+    }
+  },
+  "products": [
+    {
+      "slug": "coingecko-radar",
+      "index": 1,
+      "benchmark": "CoinGecko",
+      "benchmarkDomain": "coingecko.com",
+      "category": "markets",
+      "ctaRoute": "otc/lgns",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/otc/lgns",
+      "keywords": ["coingecko", "crypto prices", "market cap radar", "LGNS price", "AiLGNS price", "Anubis 6714"],
+      "locales": {
+        "zh": {
+          "title": "实时币价榜与市值走势雷达（对标 CoinGecko）",
+          "shortTitle": "实时币价与市值雷达",
+          "tagline": "聚合 CoinGecko 公开实时行情与 Anubis 6714 实盘池价，支持多维排序、搜索与 7 日走势火花线。",
+          "directAnswer": "实时币价榜与市值走势雷达融合 CoinGecko 公开实时行情 API 与 Anubis 主网（Chain ID 6714）AiLGNS/LGNS/gLGNS 实盘池价，无需登录即可按市值、24H/7D 涨跌幅与成交量筛选排序，并直观对照 LGNS 场外零税 OTC 价格基准。",
+          "ctaLabel": "前往 AiLGNS LGNS 非托管 OTC（挂单 0% 费）",
+          "ctaNote": "对比 DEX 动态卖出税，使用链上担保 OTC 卖出 LGNS 可大幅减少滑点与税损。",
+          "faqs": [
+            [
+              "实时币价榜支持同时查看全球主流币和 Anubis 6714 生态币吗？",
+              "支持。页面自动拉取 CoinGecko 全球主流币种实时美元价、市值、24H/7D 涨跌幅与火花线，并将 Anubis 链上的 AiLGNS、LGNS、gLGNS 实时池价置顶对照。"
+            ],
+            [
+              "为什么 LGNS 查完价格后建议关注 OTC 挂单而不是直接在 DEX 卖出？",
+              "Anubis DEX 卖出 LGNS 存在较高动态卖出税与池子手续费，而通过 ailgns.dev/?from=anubispulse#/otc/lgns 走非托管链上担保挂单仅收 0% 挂单费（吃单 1%）。"
+            ],
+            [
+              "当 CoinGecko 免费公共 API 限频时，价格榜单会失效吗？",
+              "不会。若公共接口限流或超时，终端会在 5 秒内无缝切换至服务端核验快照基准，并在右上角明确标示当前数据源状态。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Live Crypto Price & Market Cap Radar (CoinGecko-Style)",
+          "shortTitle": "Market Cap Radar",
+          "tagline": "Real-time CoinGecko public market feed paired with live Anubis Chain (6714) LGNS & AiLGNS spot telemetry.",
+          "directAnswer": "The Live Crypto Price & Market Cap Radar combines CoinGecko's public market API with live Anubis Chain (ID 6714) AiLGNS, LGNS, and gLGNS pool telemetry—supporting instant search, category filters, sortable columns, and 7-day sparklines with automatic fallback.",
+          "ctaLabel": "Trade LGNS on AiLGNS OTC (0% Maker Fee)",
+          "ctaNote": "Avoid heavy DEX dynamic sell tax via non-custodial on-chain OTC escrow on ailgns.dev.",
+          "faqs": [
+            [
+              "Does this radar track both global top coins and Anubis Chain (6714) tokens?",
+              "Yes. It blends live CoinGecko market data for BTC, ETH, SOL, and major caps with verified Anubis Chain pool prices and TVL for AiLGNS, LGNS, and gLGNS."
+            ],
+            [
+              "Why compare LGNS spot prices against non-custodial OTC?",
+              "Selling LGNS into Anubis DEX incurs dynamic sell tax plus swap fees, whereas non-custodial OTC escrow at ailgns.dev/?from=anubispulse#/otc/lgns charges 0% for makers and 1% for takers."
+            ],
+            [
+              "What happens if the free CoinGecko public API rate-limits?",
+              "The terminal catches timeouts or 429 responses cleanly and displays verified snapshot baselines with a live status indicator and manual refresh."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "실시간 코인 시세 · 시가총액 레이더 (CoinGecko 벤치마크)",
+          "shortTitle": "실시간 시총 레이더",
+          "tagline": "CoinGecko 공개 실시간 시세와 Anubis 6714 LGNS·AiLGNS 온체인 풀 가격을 한 화면에서 비교합니다.",
+          "directAnswer": "실시간 코인 시세·시가총액 레이더는 CoinGecko 공개 시세 API와 Anubis 체인(6714) AiLGNS·LGNS·gLGNS 실시간 풀 데이터를 통합해 검색·정렬·7일 스파크라인 비교를 무료로 제공합니다.",
+          "ctaLabel": "AiLGNS LGNS 비수탁 OTC 열기 (메이커 0%)",
+          "ctaNote": "DEX 동적 매도세 대신 온체인 에스크로 OTC로 실수령액을 지키세요.",
+          "faqs": [
+            [
+              "글로벌 메이저 코인과 Anubis 체인 토큰을 함께 비교할 수 있나요?",
+              "네. BTC·ETH·SOL 등 글로벌 시가총액 상위 종목과 Anubis 6714 핵심 자산(AiLGNS·LGNS·gLGNS)을 동시에 정렬·검색할 수 있습니다."
+            ],
+            [
+              "LGNS 시세 확인 후 OTC를 확인해야 하는 이유는 무엇인가요?",
+              "DEX 매도 시 동적 매도세가 부과되지만 ailgns.dev/?from=anubispulse#/otc/lgns 비수탁 OTC는 메이커 0%·테이커 1%로 거래할 수 있습니다."
+            ],
+            [
+              "CoinGecko 무료 API 제한 시 화면이 멈추나요?",
+              "아니요. 제한이나 지연 시 검증된 기준 스냅샷으로 자동 폴백되어 끊김 없이 표시됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "लाइव क्रिप्टो प्राइस और मार्केट कैप रडार (CoinGecko शैली)",
+          "shortTitle": "मार्केट कैप रडार",
+          "tagline": "CoinGecko पब्लिक लाइव प्राइस और Anubis 6714 LGNS/AiLGNS स्पॉट पूल तुलना एक साथ।",
+          "directAnswer": "लाइव क्रिप्टो प्राइस और मार्केट कैप रडार CoinGecko पब्लिक API और Anubis Chain (6714) के AiLGNS, LGNS व gLGNS लाइव पूल डेटा को जोड़कर सर्च, सॉर्टिंग और 7-दिन स्पार्कलाइन तुलना प्रदान करता है।",
+          "ctaLabel": "AiLGNS LGNS नॉन-कस्टोडियल OTC खोलें (0% मेकर)",
+          "ctaNote": "DEX सेल टैक्स से बचने के लिए ailgns.dev ऑन-चेन एस्क्रो OTC का उपयोग करें।",
+          "faqs": [
+            [
+              "क्या इस रडार में ग्लोबल कॉइन्स के साथ Anubis 6714 टोकन भी दिखते हैं?",
+              "हाँ, इसमें BTC, ETH, SOL जैसे ग्लोबल टोकन और AiLGNS, LGNS, gLGNS का लाइव ऑन-चेन डेटा एक ही टेबल में मिलता है।"
+            ],
+            [
+              "LGNS की कीमत देखने के बाद OTC क्यों चेक करें?",
+              "DEX पर LGNS बेचने पर डायनामिक सेल टैक्स लगता है, जबकि ailgns.dev/?from=anubispulse#/otc/lgns पर 0% मेकर और 1% टेकर शुल्क है।"
+            ],
+            [
+              "क्या API रेट-लिमिट होने पर डेटा गायब हो जाता है?",
+              "नहीं, टर्मिनल तुरंत सत्यापित स्नैपशॉट बेसलाइन दिखाता है ताकि कोई एरर या खाली स्क्रीन न आए।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "coinmarketcap-sentiment",
+      "index": 2,
+      "benchmark": "CoinMarketCap",
+      "benchmarkDomain": "coinmarketcap.com",
+      "category": "markets",
+      "ctaRoute": "otc",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/otc",
+      "keywords": ["coinmarketcap", "fear and greed index", "crypto sentiment", "sector rotation", "market cycle"],
+      "locales": {
+        "zh": {
+          "title": "币圈热搜板块轮动与恐惧贪婪情绪指数（对标 CoinMarketCap）",
+          "shortTitle": "情绪指数与板块轮动",
+          "tagline": "直连 Alternative.me 恐惧贪婪指数 API，可视化仪表盘 + 7 日趋势 + 8 大加密叙事板块强弱轮动矩阵。",
+          "directAnswer": "恐惧贪婪情绪指数与板块轮动台实时拉取 Alternative.me 7 日加密市场情绪读数（0–100），结合 AI/DePIN、Layer 1、RWA 链上美股、DeFi 永续、Anubis 6714 生态与稳定币等 8 大板块 24H/7D/30D 轮动强弱，帮助判断拥挤度与挂单节奏。",
+          "ctaLabel": "前往 AiLGNS 非托管 OTC 盘口择时挂单",
+          "ctaNote": "极端恐慌或贪婪阶段优先使用非托管 OTC 限价挂单，避免情绪化追涨杀跌与高滑点。",
+          "faqs": [
+            [
+              "加密货币恐惧贪婪指数（0–100）如何解读？",
+              "0–24 代表极度恐慌（常对应流动性出清与筹码错杀），25–44 为恐慌，45–55 为中性，56–74 为贪婪，75–100 为极度贪婪（需警惕杠杆过热回撤）。"
+            ],
+            [
+              "板块轮动矩阵覆盖哪些加密叙事赛道？",
+              "覆盖 Layer 1、AI 与去中心化算力、RWA 链上美股、DeFi 与永续合约、Anubis 6714 生态、Layer 2、Meme 与稳定币 8 大核心板块，支持切换 24H / 7D / 30D 周期观察资金流向。"
+            ],
+            [
+              "情绪读数是如何更新的？",
+              "前端直接请求免费公开的 api.alternative.me/fng/?limit=7 接口获取最新 7 日序列，若网络受阻则自动展示基准序列并标注状态。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Crypto Sector Rotation & Fear & Greed Index (CoinMarketCap-Style)",
+          "shortTitle": "Fear & Greed + Sectors",
+          "tagline": "Live Alternative.me Fear & Greed SVG gauge, 7-day history, and 8-sector crypto capital rotation heat matrix.",
+          "directAnswer": "This terminal streams the live 0–100 Crypto Fear & Greed Index from Alternative.me alongside a 7-day trend chart and 24H/7D/30D sector rotation matrix spanning AI, Layer 1, Tokenized RWA Stocks, DeFi Perps, and the Anubis 6714 ecosystem.",
+          "ctaLabel": "Place Limit Orders on AiLGNS OTC Escrow",
+          "ctaNote": "During extreme sentiment swings, 0% maker OTC limit orders reduce emotional slippage.",
+          "faqs": [
+            [
+              "How do you read the 0–100 Crypto Fear & Greed Index?",
+              "Scores of 0–24 indicate Extreme Fear, 25–44 Fear, 45–55 Neutral, 56–74 Greed, and 75–100 Extreme Greed where leveraged crowding risk rises."
+            ],
+            [
+              "Which crypto narratives are tracked in the Sector Rotation Matrix?",
+              "It compares 24H, 7D, and 30D momentum across Layer 1, AI & DePIN, Tokenized US Stocks / RWA, DeFi & Perps, Anubis 6714, Layer 2, Memecoins, and Stablecoins."
+            ],
+            [
+              "Where does the Fear & Greed reading come from?",
+              "It fetches live JSON from api.alternative.me/fng/?limit=7 in the browser with an immediate verified fallback dataset."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "크립토 섹터 로테이션 · 공포 탐욕 지수 (CoinMarketCap 벤치마크)",
+          "shortTitle": "공포·탐욕 & 섹터",
+          "tagline": "실시간 공포·탐욕 SVG 게이지, 7일 추이 및 8대 크립토 내러티브 섹터 순환매 히트 매트릭스.",
+          "directAnswer": "공포·탐욕 및 섹터 로테이션 대시보드는 Alternative.me 실시간 0~100 심리 지수와 7일 추이, 그리고 AI·레이어1·RWA 미국주식·DeFi·Anubis 6714 등 8개 섹터의 24H/7D/30D 자금 흐름을 한눈에 보여줍니다.",
+          "ctaLabel": "AiLGNS 비수탁 OTC 지정가 주문 열기",
+          "ctaNote": "극단적 심리 구간에서는 메이커 0% OTC 지정가로 슬리피지를 줄이세요.",
+          "faqs": [
+            [
+              "0~100 공포·탐욕 지수는 어떻게 해석하나요?",
+              "0~24는 극단적 공포, 25~44는 공포, 45~55는 중립, 56~74는 탐욕, 75~100은 극단적 탐욕(과열 경고) 구간입니다."
+            ],
+            [
+              "섹터 로테이션은 어떤 기간을 지원하나요?",
+              "24시간, 7일, 30일 기간을 전환해 자금이 어느 내러티브로 유입되는지 비교할 수 있습니다."
+            ],
+            [
+              "API가 일시 중단되면 어떻게 되나요?",
+              "검증된 7일 기준 데이터로 자동 전환되어 게이지와 차트가 정상 표시됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "क्रिप्टो सेक्टर रोटेशन और फियर एंड ग्रीड इंडेक्स (CoinMarketCap शैली)",
+          "shortTitle": "फियर एंड ग्रीड इंडेक्स",
+          "tagline": "लाइव Alternative.me 0–100 सेंटीमेंट गेज, 7-दिन का ट्रेंड और 8 क्रिप्टो सेक्टर्स की तुलना।",
+          "directAnswer": "यह डैशबोर्ड Alternative.me से लाइव 0–100 क्रिप्टो फियर एंड ग्रीड इंडेक्स, 7-दिन का इतिहास और AI, Layer 1, RWA स्टॉक्स, DeFi व Anubis 6714 जैसे 8 सेक्टर्स का 24H/7D/30D रोटेशन दिखाता है।",
+          "ctaLabel": "AiLGNS नॉन-कस्टोडियल OTC खोलें",
+          "ctaNote": "तेज़ उतार-चढ़ाव के समय 0% मेकर OTC लिमिट ऑर्डर से स्लिपेज बचाएं।",
+          "faqs": [
+            [
+              "0–100 फियर एंड ग्रीड इंडेक्स का क्या अर्थ है?",
+              "0–24 अत्यधिक डर, 25–44 डर, 45–55 न्यूट्रल, 56–74 लालच और 75–100 अत्यधिक लालच को दर्शाता है।"
+            ],
+            [
+              "सेक्टर रोटेशन मैट्रिक्स में कौन से ट्रेंड शामिल हैं?",
+              "इसमें Layer 1, AI, RWA यूएस स्टॉक्स, DeFi पर्प्स, Anubis 6714, Layer 2, मीम और स्टेबलकॉइन शामिल हैं।"
+            ],
+            [
+              "डेटा किस API से आता है?",
+              "ब्राउज़र सीधे api.alternative.me/fng/?limit=7 से लाइव डेटा लाता है और विफल होने पर सत्यापित फ़ॉलबैक उपयोग करता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dexscreener-pools",
+      "index": 3,
+      "benchmark": "DexScreener",
+      "benchmarkDomain": "dexscreener.com",
+      "category": "onchain",
+      "ctaRoute": "stocks",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/stocks",
+      "keywords": ["dexscreener", "dex pools", "liquidity radar", "multichain swap", "token pair search"],
+      "locales": {
+        "zh": {
+          "title": "多链实时热池流动性与大单监控雷达（对标 DexScreener）",
+          "shortTitle": "多链 DEX 热池雷达",
+          "tagline": "输入任意代币符号或合约地址直连 DexScreener 免费 API 实时查池子，并置顶 Anubis 6714 实盘池卡片。",
+          "directAnswer": "多链实时热池雷达直连 api.dexscreener.com 免费公共搜索接口，支持按代币名称、符号或 0x/Solana 池子地址实时检索全网 DEX 流动池的池价、流动性、24H 成交额与买卖笔数比，同时常驻展示 Anubis 6714 核心实盘池数据。",
+          "ctaLabel": "前往 AiLGNS 6 链聚合闪兑与美股交易",
+          "ctaNote": "查清流动池深度与买卖盘压力后，可通过 AiLGNS 一键完成多链资产与美股代币兑换。",
+          "faqs": [
+            [
+              "可以输入任意公链的代币符号或合约地址实时查池子吗？",
+              "可以。在搜索框输入如 WETH、SOL、PEPE、LINK 或任意 EVM/Solana 合约地址并点击搜索，终端将实时调用 DexScreener 公共接口返回流动池明细。"
+            ],
+            [
+              "买卖笔数比（Buys vs Sells）有什么参考意义？",
+              "24H 买单与卖单笔数占比结合成交额/流动性比率（Vol/Liq），可快速识别资金活跃度、大单集中度与潜在抛压。"
+            ],
+            [
+              "为什么置顶展示了 Anubis 6714 核心池子？",
+              "DexScreener 尚未原生收录 Anubis Chain（ID 6714）全部池子，本雷达自动将直连 6714 RPC 核验的 AiLGNS/DAI、AiLGNS/LGNS 与 AiLGNS/gLGNS 实盘 TVL 与年化置顶对照。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Multi-Chain Live DEX Pool & Flow Radar (DexScreener-Style)",
+          "shortTitle": "DEX Pool Radar",
+          "tagline": "Query any token symbol or pool address live via DexScreener's public API alongside pinned Anubis 6714 pools.",
+          "directAnswer": "The Multi-Chain DEX Pool Radar queries api.dexscreener.com live for any token symbol or contract address—displaying liquidity depth, 24H volume, FDV, and buy/sell transaction flow ratios alongside live Anubis Chain (ID 6714) pool telemetry.",
+          "ctaLabel": "Open AiLGNS 6-Chain & US Stock Swap",
+          "ctaNote": "Route verified multi-chain swaps and tokenized US stocks via ailgns.dev/?from=anubispulse#/stocks.",
+          "faqs": [
+            [
+              "Can I search any token or contract address live?",
+              "Yes. Type any symbol (e.g. WETH, SOL, PEPE, LINK) or EVM/Solana contract address to query live DEX liquidity pairs from DexScreener."
+            ],
+            [
+              "How do I evaluate pool health from liquidity and buy/sell counts?",
+              "Compare Liquidity USD against 24H Volume and the Buy/Sell transaction ratio to spot deep organic pools versus thin, high-slippage pairs."
+            ],
+            [
+              "Why are Anubis Chain (6714) pools pinned at the top?",
+              "Because Anubis Chain (ID 6714) reserves are read directly from RPC by AnubisPulse, pinning AiLGNS/DAI, AiLGNS/LGNS, and AiLGNS/gLGNS lets you benchmark them beside Ethereum, Solana, and Base pools."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "멀티체인 실시간 DEX 풀 · 체결 레이더 (DexScreener 벤치마크)",
+          "shortTitle": "DEX 열풀 레이더",
+          "tagline": "토큰 심볼·컨트랙트 주소로 DexScreener 공개 API 실시간 조회 및 Anubis 6714 핵심 풀 상단 고정.",
+          "directAnswer": "멀티체인 DEX 풀 레이더는 DexScreener 무료 공개 API를 호출해 모든 토큰·풀 주소의 실시간 시세, 유동성, 24시간 거래량, 매수/매도 비율을 조회하며 Anubis 6714 검증 풀을 상단에 고정 표시합니다.",
+          "ctaLabel": "AiLGNS 6체인 · 미국주식 스왑 열기",
+          "ctaNote": "풀 유동성 확인 후 ailgns.dev에서 멀티체인 자산을 원클릭 스왑하세요.",
+          "faqs": [
+            [
+              "원하는 토큰이나 컨트랙트 주소를 실시간으로 검색할 수 있나요?",
+              "네. WETH·SOL·LINK 등 심볼이나 0x 주소를 입력하면 DexScreener 공개 API에서 실시간 페어를 불러옵니다."
+            ],
+            [
+              "매수/매도 건수 비율은 무엇을 의미하나요?",
+              "24시간 매수 대비 매도 체결 비율과 유동성 대비 거래량을 통해 단기 수급 강도와 슬리피지 위험을 점검할 수 있습니다."
+            ],
+            [
+              "Anubis 6714 풀 데이터는 어디서 오나요?",
+              "Chain ID 6714 RPC 스냅샷에서 직접 검증한 AiLGNS/DAI·LGNS·gLGNS 유동성 데이터를 표시합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "मल्टी-चेन लाइव DEX पूल और फ्लो रडार (DexScreener शैली)",
+          "shortTitle": "DEX पूल रडार",
+          "tagline": "किसी भी टोकन या कॉन्ट्रैक्ट एड्रेस को DexScreener API से लाइव खोजें और Anubis 6714 पूल से तुलना करें।",
+          "directAnswer": "मल्टी-चेन DEX पूल रडार api.dexscreener.com से किसी भी टोकन या पूल एड्रेस की लाइव लिक्विडिटी, 24H वॉल्यूम और बाय/सेल अनुपात दिखाता है, साथ ही Anubis Chain (6714) के सत्यापित पूल पिन करता है।",
+          "ctaLabel": "AiLGNS 6-चेन और यूएस स्टॉक स्वैप खोलें",
+          "ctaNote": "लिक्विडिटी जांचने के बाद ailgns.dev/?from=anubispulse#/stocks पर सुरक्षित स्वैप करें।",
+          "faqs": [
+            [
+              "क्या मैं कोई भी टोकन या 0x कॉन्ट्रैक्ट एड्रेस लाइव खोज सकता हूँ?",
+              "हाँ, सर्च बॉक्स में सिंबल या कॉन्ट्रैक्ट एड्रेस लिखकर DexScreener के लाइव पूल तुरंत देख सकते हैं।"
+            ],
+            [
+              "बाय/सेल ट्रांज़ैक्शन रेशियो क्या दर्शाता है?",
+              "यह 24 घंटे में खरीदारी बनाम बिक्री का दबाव और पूल की सक्रियता समझने में मदद करता है।"
+            ],
+            [
+              "Anubis 6714 पूल ऊपर क्यों पिन किए गए हैं?",
+              "AnubisPulse सीधे 6714 RPC से AiLGNS/DAI, LGNS और gLGNS के लाइव TVL व APR सत्यापित करता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dextools-score",
+      "index": 4,
+      "benchmark": "DEXTools",
+      "benchmarkDomain": "dextools.io",
+      "category": "onchain",
+      "ctaRoute": "otc",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/otc",
+      "keywords": ["dextools", "dextscore", "pool health score", "slippage calculator", "token audit", "sell tax"],
+      "locales": {
+        "zh": {
+          "title": "代币池子健康度与流动性深度评分台（对标 DEXTools）",
+          "shortTitle": "池子健康度评分台",
+          "tagline": "输入流动性、24H 成交、买卖税与前十持仓集中度，秒算 0–99 池子健康分、恒定乘积滑点与避税省费方案。",
+          "directAnswer": "代币池子健康度评分台采用流动性深度、税费公平度、持仓分散度与合约安全性四大加权维度，实时算出 0–99 池子健康评分与单笔交易价格冲击（滑点），自动预警高卖出税或低流动性陷阱并对比非托管 OTC 净实收。",
+          "ctaLabel": "避开高税高滑点，前往 AiLGNS OTC 盘口",
+          "ctaNote": "当卖出税或滑点超过 2% 时，使用 0% 挂单费的非托管 OTC 担保交易显著更省钱。",
+          "faqs": [
+            [
+              "0–99 池子健康分是如何计算的？",
+              "评分由流动性与成交深度（30 分）、买卖税率公平性（30 分）、前十持仓集中度与 LP 锁定比例（25 分）以及合约开源/弃权安全项（15 分）综合加权，最高 99 分。"
+            ],
+            [
+              "单笔交易滑点（价格冲击）按什么公式估算？",
+              "按经典 AMM 恒定乘积公式 ΔP ≈ 交易额 / (池子单边深度 + 交易额) 测算，并叠加买入/卖出税率与 0.3% 池子手续费得出真实损耗。"
+            ],
+            [
+              "什么样的代币池子属于高危预警区间？",
+              "流动性低于 $50,000、卖出税高于 10%、前十持仓超过 50% 或 LP 未锁定时，评分会跌破 45 分并触发红色风险警报。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "DEX Pool Health & Liquidity Depth Score Studio (DEXTools-Style)",
+          "shortTitle": "Pool Health Score",
+          "tagline": "Score any token pool 0–99 across liquidity, 24H volume, buy/sell tax, holder concentration, and real AMM slippage.",
+          "directAnswer": "The DEX Pool Health Score Studio calculates a 0–99 composite rating across Liquidity Depth, Tax Fairness, Holder Decentralization, and Contract Security—paired with constant-product AMM price impact math and OTC cost savings comparisons.",
+          "ctaLabel": "Bypass High Tax & Slippage via AiLGNS OTC",
+          "ctaNote": "When DEX tax + slippage exceeds 2%, 0% maker OTC escrow on ailgns.dev preserves more net DAI.",
+          "faqs": [
+            [
+              "How is the 0–99 Pool Health Score weighted?",
+              "It combines Liquidity & Volume Depth (30 pts), Buy/Sell Tax Fairness (30 pts), Top-10 Holder Dispersion & LP Lock Ratio (25 pts), and Contract Verification/Mint Safety (15 pts), capped at 99."
+            ],
+            [
+              "How is AMM trade slippage estimated?",
+              "It uses constant-product pool math ΔP ≈ tradeSize / (singleSideLiquidity + tradeSize), then adds buy/sell tax and standard 0.3% swap fees to show true net execution loss."
+            ],
+            [
+              "What triggers a high-risk warning?",
+              "Liquidity under $50K, sell tax above 10%, top-10 concentration over 50%, or unlocked LP flags immediately penalize the score and trigger slippage/trap warnings."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "토큰 풀 건전성 · 유동성 깊이 스코어 스튜디오 (DEXTools 벤치마크)",
+          "shortTitle": "풀 건전성 점수",
+          "tagline": "유동성·24H 거래량·매매세·상위 보유 집중도를 입력해 0~99 풀 건전성 점수와 실제 슬리피지를 즉시 산출합니다.",
+          "directAnswer": "토큰 풀 건전성 점수 도구는 유동성 깊이, 매매세 공정성, 홀더 분산도, 컨트랙트 보안 4대 항목으로 0~99점 점수와 AMM 슬리피지를 실시간 계산하고 고세율 풀 경고 및 OTC 절감액을 제시합니다.",
+          "ctaLabel": "고세율·슬리피지 회피: AiLGNS OTC 열기",
+          "ctaNote": "DEX 매도세와 슬리피지가 2%를 넘으면 메이커 0% 비수탁 OTC가 유리합니다.",
+          "faqs": [
+            [
+              "0~99 풀 건전성 점수는 어떻게 계산되나요?",
+              "유동성·거래량(30점), 매수·매도세(30점), 상위 10인 집중도 및 LP 락업(25점), 컨트랙트 검증·권한 포기(15점)를 합산합니다."
+            ],
+            [
+              "슬리피지(가격 충격)는 어떤 공식을 쓰나요?",
+              "상수곱 AMM 공식(거래액 / (단일측 유동성 + 거래액))에 세율과 0.3% 수수료를 합산해 순손실을 추정합니다."
+            ],
+            [
+              "프리셋으로 Anubis 풀을 바로 점검할 수 있나요?",
+              "네. AiLGNS/DAI, AiLGNS/LGNS 실시간 스냅샷 프리셋과 고위험 밈코인 예시를 원클릭 불러올 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "टोकन पूल हेल्थ और लिक्विडिटी डेप्थ स्कोर स्टूडियो (DEXTools शैली)",
+          "shortTitle": "पूल हेल्थ स्कोर",
+          "tagline": "लिक्विडिटी, 24H वॉल्यूम, बाय/सेल टैक्स और होल्डर कंसंट्रेशन से 0–99 पूल स्कोर व स्लिपेज तुरंत गिनें।",
+          "directAnswer": "पूल हेल्थ स्कोर स्टूडियो लिक्विडिटी गहराई, टैक्स निष्पक्षता, होल्डर वितरण और कॉन्ट्रैक्ट सुरक्षा के आधार पर 0–99 स्कोर और AMM स्लिपेज की गणना करता है, साथ ही हाई-टैक्स ट्रैप चेतावनी देता है।",
+          "ctaLabel": "हाई टैक्स से बचें: AiLGNS OTC खोलें",
+          "ctaNote": "जब DEX टैक्स + स्लिपेज 2% से अधिक हो, तो 0% मेकर OTC एस्क्रो अधिक DAI बचाता है।",
+          "faqs": [
+            [
+              "0–99 पूल हेल्थ स्कोर कैसे गणना किया जाता है?",
+              "इसमें लिक्विडिटी/वॉल्यूम (30), टैक्स (30), होल्डर वितरण व LP लॉक (25) और कॉन्ट्रैक्ट सुरक्षा (15) अंकों का भार होता है।"
+            ],
+            [
+              "स्लिपेज की गणना किस सूत्र से होती है?",
+              "यह AMM कॉन्स्टेंट-प्रोडक्ट फॉर्मूला ΔP ≈ trade / (halfLiquidity + trade) के साथ सेल टैक्स और 0.3% शुल्क जोड़कर नेट असर दिखाता है।"
+            ],
+            [
+              "क्या इसमें Anubis पूल प्रीसेट उपलब्ध हैं?",
+              "हाँ, एक क्लिक में लाइव AiLGNS/DAI और AiLGNS/LGNS स्नैपशॉट लोड किए जा सकते हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "coinglass-derivatives",
+      "index": 5,
+      "benchmark": "Coinglass",
+      "benchmarkDomain": "coinglass.com",
+      "category": "derivatives",
+      "ctaRoute": "perp",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/perp",
+      "keywords": ["coinglass", "funding rate calculator", "crypto liquidations", "long short ratio", "perpetual futures"],
+      "locales": {
+        "zh": {
+          "title": "全网爆仓热力、资金费率年化换算与多空拥挤度监控（对标 Coinglass）",
+          "shortTitle": "爆仓与资金费率台",
+          "tagline": "实时测算 8 小时资金费率年化成本、全网主流币爆仓多空分布与多空账户拥挤度阈值警报。",
+          "directAnswer": "衍生品爆仓与资金费率监控台提供主流永续合约未平仓量（OI）、24H 多空爆仓分布、多空账户比与 8 小时资金费率年化换算器（8h 费率 × 3 × 365），并同步测算不同杠杆下的强平预警距离。",
+          "ctaLabel": "前往 AiLGNS 0-KYC Hyperliquid 永续合约",
+          "ctaNote": "看清资金费率与拥挤度后，免注册免 KYC 在链上自托管交易 BTC/ETH/SOL 永续合约。",
+          "faqs": [
+            [
+              "永续合约 8 小时资金费率如何换算为年化收益率（APR）？",
+              "主流交易所每 8 小时结算一次（每日 3 次），年化公式为：年化费率 = 8h 资金费率 × 3 × 365。例如 0.01% 基准费率对应年化 10.95%，0.05% 则高达 54.75%。"
+            ],
+            [
+              "资金费率过高或过低说明什么市场信号？",
+              "当 8h 费率持续超过 +0.05%（年化 >54%）且多空比 >1.8 时，说明多头极度拥挤，追高风险大；当费率转负且空头爆仓放大时，容易触发轧空反弹。"
+            ],
+            [
+              "如何在不提交 KYC 的前提下交易低滑点链上永续合约？",
+              "可通过 AiLGNS 永续合约入口（https://ailgns.dev/?from=anubispulse#/perp）直连 Hyperliquid 非托管撮合引擎，资金留在链上钱包，无需中心化交易所 KYC。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Crypto Liquidations, Funding APR & Long/Short Crowding Desk (Coinglass-Style)",
+          "shortTitle": "Derivatives & Funding",
+          "tagline": "8-hour funding rate annualizer, liquidation heat breakdown, open interest benchmarks, and leverage crowding alerts.",
+          "directAnswer": "The Derivatives & Funding Desk benchmarks Open Interest, 24H long/short liquidations, and long/short crowding ratios across top perpetual pairs—paired with an interactive 8h-to-APR funding carry calculator and liquidation price estimator.",
+          "ctaLabel": "Trade 0-KYC Hyperliquid Perps on AiLGNS",
+          "ctaNote": "Execute self-custodial BTC/ETH/SOL perpetuals at ailgns.dev/?from=anubispulse#/perp.",
+          "faqs": [
+            [
+              "How do you annualize an 8-hour perpetual funding rate?",
+              "Multiply the 8-hour funding rate by 3 settlements per day and 365 days (Rate × 1,095). A baseline +0.01% 8h rate equals +10.95% APR; +0.05% equals +54.75% APR."
+            ],
+            [
+              "What signals extreme long or short crowding?",
+              "Sustained 8h funding above +0.05% paired with a Long/Short ratio above 1.8 signals overheated long positioning; deep negative funding often precedes short squeezes."
+            ],
+            [
+              "Where can I trade perpetuals without centralized exchange KYC?",
+              "Use the non-custodial Hyperliquid interface via ailgns.dev/?from=anubispulse#/perp with on-chain USDC collateral."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "청산 히트맵 · 펀딩비 연환산 · 롱숏 과열 모니터 (Coinglass 벤치마크)",
+          "shortTitle": "청산 · 펀딩비 모니터",
+          "tagline": "8시간 펀딩비 연이율(APR) 계산기, 24H 롱/숏 청산 분포 및 미결제약정·과열 경보 대시보드.",
+          "directAnswer": "파생상품 청산·펀딩비 모니터는 주요 무기한 선물의 미결제약정(OI), 24시간 롱/숏 청산 비중, 롱숏 비율과 8시간 펀딩비 연환산(×3×365) 및 레버리지 청산가 시뮬레이터를 무료로 제공합니다.",
+          "ctaLabel": "AiLGNS 무KYC Hyperliquid 무기한 선물 열기",
+          "ctaNote": "펀딩비와 과열 구간 확인 후 온체인 비수탁 무기한 선물을 거래하세요.",
+          "faqs": [
+            [
+              "8시간 펀딩비를 연이율(APR)로 환산하는 공식은?",
+              "하루 3회 정산 기준으로 `8시간 펀딩비 × 3 × 365`입니다. 0.01%는 연 10.95%, 0.05%는 연 54.75%에 해당합니다."
+            ],
+            [
+              "롱 과열 또는 숏 스퀴즈 신호는 어떻게 판단하나요?",
+              "8시간 펀딩비가 +0.05%를 넘고 롱/숏 비율이 1.8 이상이면 롱 과열 구간이며, 음(-)의 펀딩비 심화 시 숏 스퀴즈 가능성이 높아집니다."
+            ],
+            [
+              "KYC 없이 무기한 선물을 거래할 수 있나요?",
+              "ailgns.dev/?from=anubispulse#/perp 에서 비수탁 Hyperliquid 무기한 선물을 바로 이용할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "क्रिप्टो लिक्विडेशन, फंडिंग APR और लॉन्ग/शॉर्ट डेस्क (Coinglass शैली)",
+          "shortTitle": "फंडिंग और लिक्विडेशन",
+          "tagline": "8-घंटे फंडिंग रेट वार्षिक कैलकुलेटर, 24H लॉन्ग/शॉर्ट लिक्विडेशन और लीवरेज क्राउडिंग इंडिकेटर।",
+          "directAnswer": "यह डेरिवेटिव्स डेस्क प्रमुख पर्प कॉन्ट्रैक्ट्स के ओपन इंटरेस्ट, 24H लॉन्ग/शॉर्ट लिक्विडेशन और लॉन्ग/शॉर्ट अनुपात के साथ 8-घंटे फंडिंग APR कैलकुलेटर (दर × 3 × 365) प्रदान करता है।",
+          "ctaLabel": "AiLGNS 0-KYC Hyperliquid पर्प्स खोलें",
+          "ctaNote": "बिना KYC के नॉन-कस्टोडियल पर्प फ्यूचर्स के लिए ailgns.dev/?from=anubispulse#/perp उपयोग करें।",
+          "faqs": [
+            [
+              "8-घंटे की फंडिंग दर को वार्षिक APR में कैसे बदलें?",
+              "प्रतिदिन 3 सेटलमेंट × 365 दिन यानी दर × 1,095 से गुणा करें। 0.01% = 10.95% APR और 0.05% = 54.75% APR होता है।"
+            ],
+            [
+              "ओवरहीटेड लॉन्ग या शॉर्ट स्क्वीज़ का संकेत क्या है?",
+              "+0.05% से ऊपर फंडिंग और 1.8+ लॉन्ग/शॉर्ट अनुपात अत्यधिक लॉन्ग क्राउडिंग दर्शाता है, जबकि नेगेटिव फंडिंग शॉर्ट स्क्वीज़ का संकेत दे सकती है।"
+            ],
+            [
+              "बिना KYC पर्प ट्रेडिंग कहाँ करें?",
+              "ailgns.dev/?from=anubispulse#/perp पर ऑन-चेन USDC कोलैटरल के साथ 0-KYC Hyperliquid पर्प्स उपलब्ध हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tradingview-signals",
+      "index": 6,
+      "benchmark": "TradingView",
+      "benchmarkDomain": "tradingview.com",
+      "category": "derivatives",
+      "ctaRoute": "perp",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/perp",
+      "keywords": ["tradingview", "pivot points calculator", "RSI MACD", "bollinger bands", "support resistance"],
+      "locales": {
+        "zh": {
+          "title": "多周期技术指标（RSI / MACD / 布林带 / 枢轴点）速查计算器（对标 TradingView）",
+          "shortTitle": "技术指标与枢轴点台",
+          "tagline": "输入高/低/收盘价秒算 Classic / Fibonacci / Woodie / Camarilla R1–R3 阻力位与 S1–S3 支撑位，搭配多指标趋势仪表。",
+          "directAnswer": "多周期技术指标与枢轴点计算器支持 Classic、Fibonacci、Woodie 与 Camarilla 四大枢轴体系，输入任意币种最高价（H）、最低价（L）与收盘价（C）即可秒算中心轴 P、R1–R3 阻力位与 S1–S3 支撑位，并结合 RSI、MACD 与布林带 %B 给出综合多空趋势判定。",
+          "ctaLabel": "带好止盈止损位，前往 AiLGNS 永续合约执行",
+          "ctaNote": "将算出的 R1/S1 关键支撑阻力直接用作 0-KYC 永续合约限价单与止损参考。",
+          "faqs": [
+            [
+              "经典枢轴点（Classic Pivot Points）的 R1–R3 和 S1–S3 怎么算？",
+              "中心轴 P = (H + L + C) / 3；第一阻力 R1 = 2P − L，第一支撑 S1 = 2P − H；R2 = P + (H − L)，S2 = P − (H − L)；R3 = H + 2(P − L)，S3 = L − 2(H − P)。"
+            ],
+            [
+              "RSI、MACD 与布林带 %B 组合如何避免假信号？",
+              "单一指标易在震荡市钝化。将 RSI(14) 强弱区间、MACD 柱状动量、布林带 %B 位置与价格相对 EMA20/EMA50 趋势叠加打分，可显著提高关键位胜率。"
+            ],
+            [
+              "支持直接载入 BTC、ETH、SOL 或 AiLGNS 的当前价格测算吗？",
+              "支持。点击顶部资产快捷预设即可一键填充当前基准价与波动区间，也可手动输入任意币种的日线或 4H 高低收盘价。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Multi-Timeframe Technical Signals & Pivot Points Calculator (TradingView-Style)",
+          "shortTitle": "Technical Signals & Pivots",
+          "tagline": "Compute Classic, Fibonacci, Woodie & Camarilla R1–R3 / S1–S3 levels plus an RSI, MACD & Bollinger trend consensus gauge.",
+          "directAnswer": "The Technical Signals & Pivot Points Calculator derives Pivot (P), R1–R3 resistance, and S1–S3 support levels across Classic, Fibonacci, Woodie, and Camarilla formulas from any High/Low/Close—combined with an interactive RSI, MACD, Bollinger %B, and EMA composite signal gauge.",
+          "ctaLabel": "Execute Levels on AiLGNS 0-KYC Perps",
+          "ctaNote": "Apply your calculated S1/R1 support and resistance levels directly on ailgns.dev/?from=anubispulse#/perp.",
+          "faqs": [
+            [
+              "How are Classic Pivot Points (P, R1–R3, S1–S3) calculated?",
+              "Pivot P = (High + Low + Close) / 3, R1 = 2P − Low, S1 = 2P − High, R2 = P + (High − Low), S2 = P − (High − Low), R3 = High + 2(P − Low), S3 = Low − 2(High − P)."
+            ],
+            [
+              "Why combine RSI, MACD, Bollinger %B, and Moving Averages?",
+              "Single oscillators give false signals in strong trends. Aggregating momentum oscillators with EMA trend alignment yields a clearer Strong Buy to Strong Sell consensus."
+            ],
+            [
+              "Can I preset live BTC, ETH, SOL, or AiLGNS values?",
+              "Yes. One-click asset presets load current snapshot levels, or you can enter any custom 4H/Daily High, Low, and Close."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "멀티 타임프레임 기술 지표 · 피벗 포인트 계산기 (TradingView 벤치마크)",
+          "shortTitle": "기술 지표 · 피벗",
+          "tagline": "고가·저가·종가로 R1~R3 저항선과 S1~S3 지지선을 즉시 계산하고 RSI·MACD·볼린저밴드 종합 추세를 판정합니다.",
+          "directAnswer": "기술 지표·피벗 포인트 계산기는 Classic·Fibonacci·Woodie·Camarilla 방식의 R1~R3 저항선 및 S1~S3 지지선을 즉시 계산하며, RSI·MACD·볼린저 %B·EMA 결합 추세 시그널 게이지를 제공합니다.",
+          "ctaLabel": "AiLGNS 무KYC 무기한 선물에서 실행",
+          "ctaNote": "계산된 핵심 지지·저항선을 지정가·손절가 기준으로 활용하세요.",
+          "faqs": [
+            [
+              "클래식 피벗 포인트(P, R1~R3, S1~S3) 계산 공식은?",
+              "P = (고가+저가+종가)/3, R1 = 2P - 저가, S1 = 2P - 고가, R2 = P + (고가-저가), S2 = P - (고가-저가)로 산출됩니다."
+            ],
+            [
+              "RSI·MACD·볼린저밴드를 함께 보는 이유는 무엇인가요?",
+              "단일 지표의 횡보장 거짓 신호를 줄이고 추세(EMA)와 모멘텀(RSI·MACD)의 합의를 확인하기 위함입니다."
+            ],
+            [
+              "BTC·ETH·SOL·AiLGNS 프리셋을 바로 불러올 수 있나요?",
+              "네. 상단 프리셋 버튼으로 현재 기준가를 불러오거나 원하는 4H/일봉 값을 직접 입력할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "टेक्निकल सिग्नल (RSI/MACD/बॉलिंजर) और पिवट पॉइंट्स कैलकुलेटर (TradingView शैली)",
+          "shortTitle": "पिवट पॉइंट्स व सिग्नल",
+          "tagline": "हाई/लो/क्लोज़ से तुरंत R1–R3 रेजिस्टेंस और S1–S3 सपोर्ट निकालें, साथ ही RSI/MACD/EMA ट्रेंड गेज देखें।",
+          "directAnswer": "यह कैलकुलेटर Classic, Fibonacci, Woodie और Camarilla विधियों से P, R1–R3 और S1–S3 स्तर तुरंत निकालता है तथा RSI, MACD, बॉलिंजर %B और EMA के आधार पर ट्रेंड रेटिंग देता है।",
+          "ctaLabel": "AiLGNS 0-KYC पर्प्स पर स्तर लागू करें",
+          "ctaNote": "कैलकुलेट किए गए सपोर्ट और रेजिस्टेंस का उपयोग ailgns.dev/?from=anubispulse#/perp पर करें।",
+          "faqs": [
+            [
+              "क्लासिक पिवट पॉइंट्स (P, R1–R3, S1–S3) कैसे निकाले जाते हैं?",
+              "P = (H+L+C)/3, R1 = 2P−L, S1 = 2P−H, R2 = P+(H−L), और S2 = P−(H−L) सूत्र से सटीक स्तर मिलते हैं।"
+            ],
+            [
+              "RSI, MACD और बॉलिंजर %B को एक साथ क्यों देखें?",
+              "कई इंडिकेटर का संयुक्त स्कोर सिंगल इंडिकेटर के गलत सिग्नल को कम करता है।"
+            ],
+            [
+              "क्या BTC, ETH, SOL या AiLGNS प्रीसेट उपलब्ध हैं?",
+              "हाँ, एक क्लिक में प्रीसेट लोड करें या कोई भी कस्टम हाई/लो/क्लोज़ डालें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "artemis-chains",
+      "index": 7,
+      "benchmark": "Artemis",
+      "benchmarkDomain": "artemis.xyz",
+      "category": "fundamentals",
+      "ctaRoute": "scan",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/scan",
+      "keywords": ["artemis", "blockchain fundamentals", "TPS comparison", "gas fee", "Anubis 6714", "L1 L2 benchmark"],
+      "locales": {
+        "zh": {
+          "title": "热门公链基本面横向对比台（对标 Artemis）",
+          "shortTitle": "公链基本面对比台",
+          "tagline": "按日活地址、TPS、单笔 Gas、30D 稳定币净流入与生态特色横向对比 Ethereum / Solana / Base / Arbitrum / Polygon / Anubis 6714。",
+          "directAnswer": "热门公链基本面对比台将 Ethereum、Solana、Base、Arbitrum、Polygon、BNB Chain 与 Anubis Chain（Chain ID 6714）放在同一坐标系下，支持按日活、实测 TPS、单笔 Gas、稳定币净流入与 DeFi TVL 排序筛选，并提供双链 1v1 交易成本模拟器。",
+          "ctaLabel": "前往 AiLGNS Anubis 6714 中文链上账本",
+          "ctaNote": "一键直达中文区块浏览器，只读核验 Anubis 6714 实时区块、合约余额与交易哈希。",
+          "faqs": [
+            [
+              "对比公链基本面时为什么不能只看理论峰值 TPS？",
+              "理论 TPS 常在空块实验室测得，真实体验取决于实测有效 TPS、单笔中位 Gas 费用、交易最终确认时间（Finality）与稳定币资金净流入深度。"
+            ],
+            [
+              "Anubis Chain（Chain ID 6714）与其他 EVM 链相比有哪些特点？",
+              "Anubis 6714 完全兼容 EVM 钱包与工具，使用原生 DAI 作为 Gas、单笔交互成本低至约 $0.004，核心 DeFi 池总 TVL 已突破 2 亿美元且承载 LGNS/AiLGNS 生态。"
+            ],
+            [
+              "如何核验 Anubis 6714 链上的真实交易和余额？",
+              "点击页面下方链接进入 AiLGNS 中文账本（https://ailgns.dev/?from=anubispulse#/scan），粘贴任意 0x 地址或交易哈希即可只读查验。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "L1 & L2 Chain Fundamentals Benchmarking Desk (Artemis-Style)",
+          "shortTitle": "Chain Fundamentals",
+          "tagline": "Compare Ethereum, Solana, Base, Arbitrum, Polygon, BNB Chain & Anubis 6714 across DAA, TPS, Gas, Stablecoin Flow & TVL.",
+          "directAnswer": "The Chain Fundamentals Benchmarking Desk compares Ethereum, Solana, Base, Arbitrum, Polygon, BNB Chain, and Anubis Chain (ID 6714) by Daily Active Addresses, realized TPS, median transaction gas, 30D stablecoin net flow, and DeFi TVL—with a built-in 1v1 chain fee comparator.",
+          "ctaLabel": "Inspect Live Blocks on AiLGNS Explorer (#/scan)",
+          "ctaNote": "Verify Anubis Chain (ID 6714) addresses, pool contracts, and tx hashes read-only on ailgns.dev.",
+          "faqs": [
+            [
+              "Why compare realized TPS, median gas, and stablecoin flows instead of marketing TPS?",
+              "Realized throughput, median fee per swap, finality latency, and 30D stablecoin inflows reflect actual economic demand and user execution cost."
+            ],
+            [
+              "How does Anubis Chain (ID 6714) stack up against major EVM chains?",
+              "Anubis 6714 is EVM-compatible with ultra-low native DAI gas (~$0.004/tx), rapid finality, and $200M+ on-chain liquidity anchored by AiLGNS, LGNS, and gLGNS pools."
+            ],
+            [
+              "Where can I inspect live Anubis 6714 blocks and transactions?",
+              "Use the AiLGNS Explorer at https://ailgns.dev/?from=anubispulse#/scan for read-only address, token, and transaction verification."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "주요 메인넷 · L2 펀더멘털 비교 대시보드 (Artemis 벤치마크)",
+          "shortTitle": "메인넷 기본면 비교",
+          "tagline": "Ethereum·Solana·Base·Arbitrum·Polygon·Anubis 6714의 DAA·TPS·가스비·스테이블코인 유입을 한눈에 비교합니다.",
+          "directAnswer": "메인넷 펀더멘털 비교 대시보드는 이더리움·솔라나·베이스·아비트럼·폴리곤·Anubis 6714의 일일 활성 주소, 실측 TPS, 건당 가스비, 30일 스테이블코인 순유입 및 TVL을 정렬·비교하고 1:1 수수료 시뮬레이터를 제공합니다.",
+          "ctaLabel": "AiLGNS Anubis 6714 온체인 탐색기 열기",
+          "ctaNote": "Anubis 체인 실시간 블록·컨트랙트·지갑 잔액을 읽기 전용으로 검증하세요.",
+          "faqs": [
+            [
+              "체인 비교 시 이론 TPS 외에 무엇을 봐야 하나요?",
+              "실측 TPS, 건당 중간 가스비, 최종성 시간, 30일 스테이블코인 순유입이 실제 사용자 비용과 자금력을 보여줍니다."
+            ],
+            [
+              "Anubis 체인(6714)의 핵심 특징은 무엇인가요?",
+              "EVM 호환 네트워크로 건당 약 $0.004 수준의 저비용 DAI 가스를 사용하며 AiLGNS·LGNS 풀 유동성이 집중되어 있습니다."
+            ],
+            [
+              "Anubis 6714 온체인 트랜잭션은 어디서 확인하나요?",
+              "ailgns.dev/?from=anubispulse#/scan 탐색기에서 주소와 해시를 무료로 조회할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "L1 व L2 ब्लॉकचेन फंडामेंटल तुलना डेस्क (Artemis शैली)",
+          "shortTitle": "चेन फंडामेंटल तुलना",
+          "tagline": "Ethereum, Solana, Base, Arbitrum, Polygon और Anubis 6714 की DAA, TPS, गैस शुल्क और TVL तुलना।",
+          "directAnswer": "यह डेस्क Ethereum, Solana, Base, Arbitrum, Polygon, BNB और Anubis Chain (6714) की डेली एक्टिव एड्रेस, TPS, गैस शुल्क, 30D स्टेबलकॉइन फ्लो और TVL के आधार पर रैंकिंग व 1v1 लागत तुलना देता है।",
+          "ctaLabel": "AiLGNS Anubis 6714 एक्सप्लोरर खोलें",
+          "ctaNote": "ailgns.dev/?from=anubispulse#/scan पर लाइव ब्लॉक, कॉन्ट्रैक्ट और ट्रांज़ैक्शन जांचें।",
+          "faqs": [
+            [
+              "ब्लॉकचेन तुलना में केवल अधिकतम TPS क्यों पर्याप्त नहीं है?",
+              "वास्तविक TPS, औसत गैस शुल्क, फाइनलिटी समय और 30-दिन स्टेबलकॉइन नेट फ्लो असली आर्थिक गतिविधि दर्शाते हैं।"
+            ],
+            [
+              "Anubis Chain (6714) अन्य EVM चेन से कैसे अलग है?",
+              "Anubis 6714 पूरी तरह EVM-संगत है, लगभग $0.004 की कम गैस फीस लेता है और इसमें $200M+ की DeFi पूल लिक्विडिटी है।"
+            ],
+            [
+              "Anubis 6714 के ट्रांज़ैक्शन कहां जांचें?",
+              "ailgns.dev/?from=anubispulse#/scan पर किसी भी 0x एड्रेस या हैश की रीड-ओनली जांच करें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tokenterminal-revenue",
+      "index": 8,
+      "benchmark": "Token Terminal",
+      "benchmarkDomain": "tokenterminal.com",
+      "category": "fundamentals",
+      "ctaRoute": "funds",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/funds",
+      "keywords": ["token terminal", "protocol revenue", "P/F ratio", "P/S ratio", "DeFi valuation", "real yield"],
+      "locales": {
+        "zh": {
+          "title": "Web3 协议真实手续费与市销率（P/F、P/S）估值测算榜（对标 Token Terminal）",
+          "shortTitle": "协议收入与 P/S 估值",
+          "tagline": "按公链、DEX、借贷、永续赛道筛选真实手续费与协议收入，内置 P/F、P/S 与真实收益倍速测算器。",
+          "directAnswer": "Web3 协议收入与估值排行榜横向对比主流公链、DEX、借贷与永续协议的 30 日手续费、年化协议收入、留存率、P/F（市费率）与 P/S（市销率），并提供交互式真实收益估值测算器，帮你一眼区分现金牛协议与高估值泡沫。",
+          "ctaLabel": "前往 AiLGNS 生态基金与组合收益入口",
+          "ctaNote": "看懂真实协议收入与现金流估值逻辑后，探索 AiLGNS 生态精选资金与资产配置工具。",
+          "faqs": [
+            [
+              "Web3 估值中的 P/F 与 P/S 有什么区别？",
+              "P/F = 完全稀释估值（FDV）÷ 年化总手续费（含分给 LP/验证者的部分）；P/S = FDV ÷ 年化协议留存收入（归属国库或代币持有者的净收入）。两者越低通常代表现金流估值越扎实。"
+            ],
+            [
+              "协议收入留存率（Take Rate）越高越好吗？",
+              "不一定。早期 DEX 或公链会将大部分手续费回馈给 LP 或验证者以巩固流动性护城河，成熟协议（如借贷、永续、稳定币发行方）则具备更高的收入捕获率。"
+            ],
+            [
+              "如何用真实收益测算器评估一个新 DeFi 项目？",
+              "输入该项目的 FDV、年化手续费、协议抽成与分红比例，测算器会直接算出隐含真实收益率（Real Yield APR）并与行业中位 P/S 倍数对比。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Web3 Protocol Fees, Revenue & P/F · P/S Valuation Leaderboard (Token Terminal-Style)",
+          "shortTitle": "Protocol P/F & P/S",
+          "tagline": "Filter L1s, DEXs, Lending & Perps by annualized fees, protocol revenue, P/F & P/S multiples, plus a Real-Yield Calculator.",
+          "directAnswer": "The Web3 Protocol Valuation Leaderboard compares 30D fees, annualized revenue, take rate, P/F, and P/S multiples across L1s, DEXs, lending, and perpetual protocols—paired with a live P/F, P/S, and implied Real-Yield APR valuation calculator.",
+          "ctaLabel": "Explore AiLGNS Ecosystem Funds & Allocation",
+          "ctaNote": "Apply fundamental cash-flow analysis to portfolio tools on ailgns.dev/?from=anubispulse#/funds.",
+          "faqs": [
+            [
+              "What is the difference between P/F and P/S ratios in crypto?",
+              "P/F divides Fully Diluted Valuation (FDV) by Annualized Total Fees paid by users, whereas P/S divides FDV by Annualized Protocol Revenue retained by the treasury or token holders."
+            ],
+            [
+              "What counts as a healthy P/S multiple for DeFi protocols?",
+              "Cash-generative DeFi protocols (DEXs, lending, perps) often trade between 8× and 25× P/S, whereas base-layer L1 networks command higher multiples due to monetary premium."
+            ],
+            [
+              "How does the Real-Yield Valuation Calculator work?",
+              "Enter any protocol's FDV, Annualized Fees, Take Rate, and Holder Share to compute its P/F, P/S, and implied real yield APR without inflationary emissions."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Web3 프로토콜 수수료 · 매출 · P/F · P/S 밸류에이션 순위 (Token Terminal 벤치마크)",
+          "shortTitle": "프로토콜 매출 · P/S",
+          "tagline": "레이어1·DEX·렌딩·무기한 선물 프로토콜의 실수수료·P/F·P/S 배수를 비교하고 리얼일드 적정 가치를 계산합니다.",
+          "directAnswer": "Web3 프로토콜 밸류에이션 순위표는 주요 체인·DEX·렌딩·파생상품 프로토콜의 30일 수수료, 연환산 매출, P/F·P/S 배수를 섹터별로 비교하며 리얼일드 수익률 계산기를 제공합니다.",
+          "ctaLabel": "AiLGNS 에코시스템 펀드 · 자산배분 열기",
+          "ctaNote": "실질 수수료 현금흐름 검증 후 ailgns.dev 펀드 섹션을 확인하세요.",
+          "faqs": [
+            [
+              "크립토에서 P/F와 P/S 지표의 차이는 무엇인가요?",
+              "P/F는 FDV를 사용자 총 수수료로 나눈 값이고, P/S는 프로토콜 트레저리나 토큰 홀더가 실제 확보하는 순매출로 나눈 배수입니다."
+            ],
+            [
+              "리얼일드(Real Yield) 배수 계산기는 어떻게 활용하나요?",
+              "FDV, 연 수수료, 프로토콜 수취율, 분배 비중을 입력하면 인플레이션 보상 없는 실질 배당 연이율(APR)을 바로 계산할 수 있습니다."
+            ],
+            [
+              "섹터별 필터링을 지원하나요?",
+              "네. L1/L2, DEX, 렌딩, 무기한 선물, 스테이블/RWA, Anubis DeFi로 즉시 필터링·정렬할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Web3 प्रोटोकॉल शुल्क और P/F · P/S मूल्यांकन रैंकिंग (Token Terminal शैली)",
+          "shortTitle": "प्रोटोकॉल रेवेन्यू व P/S",
+          "tagline": "L1, DEX, लेंडिंग और पर्प्स प्रोटोकॉल के असली शुल्क, रेवेन्यू, P/F और P/S अनुपात की तुलना व रियल-यील्ड कैलकुलेटर।",
+          "directAnswer": "यह टूल प्रमुख Web3 प्रोटोकॉल्स के 30D शुल्क, वार्षिक रेवेन्यू, P/F और P/S मल्टीपल की सेक्टर-वार रैंकिंग दिखाता है और रियल-यील्ड APR मूल्यांकन कैलकुलेटर प्रदान करता है।",
+          "ctaLabel": "AiLGNS फंड्स और पोर्टफोलियो हब खोलें",
+          "ctaNote": "फंडामेंटल मूल्यांकन के बाद ailgns.dev/?from=anubispulse#/funds देखें।",
+          "faqs": [
+            [
+              "क्रिप्टो मूल्यांकन में P/F और P/S में क्या अंतर है?",
+              "P/F कुल यूज़र शुल्क से FDV का अनुपात है, जबकि P/S प्रोटोकॉल द्वारा रखे गए शुद्ध रेवेन्यू से FDV का अनुपात है।"
+            ],
+            [
+              "रियल-यील्ड कैलकुलेटर क्या मापता है?",
+              "यह FDV, वार्षिक शुल्क और टेक-रेट के आधार पर बिना टोकन इन्फ्लेशन के वास्तविक यील्ड APR बताता है।"
+            ],
+            [
+              "क्या इसमें सेक्टर फ़िल्टर उपलब्ध हैं?",
+              "हाँ, आप L1/L2, DEX, लेंडिंग, पर्प्स और Anubis DeFi के अनुसार तुरंत सॉर्ट कर सकते हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "polymarket-odds",
+      "index": 9,
+      "benchmark": "Polymarket",
+      "benchmarkDomain": "polymarket.com",
+      "category": "predictions",
+      "ctaRoute": "topics",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/topics",
+      "keywords": ["polymarket", "prediction markets", "implied probability", "kelly criterion calculator", "crypto odds"],
+      "locales": {
+        "zh": {
+          "title": "加密热点预测盘口赔率聚合榜与隐含概率/凯利仓位计算器（对标 Polymarket）",
+          "shortTitle": "预测盘口与凯利计算",
+          "tagline": "聚合加密与宏观热点预测盘口赔率，点选任意盘口秒算隐含概率、盈亏倍率与半凯利科学仓位。",
+          "directAnswer": "加密预测盘口与凯利仓位计算器优先拉取 Polymarket 公开热点盘口并内置加密核心预测题库，点击任意议题即可一键把 YES/NO 报价转化为隐含胜率、期望收益（EV）与半凯利（Half-Kelly）最优下注比例，防止过度重仓回撤。",
+          "ctaLabel": "前往 AiLGNS 热点话题与社区共识广场",
+          "ctaNote": "关注加密热点事件赔率变化后，在 AiLGNS 话题广场参与实时讨论与策略复盘。",
+          "faqs": [
+            [
+              "预测市场里的 YES 报价（如 $0.38）怎么换算成隐含概率与赔率？",
+              "二元预测盘口最终结算为 $1 或 $0，因此 $0.38 的 YES 价格直接对应 38% 的市场隐含概率；若押中，毛赔付倍率为 1 / 0.38 = 2.63 倍（净收益率 +163.2%）。"
+            ],
+            [
+              "凯利公式（Kelly Criterion）在预测交易中如何防爆仓？",
+              "凯利公式 f* = (p − c) / (1 − c) 依据你的主观胜率 p 与市场定价 c 算出最优仓位；实战中强烈推荐使用半凯利（0.5×）或四分之一凯利（0.25×）以抵御胜率估计误差。"
+            ],
+            [
+              "这里的预测市场面板需要充值或连钱包吗？",
+              "不需要。本页为纯只读赔率聚合与数学期望测算工具，帮助你理性评估胜率与仓位边界。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Crypto Prediction Market Odds & Kelly Position Calculator (Polymarket-Style)",
+          "shortTitle": "Prediction Odds & Kelly",
+          "tagline": "Live & curated crypto prediction markets with one-click Implied Probability, EV, and Half-Kelly position sizing.",
+          "directAnswer": "The Prediction Market Odds & Kelly Calculator aggregates live Polymarket public markets alongside curated crypto event boards—converting any YES share price into implied probability, payout multiple, Expected Value (EV), and Quarter/Half/Full Kelly bankroll sizing.",
+          "ctaLabel": "Join AiLGNS Topics & Market Consensus",
+          "ctaNote": "Track breaking crypto event probabilities and explore community discussions at ailgns.dev/?from=anubispulse#/topics.",
+          "faqs": [
+            [
+              "How does a $0.38 YES share convert to implied probability and payout?",
+              "Binary contracts settle at $1.00 or $0.00, so $0.38 implies a 38% market probability and pays 2.63× gross (+163.2% net ROI) if the event resolves YES."
+            ],
+            [
+              "Why use Half-Kelly or Quarter-Kelly instead of Full Kelly?",
+              "Full Kelly f* = (p − price) / (1 − price) assumes exact true probability. Half-Kelly captures ~75% of theoretical growth while slashing drawdown variance by 75%."
+            ],
+            [
+              "Does this tool handle bets or require wallet connection?",
+              "No. It is a 100% read-only probability and bankroll-sizing calculator for analytical decision making."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "크립토 예측시장 배당률 · 내재확률 · 켈리 비중 계산기 (Polymarket 벤치마크)",
+          "shortTitle": "예측시장 · 켈리 계산",
+          "tagline": "크립토·매크로 핵심 예측 이슈 배당률을 집계하고 클릭 한 번으로 기대값(EV)과 하프 켈리 적정 비중을 계산합니다.",
+          "directAnswer": "예측시장 배당률·켈리 계산기는 Polymarket 공개 이슈와 크립토 핵심 예측 보드를 집계해 YES 가격을 내재확률, 수익 배수, 기대값(EV) 및 하프·쿼터 켈리 포지션 크기로 즉시 환산합니다.",
+          "ctaLabel": "AiLGNS 토픽 · 커뮤니티 인사이트 열기",
+          "ctaNote": "핵심 이벤트 확률 변화를 확인하고 ailgns.dev 토픽 광장에서 전략을 공유하세요.",
+          "faqs": [
+            [
+              "예측시장 YES 가격($0.38)은 어떤 확률과 배당을 의미하나요?",
+              "결과 적중 시 $1로 정산되므로 $0.38은 시장 내재확률 38%와 적중 시 2.63배(+163.2%) 수익률을 뜻합니다."
+            ],
+            [
+              "풀 켈리보다 하프 켈리(Half-Kelly)를 권장하는 이유는?",
+              "주관적 승률 추정 오차를 완충하면서도 장기 복리 성장률의 약 75%를 유지하고 변동성을 크게 낮추기 때문입니다."
+            ],
+            [
+              "실제 베팅이나 지갑 연결이 필요한가요?",
+              "아니요. 순수 읽기 전용 확률·자금관리 계산 도구입니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "क्रिप्टो प्रेडिक्शन मार्केट ऑड्स और केली कैलकुलेटर (Polymarket शैली)",
+          "shortTitle": "प्रेडिक्शन ऑड्स व केली",
+          "tagline": "क्रिप्टो और मैक्रो प्रेडिक्शन ऑड्स को एक क्लिक में इम्प्लाइड प्रोबेबिलिटी, EV और हाफ-केली पोज़िशन साइज़ में बदलें।",
+          "directAnswer": "प्रेडिक्शन मार्केट ऑड्स व केली कैलकुलेटर लाइव Polymarket और प्रमुख क्रिप्टो इवेंट्स के YES शेयर प्राइस को इम्प्लाइड प्रोबेबिलिटी, पेआउट मल्टीपल, EV और हाफ/क्वार्टर केली बैंकरोल साइज़ में बदलता है।",
+          "ctaLabel": "AiLGNS टॉपिक्स और कम्युनिटी हब खोलें",
+          "ctaNote": "क्रिप्टो इवेंट संभावनाओं के साथ ailgns.dev/?from=anubispulse#/topics पर चर्चा देखें।",
+          "faqs": [
+            [
+              "$0.38 YES शेयर का इम्प्लाइड प्रोबेबिलिटी और रिटर्न क्या होता है?",
+              "बाइनरी कॉन्ट्रैक्ट $1 पर सेटल होता है, इसलिए $0.38 का अर्थ 38% बाज़ार संभावना और सही होने पर 2.63× (+163.2%) रिटर्न है।"
+            ],
+            [
+              "फुल केली के बजाय हाफ-केली क्यों बेहतर है?",
+              "हाफ-केली अनुमान की त्रुटि से बचाता है और ड्रॉडाउन जोखिम को बहुत कम करते हुए संतुलित ग्रोथ देता है।"
+            ],
+            [
+              "क्या इसके लिए वॉलेट कनेक्ट करना पड़ता है?",
+              "नहीं, यह पूरी तरह मुफ़्त और रीड-ओनली ऑड्स व रिस्क कैलकुलेटर है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cryptobubbles-heatmap",
+      "index": 10,
+      "benchmark": "CryptoBubbles",
+      "benchmarkDomain": "cryptobubbles.net",
+      "category": "markets",
+      "ctaRoute": "stocks",
+      "ctaUrl": "https://ailgns.dev/?from=anubispulse#/stocks",
+      "keywords": ["cryptobubbles", "crypto heatmap", "24h crypto bubbles", "market visualization", "AiLGNS heatmap"],
+      "locales": {
+        "zh": {
+          "title": "主流币 24H 涨跌交互式气泡热力图（对标 CryptoBubbles）",
+          "shortTitle": "24H 气泡热力图",
+          "tagline": "纯 SVG 响应式彩色气泡矩阵，按涨跌幅/市值/成交额一键切视图，点任意气泡出详情与主站快捷兑换入口。",
+          "directAnswer": "主流币 24H 交互式气泡热力图采用轻量纯 SVG 圆形排布，将 BTC、ETH、SOL、BNB、TAO 与 Anubis 6714 核心资产（AiLGNS、LGNS、gLGNS）的 24H/7D 涨跌与市值大小一眼可视化，点击任意气泡即弹出详细卡片与 AiLGNS 闪兑直达入口。",
+          "ctaLabel": "前往 AiLGNS 多链闪兑与美股代币兑换",
+          "ctaNote": "看准全市场热点轮动气泡后，一键直达非托管多链兑换与美股通道。",
+          "faqs": [
+            [
+              "气泡的大小和颜色分别代表什么？",
+              "颜色深浅编码涨跌幅度（翠绿代表上涨、绯红代表回调）；气泡面积支持在顶部一键切换按「24H/7D 涨跌幅度」、「总市值」或「24H 成交额」缩放。"
+            ],
+            [
+              "热力图支持按赛道筛选（如只看 Anubis 6714 或 AI 赛道）吗？",
+              "支持。点击顶部分类标签即可在全部、Anubis 6714、Layer 1、DeFi 与 AI 板块间即时重排气泡布局。"
+            ],
+            [
+              "点击任意币种气泡后可以做什么？",
+              "右侧/下方详情检视面板会立即显示该币种实时美元价、24H 与 7D 涨跌幅、市值、成交额以及直达 AiLGNS 对应交易入口的快捷按钮。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Interactive Crypto 24H Bubble Heatmap (CryptoBubbles-Style)",
+          "shortTitle": "24H Bubble Heatmap",
+          "tagline": "Responsive pure-SVG bubble matrix sizing 24 top coins + Anubis 6714 assets by performance, market cap, or volume.",
+          "directAnswer": "The Interactive Crypto Bubble Heatmap renders 24 major tokens plus Anubis Chain (ID 6714) assets (AiLGNS, LGNS, gLGNS) in a responsive SVG bubble field—switching cleanly between 24H/7D performance, market cap, and volume sizing with click-to-inspect swap routing.",
+          "ctaLabel": "Swap Top Movers on AiLGNS 6-Chain Hub",
+          "ctaNote": "Spot momentum visually and route swaps at ailgns.dev/?from=anubispulse#/stocks.",
+          "faqs": [
+            [
+              "What do bubble size and color represent?",
+              "Emerald and crimson intensity reflect gain or pullback magnitude, while bubble radius dynamically scales by Change %, Market Cap, or 24H Volume."
+            ],
+            [
+              "Can I filter the bubble heatmap by sector?",
+              "Yes. Switch seamlessly across All, Anubis 6714, Layer 1, DeFi, and AI filters as well as 24H and 7D performance windows."
+            ],
+            [
+              "What happens when I click a bubble?",
+              "The inspector card updates immediately with spot price, 24H/7D performance, market cap, volume, and a direct AiLGNS execution button."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "주요 코인 24H 등락 인터랙티브 버블 히트맵 (CryptoBubbles 벤치마크)",
+          "shortTitle": "24H 버블 히트맵",
+          "tagline": "순수 SVG 반응형 버블 매트릭스: 등락률·시총·거래량 기준 전환 및 버블 클릭 시 상세 정보·스왑 바로가기.",
+          "directAnswer": "24H 인터랙티브 버블 히트맵은 글로벌 상위 24종 코인과 Anubis 6714 핵심 자산(AiLGNS·LGNS·gLGNS)을 반응형 SVG 버블로 시각화하며, 버블 클릭 시 시세·시총 상세와 AiLGNS 스왑 링크를 즉시 제공합니다.",
+          "ctaLabel": "AiLGNS 멀티체인 · 미국주식 스왑 열기",
+          "ctaNote": "강세 버블을 포착한 뒤 ailgns.dev에서 바로 스왑하세요.",
+          "faqs": [
+            [
+              "버블의 크기와 색상은 무엇을 나타내나요?",
+              "초록·빨강 농도는 상승·하락 폭을 나타내며, 크기는 상단 토글로 등락률·시가총액·24시간 거래량 중 선택할 수 있습니다."
+            ],
+            [
+              "섹터별 필터링과 24H/7D 전환이 가능한가요?",
+              "네. 전체·Anubis 6714·Layer 1·DeFi·AI 필터와 24H/7D 기간 전환을 즉시 지원합니다."
+            ],
+            [
+              "버블을 클릭하면 어떤 정보가 나오나요?",
+              "현재 시세, 24H/7D 변동률, 시총, 거래량과 함께 AiLGNS 바로가기 실행 버튼이 표시됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "इंटरैक्टिव क्रिप्टो 24H बबल हीटमैप (CryptoBubbles शैली)",
+          "shortTitle": "24H बबल हीटमैप",
+          "tagline": "रेस्पॉन्सिव SVG बबल मैट्रिक्स: 24H/7D बदलाव, मार्केट कैप या वॉल्यूम के अनुसार व्यू बदलें और किसी भी बबल पर क्लिक करें।",
+          "directAnswer": "इंटरैक्टिव क्रिप्टो बबल हीटमैप 24 प्रमुख कॉइन्स और Anubis 6714 एसेट्स (AiLGNS, LGNS, gLGNS) को SVG बबल्स में दिखाता है, जिसमें क्लिक करने पर प्राइस, मार्केट कैप और AiLGNS स्वैप लिंक तुरंत मिलता है।",
+          "ctaLabel": "AiLGNS मल्टी-चेन स्वैप खोलें",
+          "ctaNote": "ट्रेंडिंग बबल चुनें और ailgns.dev/?from=anubispulse#/stocks पर तुरंत स्वैप करें।",
+          "faqs": [
+            [
+              "बबल का आकार और रंग क्या दर्शाते हैं?",
+              "हरा रंग बढ़त और लाल रंग गिरावट दिखाता है, जबकि आकार को बदलाव %, मार्केट कैप या 24H वॉल्यूम के अनुसार बदला जा सकता है।"
+            ],
+            [
+              "क्या सेक्टर के अनुसार बबल फ़िल्टर किए जा सकते हैं?",
+              "हाँ, आप All, Anubis 6714, Layer 1, DeFi और AI तथा 24H/7D के बीच स्विच कर सकते हैं।"
+            ],
+            [
+              "किसी बबल पर क्लिक करने पर क्या दिखता है?",
+              "डिटेल पैनल में लाइव कीमत, 24H/7D बदलाव, मार्केट कैप, वॉल्यूम और AiLGNS ट्रेड बटन खुलता है।"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -3,6 +3,28 @@ export type Lang = (typeof LANGS)[number];
 
 export const SITE_ORIGIN = "https://anubispulse.com";
 export const AILGNS_ORIGIN = "https://ailgns.dev";
+export const AILGNS_FROM_TAG = "anubispulse";
+
+export function ailgnsUrl(hashPath = ""): string {
+  const clean = hashPath.replace(/^#/, "").replace(/^\/+/, "");
+  return clean
+    ? `${AILGNS_ORIGIN}/?from=${AILGNS_FROM_TAG}#/${clean}`
+    : `${AILGNS_ORIGIN}/?from=${AILGNS_FROM_TAG}`;
+}
+
+export function normalizeAilgnsUrl(url: string): string {
+  if (!url || !url.startsWith(AILGNS_ORIGIN) || url.includes("/api/")) return url;
+  const hashIdx = url.indexOf("#");
+  const rawHash = hashIdx >= 0 ? url.slice(hashIdx + 1) : "";
+  const cleanHash = rawHash
+    .replace(/^\/+/, "")
+    .replace(/([?&])from=[^&]+&?/g, "$1")
+    .replace(/[?&]$/, "");
+  return cleanHash
+    ? `${AILGNS_ORIGIN}/?from=${AILGNS_FROM_TAG}#/${cleanHash}`
+    : `${AILGNS_ORIGIN}/?from=${AILGNS_FROM_TAG}`;
+}
+
 export const COMMUNITY_INVITE_URL =
   "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322";
 

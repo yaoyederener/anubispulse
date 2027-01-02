@@ -4,12 +4,13 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { getArticleBySlug, getArticles, getSnapshot } from "@/lib/data";
 import {
-  AILGNS_ORIGIN,
   COMMUNITY_INVITE_URL,
   LANGS,
   LANG_META,
   SITE_ORIGIN,
   UI,
+  ailgnsUrl,
+  normalizeAilgnsUrl,
   type Lang,
 } from "@/lib/i18n";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -91,7 +92,7 @@ export default async function ArticlePage({
           "@type": "SpeakableSpecification",
           cssSelector: ["[data-speakable='true']", "h1"],
         },
-        citation: [art.target_ailgns_url, `${AILGNS_ORIGIN}/#/scan`],
+        citation: [normalizeAilgnsUrl(art.target_ailgns_url), ailgnsUrl("scan")],
       },
       {
         "@type": "FAQPage",
@@ -153,7 +154,7 @@ export default async function ArticlePage({
             </p>
             <div className="mt-4 flex flex-wrap gap-2.5">
               <a
-                href={art.target_ailgns_url}
+                href={normalizeAilgnsUrl(art.target_ailgns_url)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ap-btn-primary"
@@ -202,23 +203,23 @@ export default async function ArticlePage({
             <ul className="mt-3 space-y-2 text-xs">
               <li>
                 <a
-                  href={art.target_ailgns_url}
+                  href={normalizeAilgnsUrl(art.target_ailgns_url)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 font-medium text-[var(--ap-emerald)] no-underline hover:underline"
                 >
-                  {art.target_ailgns_url}
+                  {normalizeAilgnsUrl(art.target_ailgns_url)}
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </li>
               <li>
                 <a
-                  href={`${AILGNS_ORIGIN}/#/scan`}
+                  href={ailgnsUrl("scan")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 font-medium text-[var(--ap-emerald)] no-underline hover:underline"
                 >
-                  https://ailgns.dev/#/scan (Anubis Chain Explorer)
+                  https://ailgns.dev/?from=anubispulse#/scan (Anubis Chain Explorer)
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </li>

@@ -14,10 +14,10 @@ import {
 } from "lucide-react";
 import type { LiveSnapshot } from "@/lib/data";
 import {
-  AILGNS_ORIGIN,
   UI,
   VERIFIED_CONTRACTS,
   VERIFIED_DOMAINS,
+  ailgnsUrl,
   fmtNum,
   fmtUsd,
   type Lang,
@@ -101,7 +101,7 @@ export function ToolsWorkbench({
     { key: "rpc1", label: "Primary RPC", val: "https://rpc.anubispace.org" },
     { key: "rpc2", label: "High-Availability Backup RPC", val: "https://rpc.ailgns.dev" },
     { key: "dai", label: "Transferable ERC-20 DAI", val: "0x83fd06f0846d9d90b3016bf670efe2e0b11cde14" },
-    { key: "explorer", label: "Block Explorer", val: "https://ailgns.dev/#/scan" },
+    { key: "explorer", label: "Block Explorer", val: ailgnsUrl("scan") },
   ];
 
   return (
@@ -242,7 +242,7 @@ export function ToolsWorkbench({
                   </div>
                 </div>
                 <a
-                  href={`${AILGNS_ORIGIN}/#/otc/${sellAsset === "lgns" ? "lgns" : ""}`}
+                  href={ailgnsUrl(sellAsset === "lgns" ? "otc/lgns" : "otc")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="ap-btn-primary"
@@ -269,7 +269,7 @@ export function ToolsWorkbench({
               />
               {isAddr && (
                 <a
-                  href={`${AILGNS_ORIGIN}/#/scan/${cleanQ}`}
+                  href={ailgnsUrl(`scan/${cleanQ}`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="ap-btn-secondary shrink-0"
@@ -348,7 +348,7 @@ export function ToolsWorkbench({
                           {copiedKey === c.address ? t.copied : t.copy}
                         </button>
                         <a
-                          href={`${AILGNS_ORIGIN}/#/scan/${c.address}`}
+                          href={ailgnsUrl(`scan/${c.address}`)}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-0.5 font-medium text-[var(--ap-emerald)] no-underline hover:underline"
@@ -461,7 +461,7 @@ export function ToolsWorkbench({
                 <p className="max-w-md text-xs text-[var(--ap-ink-muted)]">{t.estDisclaimer}</p>
                 <div className="flex flex-wrap gap-2">
                   <a
-                    href={`${AILGNS_ORIGIN}/#/lpmatch`}
+                    href={ailgnsUrl("lpmatch")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="ap-btn-primary"
@@ -470,7 +470,7 @@ export function ToolsWorkbench({
                     <ArrowUpRight className="h-4 w-4" />
                   </a>
                   <a
-                    href={`${AILGNS_ORIGIN}/#/earn`}
+                    href={ailgnsUrl("earn")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="ap-btn-secondary"
@@ -516,7 +516,7 @@ export function ToolsWorkbench({
             </div>
             <div className="flex flex-wrap gap-2 pt-1">
               <a
-                href={`${AILGNS_ORIGIN}/#/rpc`}
+                href={ailgnsUrl("rpc")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ap-btn-primary"
@@ -525,7 +525,7 @@ export function ToolsWorkbench({
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href={`${AILGNS_ORIGIN}/#/usdt`}
+                href={ailgnsUrl("usdt")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ap-btn-secondary"

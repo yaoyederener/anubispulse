@@ -1,15 +1,16 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, ShieldCheck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ShieldCheck, Sparkles } from "lucide-react";
 import { getArticles, getSnapshot } from "@/lib/data";
 import {
-  AILGNS_ORIGIN,
   COMMUNITY_INVITE_URL,
   SITE_ORIGIN,
   UI,
+  ailgnsUrl,
   fmtNum,
   fmtUsd,
   type Lang,
 } from "@/lib/i18n";
+import { getCryptoProducts, getProductsHubCopy } from "@/lib/products";
 import { SiteHeader } from "./SiteHeader";
 import { SiteFooter } from "./SiteFooter";
 import { LiveTickerStrip } from "./LiveTickerStrip";
@@ -19,6 +20,8 @@ export function HomeView({ lang }: { lang: Lang }) {
   const t = UI[lang];
   const snap = getSnapshot();
   const articles = getArticles();
+  const cryptoProducts = getCryptoProducts();
+  const productsHub = getProductsHubCopy(lang);
   const { anubis, otc_benchmark } = snap;
 
   const jsonLd = {
@@ -57,7 +60,7 @@ export function HomeView({ lang }: { lang: Lang }) {
       tvl: fmtUsd(anubis.ailgns_dai_tvl_dai, 0),
       gross: "—",
       carpool: "—",
-      href: `${AILGNS_ORIGIN}/#/otc`,
+      href: ailgnsUrl("otc"),
       cta: t.openOtc,
     },
     {
@@ -67,7 +70,7 @@ export function HomeView({ lang }: { lang: Lang }) {
       tvl: fmtUsd(anubis.pools.lgns.tvl_dai, 0),
       gross: `${anubis.pools.lgns.gross_apr_pct}%`,
       carpool: `${anubis.pools.lgns.carpool_442_est_apr_pct}%`,
-      href: `${AILGNS_ORIGIN}/#/lpmatch`,
+      href: ailgnsUrl("lpmatch"),
       cta: t.openCarpool,
     },
     {
@@ -77,7 +80,7 @@ export function HomeView({ lang }: { lang: Lang }) {
       tvl: fmtUsd(anubis.pools.glgns.tvl_dai, 0),
       gross: `${anubis.pools.glgns.gross_apr_pct}%`,
       carpool: `${anubis.pools.glgns.carpool_442_est_apr_pct}%`,
-      href: `${AILGNS_ORIGIN}/#/lpmatch`,
+      href: ailgnsUrl("lpmatch"),
       cta: t.openCarpool,
     },
   ];
@@ -85,7 +88,7 @@ export function HomeView({ lang }: { lang: Lang }) {
   const ecoRows = [
     {
       site: "ailgns.dev",
-      href: `${AILGNS_ORIGIN}/`,
+      href: ailgnsUrl(""),
       type: lang === "zh" ? "独立社区工具站" : "Independent Community Hub",
       scope:
         lang === "zh"
@@ -144,8 +147,9 @@ export function HomeView({ lang }: { lang: Lang }) {
               {t.heroSubtitle}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href={`/${lang}/lab/`} className="ap-btn-primary">
-                {lang === "zh" ? "AI × 加密互动实验室" : "AI × Crypto Micro-Product Lab"}
+              <Link href={`/${lang}/products/`} className="ap-btn-primary">
+                <Sparkles className="h-4 w-4" aria-hidden="true" />
+                {productsHub.navLabel}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link href={`/${lang}/tools/`} className="ap-btn-secondary">
@@ -153,7 +157,7 @@ export function HomeView({ lang }: { lang: Lang }) {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <a
-                href={`${AILGNS_ORIGIN}/#/otc?from=ap_home`}
+                href={ailgnsUrl("otc")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ap-btn-secondary"
@@ -253,6 +257,65 @@ export function HomeView({ lang }: { lang: Lang }) {
                 ))}
               </tbody>
             </table>
+          </div>
+        </section>
+
+        {/* 10 Live Crypto Analytics & On-Chain Intelligence Products Matrix */}
+        <section className="py-12 border-b border-[var(--ap-border)]">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--ap-emerald-border)] bg-[var(--ap-emerald-bg)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--ap-emerald)]">
+                <Sparkles className="h-3 w-3" aria-hidden="true" />
+                {productsHub.badge}
+              </span>
+              <h2 className="font-display mt-2 text-2xl font-semibold text-[var(--ap-ink)] sm:text-3xl">
+                {productsHub.title}
+              </h2>
+              <p className="mt-1.5 max-w-2xl text-sm text-[var(--ap-ink-muted)]">
+                {productsHub.subtitle}
+              </p>
+            </div>
+            <Link
+              href={`/${lang}/products/`}
+              className="inline-flex items-center gap-1 text-sm font-semibold text-[var(--ap-emerald)] no-underline hover:underline"
+            >
+              {lang === "zh" ? "进入 10 大产品总览" : lang === "ko" ? "전체 10대 제품 보기" : lang === "hi" ? "सभी 10 प्रोडक्ट्स देखें" : "Explore All 10 Products"}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-5">
+            {cryptoProducts.map((prod) => {
+              const loc = prod.locales[lang];
+              return (
+                <Link
+                  key={prod.slug}
+                  href={`/${lang}/products/${prod.slug}/`}
+                  className="ap-card-interactive flex flex-col justify-between p-4 no-underline"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-1 font-mono-num text-[11px]">
+                      <span className="font-bold text-[var(--ap-emerald)]">
+                        #{String(prod.index).padStart(2, "0")}
+                      </span>
+                      <span className="rounded bg-[var(--ap-surface-subtle)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--ap-ink-muted)]">
+                        vs {prod.benchmark}
+                      </span>
+                    </div>
+                    <h3 className="mt-2.5 text-sm font-bold leading-snug text-[var(--ap-ink)]">
+                      {loc.shortTitle}
+                    </h3>
+                    <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[var(--ap-ink-muted)]">
+                      {loc.tagline}
+                    </p>
+                  </div>
+                  <span className="mt-3 inline-flex items-center gap-1 text-[11px] font-semibold text-[var(--ap-emerald)]">
+                    {productsHub.openProduct}
+                    <ArrowRight className="h-3 w-3" />
+                  </span>
+                </Link>
+              );
+            })}
           </div>
         </section>
 

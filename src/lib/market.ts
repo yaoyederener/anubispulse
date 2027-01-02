@@ -1,5 +1,5 @@
 import type { LiveSnapshot } from "./data";
-import { AILGNS_ORIGIN, type Lang } from "./i18n";
+import { ailgnsUrl, type Lang } from "./i18n";
 
 export type MarketCategory = "Anubis 6714" | "Layer 1" | "DeFi" | "AI" | "Stablecoin";
 
@@ -125,8 +125,8 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       network: "Anubis Chain (6714)",
       contractAddress: "0x256edb652db43e721ec6a12b6b51b6967d3bb8cb",
       website: "https://awakehelix.io/",
-      explorer: `${AILGNS_ORIGIN}/#/scan`,
-      executionUrl: `${AILGNS_ORIGIN}/#/otc?from=ap_market_ailgns`,
+      explorer: ailgnsUrl("scan"),
+      executionUrl: ailgnsUrl("otc"),
       spark7d: [0.96, 0.97, 0.968, 0.975, 0.982, 0.985, 0.99, 0.993, 0.996, 1.0].map((m) => Number((ailPx * m).toFixed(2))),
       localName: { zh: "AiLGNS (Anubis 生态)", en: "AiLGNS", ko: "AiLGNS", hi: "AiLGNS" },
       directAnswer: {
@@ -162,8 +162,8 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       network: "Anubis (6714) & Polygon (137)",
       contractAddress: "0x4d1d808a081fdac440703b3765fc61f8028c06b8",
       website: "https://origindefi.io/",
-      explorer: `${AILGNS_ORIGIN}/#/scan`,
-      executionUrl: `${AILGNS_ORIGIN}/#/otc?from=ap_market_lgns`,
+      explorer: ailgnsUrl("scan"),
+      executionUrl: ailgnsUrl("otc/lgns"),
       gaugeAprPct: an.pools.lgns.gross_apr_pct,
       carpoolAprPct: an.pools.lgns.carpool_442_est_apr_pct,
       spark7d: [0.97, 0.974, 0.978, 0.98, 0.983, 0.987, 0.991, 0.994, 0.997, 1.0].map((m) => Number((lgnsPx * m).toFixed(6))),
@@ -201,8 +201,8 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       network: "Anubis Chain (6714)",
       contractAddress: "0xf140a92c156e76f5a1d3d6f96284b250330f8f4c",
       website: "https://awakehelix.io/",
-      explorer: `${AILGNS_ORIGIN}/#/scan`,
-      executionUrl: `${AILGNS_ORIGIN}/#/lpmatch?from=ap_market_glgns`,
+      explorer: ailgnsUrl("scan"),
+      executionUrl: ailgnsUrl("lpmatch"),
       gaugeAprPct: an.pools.glgns.gross_apr_pct,
       carpoolAprPct: an.pools.glgns.carpool_442_est_apr_pct,
       spark7d: [0.955, 0.962, 0.97, 0.974, 0.981, 0.986, 0.99, 0.995, 0.998, 1.0].map((m) => Number((glgnsPx * m).toFixed(2))),
@@ -242,7 +242,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://bitcoin.org",
       explorer: "https://mempool.space",
       github: "https://github.com/bitcoin/bitcoin",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_btc`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [0.94, 0.948, 0.945, 0.958, 0.964, 0.962, 0.974, 0.981, 0.992, 1.0].map((m) => Number((btcPx * m).toFixed(2))),
       localName: { zh: "比特币", en: "Bitcoin", ko: "비트코인", hi: "बिटकॉइन" },
       directAnswer: {
@@ -280,7 +280,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://ethereum.org",
       explorer: "https://etherscan.io",
       github: "https://github.com/ethereum",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_eth`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [0.955, 0.96, 0.958, 0.969, 0.975, 0.972, 0.982, 0.988, 0.994, 1.0].map((m) => Number((ethPx * m).toFixed(2))),
       localName: { zh: "以太坊", en: "Ethereum", ko: "이더리움", hi: "एथेरियम" },
       directAnswer: {
@@ -318,7 +318,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       contractAddress: "0xdac17f958d2ee523a2206206994597c13d831ec7",
       website: "https://tether.to",
       explorer: "https://etherscan.io/token/0xdac17f958d2ee523a2206206994597c13d831ec7",
-      executionUrl: `${AILGNS_ORIGIN}/#/usdt?from=ap_market_usdt`,
+      executionUrl: ailgnsUrl("usdt"),
       spark7d: [1.0, 1.0001, 0.9999, 1.0, 1.0001, 1.0, 0.9999, 1.0, 1.0001, 1.0],
       localName: { zh: "泰达币 (稳定币)", en: "Tether USD", ko: "테더 (USDT)", hi: "टेदर (USDT)" },
       directAnswer: {
@@ -356,7 +356,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://solana.com",
       explorer: "https://solscan.io",
       github: "https://github.com/solana-labs",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_sol`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [0.925, 0.935, 0.932, 0.948, 0.955, 0.962, 0.974, 0.985, 0.991, 1.0].map((m) => Number((solPx * m).toFixed(2))),
       localName: { zh: "索拉纳", en: "Solana", ko: "솔라나", hi: "सोलाना" },
       directAnswer: {
@@ -394,7 +394,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://www.bnbchain.org",
       explorer: "https://bscscan.com",
       github: "https://github.com/bnb-chain",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_bnb`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [622, 625, 624, 629, 631, 633, 636, 638, 640, 642.5],
       localName: { zh: "币安币", en: "BNB", ko: "BNB", hi: "BNB" },
       directAnswer: {
@@ -432,7 +432,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://xrpl.org",
       explorer: "https://xrpscan.com",
       github: "https://github.com/XRPLF/rippled",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_xrp`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [2.23, 2.25, 2.24, 2.28, 2.3, 2.29, 2.32, 2.35, 2.36, 2.38],
       localName: { zh: "瑞波币", en: "XRP", ko: "리플 (XRP)", hi: "XRP" },
       directAnswer: {
@@ -470,7 +470,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       contractAddress: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       website: "https://www.circle.com/usdc",
       explorer: "https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      executionUrl: `${AILGNS_ORIGIN}/#/perp?from=ap_market_usdc`,
+      executionUrl: ailgnsUrl("perp"),
       spark7d: [1.0, 1.0, 0.9999, 1.0, 1.0001, 1.0, 1.0, 1.0, 1.0, 1.0],
       localName: { zh: "美元币 USDC", en: "USD Coin", ko: "USDC", hi: "USDC" },
       directAnswer: {
@@ -509,7 +509,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://chain.link",
       explorer: "https://etherscan.io/token/0x514910771af9ca656af840dff83e8264ecf986ca",
       github: "https://github.com/smartcontractkit/chainlink",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_link`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [20.9, 21.1, 21.0, 21.4, 21.6, 21.5, 21.8, 22.0, 22.2, 22.4],
       localName: { zh: "预言机 LINK", en: "Chainlink", ko: "체인링크", hi: "चेनलिंक" },
       directAnswer: {
@@ -547,7 +547,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://bittensor.com",
       explorer: "https://taostats.io",
       github: "https://github.com/opentensor/bittensor",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_tao`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [431, 438, 442, 449, 456, 461, 468, 474, 480, 486],
       localName: { zh: "去中心化 AI TAO", en: "Bittensor", ko: "비텐서 (TAO)", hi: "बिटटेंसर (TAO)" },
       directAnswer: {
@@ -586,7 +586,7 @@ export function getMarketCoins(snap: LiveSnapshot): MarketCoin[] {
       website: "https://uniswap.org",
       explorer: "https://etherscan.io/token/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
       github: "https://github.com/Uniswap",
-      executionUrl: `${AILGNS_ORIGIN}/#/stocks/coins?from=ap_market_uni`,
+      executionUrl: ailgnsUrl("stocks/coins"),
       spark7d: [13.56, 13.62, 13.7, 13.82, 13.95, 14.04, 13.98, 13.94, 13.9, 13.85],
       localName: { zh: "优尼币 UNI", en: "Uniswap", ko: "유니스왑", hi: "यूनिस्वैप" },
       directAnswer: {

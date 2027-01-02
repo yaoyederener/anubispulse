@@ -16,7 +16,7 @@ import {
   Unlock,
 } from "lucide-react";
 import type { LabProduct, LiveSnapshot } from "@/lib/data";
-import { fmtNum, fmtUsd, type Lang } from "@/lib/i18n";
+import { ailgnsUrl, fmtNum, fmtUsd, normalizeAilgnsUrl, type Lang } from "@/lib/i18n";
 import {
   TREASURY_ADDRESS,
   exportJsonDownload,
@@ -950,8 +950,8 @@ export function AiCryptoLabWorkbench({
           <a
             href={
               product.kind === "perp_stress_otc" && stressTab === "otc"
-                ? "https://ailgns.dev/#/otc?from=ap_exit"
-                : product.cta_url
+                ? ailgnsUrl("otc")
+                : normalizeAilgnsUrl(product.cta_url)
             }
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"

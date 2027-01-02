@@ -661,6 +661,446 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/market/uniswap/" />
   </url>
   <url>
+    <loc>https://anubispulse.com/zh/products/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/coingecko-radar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coingecko-radar/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/coingecko-radar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coingecko-radar/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/coingecko-radar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coingecko-radar/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/coingecko-radar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coingecko-radar/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coingecko-radar/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/coinmarketcap-sentiment/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinmarketcap-sentiment/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/coinmarketcap-sentiment/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinmarketcap-sentiment/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/coinmarketcap-sentiment/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinmarketcap-sentiment/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/coinmarketcap-sentiment/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinmarketcap-sentiment/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinmarketcap-sentiment/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/dexscreener-pools/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dexscreener-pools/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/dexscreener-pools/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dexscreener-pools/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/dexscreener-pools/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dexscreener-pools/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/dexscreener-pools/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dexscreener-pools/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dexscreener-pools/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/dextools-score/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dextools-score/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/dextools-score/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dextools-score/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/dextools-score/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dextools-score/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/dextools-score/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/dextools-score/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/dextools-score/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/coinglass-derivatives/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinglass-derivatives/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/coinglass-derivatives/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinglass-derivatives/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/coinglass-derivatives/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinglass-derivatives/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/coinglass-derivatives/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/coinglass-derivatives/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/coinglass-derivatives/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/tradingview-signals/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tradingview-signals/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/tradingview-signals/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tradingview-signals/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/tradingview-signals/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tradingview-signals/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/tradingview-signals/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tradingview-signals/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tradingview-signals/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/artemis-chains/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/artemis-chains/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/artemis-chains/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/artemis-chains/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/artemis-chains/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/artemis-chains/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/artemis-chains/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/artemis-chains/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/artemis-chains/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/tokenterminal-revenue/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tokenterminal-revenue/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/tokenterminal-revenue/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tokenterminal-revenue/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/tokenterminal-revenue/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tokenterminal-revenue/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/tokenterminal-revenue/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/tokenterminal-revenue/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/tokenterminal-revenue/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/polymarket-odds/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/polymarket-odds/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/polymarket-odds/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/polymarket-odds/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/polymarket-odds/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/polymarket-odds/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/polymarket-odds/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/polymarket-odds/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/polymarket-odds/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/zh/products/cryptobubbles-heatmap/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/cryptobubbles-heatmap/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/en/products/cryptobubbles-heatmap/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/cryptobubbles-heatmap/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/ko/products/cryptobubbles-heatmap/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/cryptobubbles-heatmap/" />
+  </url>
+  <url>
+    <loc>https://anubispulse.com/hi/products/cryptobubbles-heatmap/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://anubispulse.com/zh/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://anubispulse.com/ko/products/cryptobubbles-heatmap/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://anubispulse.com/hi/products/cryptobubbles-heatmap/" />
+  </url>
+  <url>
     <loc>https://anubispulse.com/zh/lab/</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.95</priority>

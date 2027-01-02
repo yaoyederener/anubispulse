@@ -6,6 +6,146 @@
   <link href="https://anubispulse.com/" />
   <updated>2027-01-01T14:46:16Z</updated>
   <entry>
+    <id>https://anubispulse.com/zh/products/coingecko-radar/</id>
+    <title>实时币价榜与市值走势雷达（对标 CoinGecko）</title>
+    <link href="https://anubispulse.com/zh/products/coingecko-radar/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>实时币价榜与市值走势雷达融合 CoinGecko 公开实时行情 API 与 Anubis 主网（Chain ID 6714）AiLGNS/LGNS/gLGNS 实盘池价，无需登录即可按市值、24H/7D 涨跌幅与成交量筛选排序，并直观对照 LGNS 场外零税 OTC 价格基准。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/coingecko-radar/</id>
+    <title>Live Crypto Price &amp; Market Cap Radar (CoinGecko-Style)</title>
+    <link href="https://anubispulse.com/en/products/coingecko-radar/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Live Crypto Price &amp; Market Cap Radar combines CoinGecko's public market API with live Anubis Chain (ID 6714) AiLGNS, LGNS, and gLGNS pool telemetry—supporting instant search, category filters, sortable columns, and 7-day sparklines with automatic fallback.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/coinmarketcap-sentiment/</id>
+    <title>币圈热搜板块轮动与恐惧贪婪情绪指数（对标 CoinMarketCap）</title>
+    <link href="https://anubispulse.com/zh/products/coinmarketcap-sentiment/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>恐惧贪婪情绪指数与板块轮动台实时拉取 Alternative.me 7 日加密市场情绪读数（0–100），结合 AI/DePIN、Layer 1、RWA 链上美股、DeFi 永续、Anubis 6714 生态与稳定币等 8 大板块 24H/7D/30D 轮动强弱，帮助判断拥挤度与挂单节奏。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/coinmarketcap-sentiment/</id>
+    <title>Crypto Sector Rotation &amp; Fear &amp; Greed Index (CoinMarketCap-Style)</title>
+    <link href="https://anubispulse.com/en/products/coinmarketcap-sentiment/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>This terminal streams the live 0–100 Crypto Fear &amp; Greed Index from Alternative.me alongside a 7-day trend chart and 24H/7D/30D sector rotation matrix spanning AI, Layer 1, Tokenized RWA Stocks, DeFi Perps, and the Anubis 6714 ecosystem.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/dexscreener-pools/</id>
+    <title>多链实时热池流动性与大单监控雷达（对标 DexScreener）</title>
+    <link href="https://anubispulse.com/zh/products/dexscreener-pools/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>多链实时热池雷达直连 api.dexscreener.com 免费公共搜索接口，支持按代币名称、符号或 0x/Solana 池子地址实时检索全网 DEX 流动池的池价、流动性、24H 成交额与买卖笔数比，同时常驻展示 Anubis 6714 核心实盘池数据。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/dexscreener-pools/</id>
+    <title>Multi-Chain Live DEX Pool &amp; Flow Radar (DexScreener-Style)</title>
+    <link href="https://anubispulse.com/en/products/dexscreener-pools/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Multi-Chain DEX Pool Radar queries api.dexscreener.com live for any token symbol or contract address—displaying liquidity depth, 24H volume, FDV, and buy/sell transaction flow ratios alongside live Anubis Chain (ID 6714) pool telemetry.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/dextools-score/</id>
+    <title>代币池子健康度与流动性深度评分台（对标 DEXTools）</title>
+    <link href="https://anubispulse.com/zh/products/dextools-score/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>代币池子健康度评分台采用流动性深度、税费公平度、持仓分散度与合约安全性四大加权维度，实时算出 0–99 池子健康评分与单笔交易价格冲击（滑点），自动预警高卖出税或低流动性陷阱并对比非托管 OTC 净实收。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/dextools-score/</id>
+    <title>DEX Pool Health &amp; Liquidity Depth Score Studio (DEXTools-Style)</title>
+    <link href="https://anubispulse.com/en/products/dextools-score/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The DEX Pool Health Score Studio calculates a 0–99 composite rating across Liquidity Depth, Tax Fairness, Holder Decentralization, and Contract Security—paired with constant-product AMM price impact math and OTC cost savings comparisons.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/coinglass-derivatives/</id>
+    <title>全网爆仓热力、资金费率年化换算与多空拥挤度监控（对标 Coinglass）</title>
+    <link href="https://anubispulse.com/zh/products/coinglass-derivatives/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>衍生品爆仓与资金费率监控台提供主流永续合约未平仓量（OI）、24H 多空爆仓分布、多空账户比与 8 小时资金费率年化换算器（8h 费率 × 3 × 365），并同步测算不同杠杆下的强平预警距离。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/coinglass-derivatives/</id>
+    <title>Crypto Liquidations, Funding APR &amp; Long/Short Crowding Desk (Coinglass-Style)</title>
+    <link href="https://anubispulse.com/en/products/coinglass-derivatives/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Derivatives &amp; Funding Desk benchmarks Open Interest, 24H long/short liquidations, and long/short crowding ratios across top perpetual pairs—paired with an interactive 8h-to-APR funding carry calculator and liquidation price estimator.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/tradingview-signals/</id>
+    <title>多周期技术指标（RSI / MACD / 布林带 / 枢轴点）速查计算器（对标 TradingView）</title>
+    <link href="https://anubispulse.com/zh/products/tradingview-signals/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>多周期技术指标与枢轴点计算器支持 Classic、Fibonacci、Woodie 与 Camarilla 四大枢轴体系，输入任意币种最高价（H）、最低价（L）与收盘价（C）即可秒算中心轴 P、R1–R3 阻力位与 S1–S3 支撑位，并结合 RSI、MACD 与布林带 %B 给出综合多空趋势判定。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/tradingview-signals/</id>
+    <title>Multi-Timeframe Technical Signals &amp; Pivot Points Calculator (TradingView-Style)</title>
+    <link href="https://anubispulse.com/en/products/tradingview-signals/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Technical Signals &amp; Pivot Points Calculator derives Pivot (P), R1–R3 resistance, and S1–S3 support levels across Classic, Fibonacci, Woodie, and Camarilla formulas from any High/Low/Close—combined with an interactive RSI, MACD, Bollinger %B, and EMA composite signal gauge.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/artemis-chains/</id>
+    <title>热门公链基本面横向对比台（对标 Artemis）</title>
+    <link href="https://anubispulse.com/zh/products/artemis-chains/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>热门公链基本面对比台将 Ethereum、Solana、Base、Arbitrum、Polygon、BNB Chain 与 Anubis Chain（Chain ID 6714）放在同一坐标系下，支持按日活、实测 TPS、单笔 Gas、稳定币净流入与 DeFi TVL 排序筛选，并提供双链 1v1 交易成本模拟器。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/artemis-chains/</id>
+    <title>L1 &amp; L2 Chain Fundamentals Benchmarking Desk (Artemis-Style)</title>
+    <link href="https://anubispulse.com/en/products/artemis-chains/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Chain Fundamentals Benchmarking Desk compares Ethereum, Solana, Base, Arbitrum, Polygon, BNB Chain, and Anubis Chain (ID 6714) by Daily Active Addresses, realized TPS, median transaction gas, 30D stablecoin net flow, and DeFi TVL—with a built-in 1v1 chain fee comparator.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/tokenterminal-revenue/</id>
+    <title>Web3 协议真实手续费与市销率（P/F、P/S）估值测算榜（对标 Token Terminal）</title>
+    <link href="https://anubispulse.com/zh/products/tokenterminal-revenue/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>Web3 协议收入与估值排行榜横向对比主流公链、DEX、借贷与永续协议的 30 日手续费、年化协议收入、留存率、P/F（市费率）与 P/S（市销率），并提供交互式真实收益估值测算器，帮你一眼区分现金牛协议与高估值泡沫。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/tokenterminal-revenue/</id>
+    <title>Web3 Protocol Fees, Revenue &amp; P/F · P/S Valuation Leaderboard (Token Terminal-Style)</title>
+    <link href="https://anubispulse.com/en/products/tokenterminal-revenue/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Web3 Protocol Valuation Leaderboard compares 30D fees, annualized revenue, take rate, P/F, and P/S multiples across L1s, DEXs, lending, and perpetual protocols—paired with a live P/F, P/S, and implied Real-Yield APR valuation calculator.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/polymarket-odds/</id>
+    <title>加密热点预测盘口赔率聚合榜与隐含概率/凯利仓位计算器（对标 Polymarket）</title>
+    <link href="https://anubispulse.com/zh/products/polymarket-odds/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>加密预测盘口与凯利仓位计算器优先拉取 Polymarket 公开热点盘口并内置加密核心预测题库，点击任意议题即可一键把 YES/NO 报价转化为隐含胜率、期望收益（EV）与半凯利（Half-Kelly）最优下注比例，防止过度重仓回撤。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/polymarket-odds/</id>
+    <title>Crypto Prediction Market Odds &amp; Kelly Position Calculator (Polymarket-Style)</title>
+    <link href="https://anubispulse.com/en/products/polymarket-odds/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Prediction Market Odds &amp; Kelly Calculator aggregates live Polymarket public markets alongside curated crypto event boards—converting any YES share price into implied probability, payout multiple, Expected Value (EV), and Quarter/Half/Full Kelly bankroll sizing.</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/zh/products/cryptobubbles-heatmap/</id>
+    <title>主流币 24H 涨跌交互式气泡热力图（对标 CryptoBubbles）</title>
+    <link href="https://anubispulse.com/zh/products/cryptobubbles-heatmap/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>主流币 24H 交互式气泡热力图采用轻量纯 SVG 圆形排布，将 BTC、ETH、SOL、BNB、TAO 与 Anubis 6714 核心资产（AiLGNS、LGNS、gLGNS）的 24H/7D 涨跌与市值大小一眼可视化，点击任意气泡即弹出详细卡片与 AiLGNS 闪兑直达入口。</summary>
+  </entry>
+  <entry>
+    <id>https://anubispulse.com/en/products/cryptobubbles-heatmap/</id>
+    <title>Interactive Crypto 24H Bubble Heatmap (CryptoBubbles-Style)</title>
+    <link href="https://anubispulse.com/en/products/cryptobubbles-heatmap/" />
+    <updated>2027-01-01T14:46:16Z</updated>
+    <summary>The Interactive Crypto Bubble Heatmap renders 24 major tokens plus Anubis Chain (ID 6714) assets (AiLGNS, LGNS, gLGNS) in a responsive SVG bubble field—switching cleanly between 24H/7D performance, market cap, and volume sizing with click-to-inspect swap routing.</summary>
+  </entry>
+  <entry>
     <id>https://anubispulse.com/zh/intel/anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01/</id>
     <title>Anubis TVL 突破 2.01 亿 DAI：自动抢算力取消后钱包卡顿（Nonce）排障、销毁债券到账核验与 LGNS 两周排队路径（区块 #23,187,592）</title>
     <link href="https://anubispulse.com/zh/intel/anubis-tvl-201m-auto-snipe-nonce-stuck-okx-rpc-and-bond-claim-troubleshooting-2027-01-01/" />

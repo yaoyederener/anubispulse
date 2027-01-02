@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { AILGNS_ORIGIN, UI, type Lang } from "@/lib/i18n";
+import { UI, ailgnsUrl, type Lang } from "@/lib/i18n";
 
 export function SiteFooter({ lang }: { lang: Lang }) {
   const t = UI[lang];
@@ -57,14 +57,28 @@ export function SiteFooter({ lang }: { lang: Lang }) {
         <div className="md:col-span-4">
           <h3 className="text-xs font-semibold text-[var(--ap-ink)]">{t.footerCompanion}</h3>
           <ul className="mt-3 space-y-2 text-xs">
+            <li>
+              <Link
+                href={`/${lang}/products/`}
+                className="font-semibold text-[var(--ap-emerald)] no-underline hover:underline"
+              >
+                {lang === "zh"
+                  ? "10 大加密行情与链上数据产品总览"
+                  : lang === "ko"
+                  ? "10대 크립토 데이터 제품 허브"
+                  : lang === "hi"
+                  ? "10 लाइव क्रिप्टो डेटा प्रोडक्ट्स"
+                  : "10 Crypto Analytics Products Hub"}
+              </Link>
+            </li>
             {[
-              [`${AILGNS_ORIGIN}/#/otc`, "AiLGNS OTC Escrow (0% Maker / 1% Taker)"],
-              [`${AILGNS_ORIGIN}/#/lpmatch`, "AiLGNS LP Carpool (442 Split)"],
-              [`${AILGNS_ORIGIN}/#/scan`, "Anubis On-Chain Explorer (#/scan)"],
-              [`${AILGNS_ORIGIN}/#/stocks/coins`, "6-Chain Multi-Swap & Tokenized Stocks"],
-              [`${AILGNS_ORIGIN}/#/perp`, "0-KYC Hyperliquid Perpetuals"],
-              [`${AILGNS_ORIGIN}/#/usdt`, "Polygon / BSC → Anubis USDT Bridge"],
-              [`${AILGNS_ORIGIN}/#/rpc`, "Anubis Backup RPC Latency Monitor"],
+              [ailgnsUrl("otc"), "AiLGNS OTC Escrow (0% Maker / 1% Taker)"],
+              [ailgnsUrl("lpmatch"), "AiLGNS LP Carpool (442 Split)"],
+              [ailgnsUrl("scan"), "Anubis On-Chain Explorer (#/scan)"],
+              [ailgnsUrl("stocks/coins"), "6-Chain Multi-Swap & Tokenized Stocks"],
+              [ailgnsUrl("perp"), "0-KYC Hyperliquid Perpetuals"],
+              [ailgnsUrl("usdt"), "Polygon / BSC → Anubis USDT Bridge"],
+              [ailgnsUrl("rpc"), "Anubis Backup RPC Latency Monitor"],
             ].map(([href, label]) => (
               <li key={href}>
                 <a

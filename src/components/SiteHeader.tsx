@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { AILGNS_ORIGIN, LANGS, LANG_META, UI, type Lang } from "@/lib/i18n";
+import { LANGS, LANG_META, UI, ailgnsUrl, type Lang } from "@/lib/i18n";
 
 interface SiteHeaderProps {
   lang: Lang;
-  currentPath?: "home" | "market" | "tools" | "lab" | "intel";
+  currentPath?: "home" | "market" | "products" | "tools" | "lab" | "intel";
   slug?: string;
 }
 
@@ -12,10 +12,14 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
   const t = UI[lang];
   const labLabel = lang === "zh" ? "AI 实验室" : lang === "ko" ? "AI 랩" : lang === "hi" ? "AI लैब" : "AI Lab";
   const marketLabel = lang === "zh" ? "行情榜" : lang === "ko" ? "시세" : lang === "hi" ? "मार्केट" : "Market";
+  const productsLabel =
+    lang === "zh" ? "10 大产品" : lang === "ko" ? "10대 제품" : lang === "hi" ? "10 प्रोडक्ट्स" : "Products";
 
   function langHref(target: Lang) {
     if (currentPath === "market" && slug) return `/${target}/market/${slug}/`;
     if (currentPath === "market") return `/${target}/market/`;
+    if (currentPath === "products" && slug) return `/${target}/products/${slug}/`;
+    if (currentPath === "products") return `/${target}/products/`;
     if (currentPath === "tools") return `/${target}/tools/`;
     if (currentPath === "lab" && slug) return `/${target}/lab/${slug}/`;
     if (currentPath === "lab") return `/${target}/lab/`;
@@ -65,13 +69,23 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
             </Link>
             <Link
               href={`/${lang}/market/`}
-              className={`rounded-lg px-3 py-2 text-sm font-medium no-underline transition-colors ${
+              className={`rounded-lg px-2.5 py-2 text-xs font-medium no-underline transition-colors lg:px-3 lg:text-sm ${
                 currentPath === "market"
                   ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
                   : "text-[var(--ap-ink-muted)] hover:text-[var(--ap-emerald)]"
               }`}
             >
               {marketLabel}
+            </Link>
+            <Link
+              href={`/${lang}/products/`}
+              className={`rounded-lg px-2.5 py-2 text-xs font-semibold no-underline transition-colors lg:px-3 lg:text-sm ${
+                currentPath === "products"
+                  ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
+                  : "text-[var(--ap-ink)] hover:text-[var(--ap-emerald)]"
+              }`}
+            >
+              {productsLabel}
             </Link>
             <Link
               href={`/${lang}/tools/`}
@@ -129,7 +143,7 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
           </div>
 
           <a
-            href={`${AILGNS_ORIGIN}/#/otc`}
+            href={ailgnsUrl("otc")}
             target="_blank"
             rel="noopener noreferrer"
             className="hidden min-h-[38px] items-center gap-1 rounded-lg border border-[var(--ap-emerald-border)] bg-[var(--ap-emerald-bg)] px-3 text-xs font-semibold text-[var(--ap-emerald)] no-underline transition-colors hover:bg-emerald-100 md:inline-flex"
@@ -143,11 +157,11 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
       {/* Mobile compact nav row */}
       <nav
         aria-label="Mobile navigation"
-        className="flex items-center gap-1 border-t border-[var(--ap-border)] px-4 py-1.5 sm:hidden"
+        className="flex items-center gap-1 overflow-x-auto border-t border-[var(--ap-border)] px-3 py-1.5 sm:hidden"
       >
         <Link
           href={`/${lang}/`}
-          className={`flex min-h-[40px] flex-1 items-center justify-center rounded-lg text-xs font-semibold no-underline ${
+          className={`flex min-h-[38px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg px-2.5 text-xs font-semibold no-underline ${
             currentPath === "home"
               ? "bg-[var(--ap-surface)] text-[var(--ap-ink)] border border-[var(--ap-border)]"
               : "text-[var(--ap-ink-muted)]"
@@ -156,8 +170,18 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
           {t.navHome}
         </Link>
         <Link
+          href={`/${lang}/products/`}
+          className={`flex min-h-[38px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg px-2.5 text-xs font-semibold no-underline ${
+            currentPath === "products"
+              ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
+              : "text-[var(--ap-ink)]"
+          }`}
+        >
+          {productsLabel}
+        </Link>
+        <Link
           href={`/${lang}/market/`}
-          className={`flex min-h-[40px] flex-1 items-center justify-center rounded-lg text-xs font-semibold no-underline ${
+          className={`flex min-h-[38px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg px-2.5 text-xs font-semibold no-underline ${
             currentPath === "market"
               ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
               : "text-[var(--ap-ink-muted)]"
@@ -167,7 +191,7 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
         </Link>
         <Link
           href={`/${lang}/tools/`}
-          className={`flex min-h-[40px] flex-1 items-center justify-center rounded-lg text-xs font-semibold no-underline ${
+          className={`flex min-h-[38px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg px-2.5 text-xs font-semibold no-underline ${
             currentPath === "tools"
               ? "bg-[var(--ap-surface)] text-[var(--ap-ink)] border border-[var(--ap-border)]"
               : "text-[var(--ap-ink-muted)]"
@@ -177,7 +201,7 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
         </Link>
         <Link
           href={`/${lang}/lab/`}
-          className={`flex min-h-[40px] flex-1 items-center justify-center rounded-lg text-xs font-semibold no-underline ${
+          className={`flex min-h-[38px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg px-2.5 text-xs font-semibold no-underline ${
             currentPath === "lab"
               ? "bg-[var(--ap-emerald-bg)] text-[var(--ap-emerald)] border border-[var(--ap-emerald-border)]"
               : "text-[var(--ap-ink-muted)]"
@@ -187,7 +211,7 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
         </Link>
         <Link
           href={`/${lang}/intel/`}
-          className={`flex min-h-[40px] flex-1 items-center justify-center rounded-lg text-xs font-semibold no-underline ${
+          className={`flex min-h-[38px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg px-2.5 text-xs font-semibold no-underline ${
             currentPath === "intel"
               ? "bg-[var(--ap-surface)] text-[var(--ap-ink)] border border-[var(--ap-border)]"
               : "text-[var(--ap-ink-muted)]"

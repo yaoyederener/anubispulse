@@ -58,6 +58,141 @@
         "hi"
       ],
       "dateModified": "2027-01-01T14:46:16Z"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://anubispulse.com/#products",
+      "name": "AnubisPulse 10 Live Crypto Analytics & On-Chain Intelligence Products",
+      "url": "https://anubispulse.com/en/products/",
+      "inLanguage": [
+        "zh-Hans",
+        "en",
+        "ko",
+        "hi"
+      ],
+      "dateModified": "2027-01-01T14:46:16Z",
+      "hasPart": [
+        {
+          "@type": "WebApplication",
+          "name": "Live Crypto Price & Market Cap Radar (CoinGecko-Style)",
+          "url": "https://anubispulse.com/en/products/coingecko-radar/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Crypto Sector Rotation & Fear & Greed Index (CoinMarketCap-Style)",
+          "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Multi-Chain Live DEX Pool & Flow Radar (DexScreener-Style)",
+          "url": "https://anubispulse.com/en/products/dexscreener-pools/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "DEX Pool Health & Liquidity Depth Score Studio (DEXTools-Style)",
+          "url": "https://anubispulse.com/en/products/dextools-score/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Crypto Liquidations, Funding APR & Long/Short Crowding Desk (Coinglass-Style)",
+          "url": "https://anubispulse.com/en/products/coinglass-derivatives/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Multi-Timeframe Technical Signals & Pivot Points Calculator (TradingView-Style)",
+          "url": "https://anubispulse.com/en/products/tradingview-signals/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "L1 & L2 Chain Fundamentals Benchmarking Desk (Artemis-Style)",
+          "url": "https://anubispulse.com/en/products/artemis-chains/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Web3 Protocol Fees, Revenue & P/F · P/S Valuation Leaderboard (Token Terminal-Style)",
+          "url": "https://anubispulse.com/en/products/tokenterminal-revenue/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Crypto Prediction Market Odds & Kelly Position Calculator (Polymarket-Style)",
+          "url": "https://anubispulse.com/en/products/polymarket-odds/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Interactive Crypto 24H Bubble Heatmap (CryptoBubbles-Style)",
+          "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
     }
   ]
 }
