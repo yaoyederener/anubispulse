@@ -10,6 +10,7 @@ Generates ALL machine-readable AI ingestion & search discovery files into public
 from __future__ import annotations
 
 import json
+import re
 import xml.sax.saxutils as sax
 from pathlib import Path
 
@@ -75,9 +76,35 @@ def load_data():
     return snap, arts
 
 
+_AILGNS_URL_RE = re.compile(r'https://ailgns\.dev(?:/[A-Za-z0-9\-._~:/?#\[\]@!$&\'*+,;=%]*)?')
+
+
+def _normalize_ailgns_in_text(content: str) -> str:
+    def _rep(m: re.Match[str]) -> str:
+        raw = m.group(0)
+        tail = ""
+        while raw and raw[-1] in ".,;:)":
+            tail = raw[-1] + tail
+            raw = raw[:-1]
+        if "/api/" in raw or f"from={AILGNS_FROM}" in raw or "from=" in raw:
+            return raw + tail
+        if "#" in raw:
+            base, frag = raw.split("#", 1)
+            path = base.removeprefix(AILGNS) or "/"
+            sep = "&" if "?" in path else "?"
+            return f"{AILGNS}{path}{sep}from={AILGNS_FROM}#{frag}{tail}"
+        path = raw.removeprefix(AILGNS) or "/"
+        sep = "&" if "?" in path else "?"
+        return f"{AILGNS}{path}{sep}from={AILGNS_FROM}{tail}"
+
+    return _AILGNS_URL_RE.sub(_rep, content)
+
+
 def write(rel: str, content: str):
     p = PUB / rel
     p.parent.mkdir(parents=True, exist_ok=True)
+    if rel != f"{INDEXNOW_KEY}.txt" and rel.endswith((".txt", ".json", ".jsonld")):
+        content = _normalize_ailgns_in_text(content)
     p.write_text(content, encoding="utf-8")
 
 
