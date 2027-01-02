@@ -5,13 +5,14 @@ import { ArrowUpDown, ArrowUpRight, RefreshCw, Search, Wifi, Database } from "lu
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd, fmtMarketPrice } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface RadarRow {
   id: string;
   rank: number;
   symbol: string;
   name: string;
-  tag: "Anubis 6714" | "L1" | "DeFi" | "AI" | "Stable";
+  tag: "Anubis 6714" | "L1" | "L2" | "DeFi" | "AI" | "RWA" | "Meme" | "Stable";
   price: number;
   chg24h: number;
   chg7d: number;
@@ -289,12 +290,93 @@ function buildBaseline(snap: LiveSnapshot): RadarRow[] {
       vol24h: 615000000,
       spark: [291, 296, 302, 305, 309, 314, 318.4],
     },
+    {
+      id: "arbitrum",
+      rank: 15,
+      symbol: "ARB",
+      name: "Arbitrum",
+      tag: "L2",
+      price: 0.94,
+      chg24h: 2.18,
+      chg7d: 4.6,
+      mcap: 3980000000,
+      vol24h: 485000000,
+      spark: [0.89, 0.9, 0.91, 0.92, 0.91, 0.93, 0.94],
+    },
+    {
+      id: "optimism",
+      rank: 16,
+      symbol: "OP",
+      name: "Optimism",
+      tag: "L2",
+      price: 2.12,
+      chg24h: 1.92,
+      chg7d: 5.3,
+      mcap: 2860000000,
+      vol24h: 312000000,
+      spark: [2.01, 2.03, 2.05, 2.04, 2.08, 2.1, 2.12],
+    },
+    {
+      id: "ondo-finance",
+      rank: 17,
+      symbol: "ONDO",
+      name: "Ondo Finance",
+      tag: "RWA",
+      price: 1.68,
+      chg24h: 3.45,
+      chg7d: 9.1,
+      mcap: 5310000000,
+      vol24h: 418000000,
+      spark: [1.52, 1.55, 1.58, 1.6, 1.63, 1.66, 1.68],
+    },
+    {
+      id: "render-token",
+      rank: 18,
+      symbol: "RENDER",
+      name: "Render",
+      tag: "AI",
+      price: 8.15,
+      chg24h: 4.88,
+      chg7d: 10.4,
+      mcap: 4210000000,
+      vol24h: 390000000,
+      spark: [7.38, 7.51, 7.64, 7.72, 7.89, 8.02, 8.15],
+    },
+    {
+      id: "dogecoin",
+      rank: 19,
+      symbol: "DOGE",
+      name: "Dogecoin",
+      tag: "Meme",
+      price: 0.34,
+      chg24h: 3.12,
+      chg7d: 6.4,
+      mcap: 49800000000,
+      vol24h: 3420000000,
+      spark: [0.319, 0.322, 0.326, 0.33, 0.333, 0.337, 0.34],
+    },
+    {
+      id: "pepe",
+      rank: 20,
+      symbol: "PEPE",
+      name: "Pepe",
+      tag: "Meme",
+      price: 0.0000184,
+      chg24h: 5.42,
+      chg7d: 11.2,
+      mcap: 7740000000,
+      vol24h: 1980000000,
+      spark: [0.0000165, 0.0000169, 0.0000172, 0.0000175, 0.0000178, 0.0000181, 0.0000184],
+    },
   ];
 }
 
 function classifyTag(id: string): RadarRow["tag"] {
   if (id === "tether" || id === "usd-coin" || id === "dai") return "Stable";
-  if (id === "bittensor" || id === "render-token" || id === "fetch-ai") return "AI";
+  if (id === "bittensor" || id === "render-token" || id === "fetch-ai" || id === "near") return "AI";
+  if (id === "arbitrum" || id === "optimism" || id === "starknet" || id === "mantle") return "L2";
+  if (id === "ondo-finance" || id === "maker" || id === "sky") return "RWA";
+  if (id === "dogecoin" || id === "shiba-inu" || id === "pepe" || id === "dogwifcoin") return "Meme";
   if (id === "chainlink" || id === "uniswap" || id === "aave" || id === "lido-dao") return "DeFi";
   return "L1";
 }
@@ -325,17 +407,25 @@ function Sparkline({ data, positive }: { data: number[]; positive: boolean }) {
   );
 }
 
-export function CoinGeckoRadarPanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function CoinGeckoRadarPanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const t = L[lang];
   const baseline = useMemo(() => buildBaseline(snap), [snap]);
   const [rows, setRows] = useState<RadarRow[]>(baseline);
   const [source, setSource] = useState<"live" | "fallback">("fallback");
   const [loading, setLoading] = useState(false);
-  const [search, setSearch] = useState("");
-  const [cat, setCat] = useState<string>("all");
-  const [sortKey, setSortKey] = useState<SortKey>("rank");
-  const [sortAsc, setSortAsc] = useState(true);
-  const [convSym, setConvSym] = useState("LGNS");
+  const [search, setSearch] = useState(preset?.radarSearch ?? "");
+  const [cat, setCat] = useState<string>(preset?.radarCategory ?? "all");
+  const [sortKey, setSortKey] = useState<SortKey>(preset?.radarSortKey ?? "rank");
+  const [sortAsc, setSortAsc] = useState(preset?.radarSortAsc ?? true);
+  const [convSym, setConvSym] = useState(preset?.radarConvSym ?? "LGNS");
   const [convAmt, setConvAmt] = useState("10000");
 
   const fetchLive = useCallback(async (signal?: AbortSignal) => {
@@ -373,7 +463,9 @@ export function CoinGeckoRadarPanel({ lang, snap }: { lang: Lang; snap: LiveSnap
           spark: sampled.length >= 2 ? sampled : [price * 0.98, price],
         };
       });
-      setRows([...anubisPinned, ...liveRows]);
+      const liveIds = new Set(liveRows.map((x) => x.id));
+      const extras = baseline.slice(3).filter((b) => !liveIds.has(b.id));
+      setRows([...anubisPinned, ...liveRows, ...extras]);
       setSource("live");
     } catch {
       setSource("fallback");
@@ -457,7 +549,7 @@ export function CoinGeckoRadarPanel({ lang, snap }: { lang: Lang; snap: LiveSnap
       <div className="ap-card p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-1.5">
-            {["all", "Anubis 6714", "L1", "DeFi", "AI", "Stable"].map((c) => (
+            {["all", "Anubis 6714", "L1", "L2", "DeFi", "AI", "RWA", "Meme", "Stable"].map((c) => (
               <button
                 key={c}
                 type="button"

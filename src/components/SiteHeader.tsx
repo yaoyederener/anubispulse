@@ -6,9 +6,10 @@ interface SiteHeaderProps {
   lang: Lang;
   currentPath?: "home" | "market" | "products" | "tools" | "lab" | "intel";
   slug?: string;
+  subSlug?: string;
 }
 
-export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps) {
+export function SiteHeader({ lang, currentPath = "home", slug, subSlug }: SiteHeaderProps) {
   const t = UI[lang];
   const labLabel = lang === "zh" ? "AI 实验室" : lang === "ko" ? "AI 랩" : lang === "hi" ? "AI लैब" : "AI Lab";
   const marketLabel = lang === "zh" ? "行情榜" : lang === "ko" ? "시세" : lang === "hi" ? "मार्केट" : "Market";
@@ -18,6 +19,7 @@ export function SiteHeader({ lang, currentPath = "home", slug }: SiteHeaderProps
   function langHref(target: Lang) {
     if (currentPath === "market" && slug) return `/${target}/market/${slug}/`;
     if (currentPath === "market") return `/${target}/market/`;
+    if (currentPath === "products" && slug && subSlug) return `/${target}/products/${slug}/${subSlug}/`;
     if (currentPath === "products" && slug) return `/${target}/products/${slug}/`;
     if (currentPath === "products") return `/${target}/products/`;
     if (currentPath === "tools") return `/${target}/tools/`;

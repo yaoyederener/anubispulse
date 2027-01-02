@@ -82,7 +82,65 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Layer 1 Crypto Sector Live Market Cap & Price Radar",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/layer-1/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Layer 2 Rollup Tokens Live Market Cap & Scaling Radar",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/layer-2/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "DeFi Bluechip Tokens Live Market Cap & Cashflow Radar",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/defi-bluechips/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Stablecoins Live Peg, Market Cap & Settlement Velocity Radar",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/stablecoins/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "AI × Crypto & DePIN Compute Live Sector Radar",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/ai-crypto/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "RWA (Real-World Assets) & Tokenized Equities Live Radar",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/rwa-tokens/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Meme Coin Leaders Live Volume & Volatility Radar",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/meme-leaders/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Anubis Chain (6714) Ecosystem Live Radar — AiLGNS, LGNS & gLGNS",
+              "url": "https://anubispulse.com/en/products/coingecko-radar/anubis-ecosystem/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -94,7 +152,58 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Extreme Fear Playbook (F&G < 25) — Capitulation & Limit Execution",
+              "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/extreme-fear-playbook/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Extreme Greed Top Signals (F&G > 75) & Staged Profit-Taking",
+              "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/greed-top-signals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Bitcoin Dominance (BTC.D) Four-Quadrant Capital Rotation Guide",
+              "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/btc-dominance/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Altcoin Season Index (0–100) & 30D Sector Breadth Monitor",
+              "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/altcoin-season-index/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Stablecoin Supply Ratio (SSR) & On-Chain Buying Power Desk",
+              "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/stablecoin-ssr/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Funding Rate Sentiment & Derivatives Crowding Monitor",
+              "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/funding-sentiment/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Global Macro Liquidity (M2 / Fed Rates) & Crypto Cycle Monitor",
+              "url": "https://anubispulse.com/en/products/coinmarketcap-sentiment/macro-liquidity-cycle/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -106,7 +215,65 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Anubis 6714 Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/anubis-pools/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Solana Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/solana-pools/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Ethereum Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/ethereum-pools/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Base Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/base-pools/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "BNB Chain (BSC) Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/bsc-pools/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Arbitrum Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/arbitrum-pools/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Polygon PoS Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/polygon-pools/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Hyperliquid Spot Live DEX Pools, Liquidity & Orderflow Radar",
+              "url": "https://anubispulse.com/en/products/dexscreener-pools/hyperliquid-spot/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -118,7 +285,58 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Anubis LGNS Pool Health Audit & Sell-Tax vs OTC Calculator",
+              "url": "https://anubispulse.com/en/products/dextools-score/lgns-dai-pool/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Anubis AiLGNS / DAI Core Pool Health & Slippage Audit",
+              "url": "https://anubispulse.com/en/products/dextools-score/ailgns-dai-pool/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Anubis gLGNS High-APR Governance Pool Depth & Slippage Audit",
+              "url": "https://anubispulse.com/en/products/dextools-score/glgns-dai-pool/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Ethereum WETH / USDC Uniswap V3 Institutional Benchmark Audit",
+              "url": "https://anubispulse.com/en/products/dextools-score/eth-usdc-v3/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Solana SOL / USDC Raydium CLMM High-Velocity Pool Audit",
+              "url": "https://anubispulse.com/en/products/dextools-score/sol-usdc-raydium/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "BNB Chain WBNB / USDT PancakeSwap V3 Pool Health Audit",
+              "url": "https://anubispulse.com/en/products/dextools-score/wbnb-usdt-pancake/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Low-Liquidity Slippage Trap & Honeypot Dissection Lab",
+              "url": "https://anubispulse.com/en/products/dextools-score/low-liq-slippage-trap/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -130,7 +348,65 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "BTC (BTCUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/btc-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "ETH (ETHUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/eth-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "SOL (SOLUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/sol-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "XRP (XRPUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/xrp-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "DOGE (DOGEUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/doge-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "BNB (BNBUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/bnb-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "SUI (SUIUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/sui-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "HYPE (HYPEUSDT) Liquidations, Funding APR & Long/Short Crowding Desk",
+              "url": "https://anubispulse.com/en/products/coinglass-derivatives/hype-derivatives/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -142,7 +418,58 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "RSI (14) Divergence Playbook & Pivot Level Confluence",
+              "url": "https://anubispulse.com/en/products/tradingview-signals/rsi-divergence/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "MACD (12,26,9) Crossover & Histogram Momentum Desk",
+              "url": "https://anubispulse.com/en/products/tradingview-signals/macd-crossover/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Bollinger Band Squeeze & %B Volatility Breakout Playbook",
+              "url": "https://anubispulse.com/en/products/tradingview-signals/bollinger-squeeze/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Intraday Pivot Points (Classic, Woodie & Camarilla) Execution Desk",
+              "url": "https://anubispulse.com/en/products/tradingview-signals/pivot-points-intraday/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "EMA 200 Bull/Bear Regime Filter & Pullback Execution Guide",
+              "url": "https://anubispulse.com/en/products/tradingview-signals/ema-200-trend/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Institutional VWAP & Intraday Mean-Reversion Execution Guide",
+              "url": "https://anubispulse.com/en/products/tradingview-signals/vwap-institutional/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Fibonacci Retracement (0.382 / 0.618) & Extension Pivot Calculator",
+              "url": "https://anubispulse.com/en/products/tradingview-signals/fibonacci-retracement/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -154,7 +481,65 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Ethereum Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/ethereum-fundamentals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Solana Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/solana-fundamentals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Base Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/base-fundamentals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Arbitrum One Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/arbitrum-fundamentals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Polygon PoS Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/polygon-fundamentals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "BNB Chain Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/bnb-chain-fundamentals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Tron (TRC-20) Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/tron-stablecoin-rail/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Anubis Chain (6714) Chain Fundamentals — DAA, Gas, TVL & Stablecoin Flow Comparator",
+              "url": "https://anubispulse.com/en/products/artemis-chains/anubis-6714-fundamentals/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -166,7 +551,65 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Tether (USDT) Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/tether-revenue/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Circle (USDC) Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/circle-revenue/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Uniswap Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/uniswap-fees/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Aave Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/aave-revenue/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Lido Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/lido-revenue/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Hyperliquid Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/hyperliquid-revenue/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Raydium Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/raydium-fees/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Jito MEV Protocol Fees, P/F & P/S Valuation & Real-Yield Breakdown",
+              "url": "https://anubispulse.com/en/products/tokenterminal-revenue/jito-mev-fees/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -178,7 +621,58 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Bitcoin ($120K+) Price Target Prediction Odds & Kelly Breakdown",
+              "url": "https://anubispulse.com/en/products/polymarket-odds/btc-price-targets/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Ethereum Spot ETF Staking Approval Odds & Catalyst Desk",
+              "url": "https://anubispulse.com/en/products/polymarket-odds/eth-etf-staking/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Fed Rate Cut Prediction Market Odds vs CME FedWatch",
+              "url": "https://anubispulse.com/en/products/polymarket-odds/fed-rate-cuts/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "US Crypto Market Structure & Stablecoin Bill Odds Desk",
+              "url": "https://anubispulse.com/en/products/polymarket-odds/us-crypto-regulation/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Solana (SOL) Spot ETF Inflow Odds & Asymmetric Payoff Desk",
+              "url": "https://anubispulse.com/en/products/polymarket-odds/sol-etf-odds/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Global Stablecoin $300B Market Cap Odds & Liquidity Proxy",
+              "url": "https://anubispulse.com/en/products/polymarket-odds/stablecoin-marketcap/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Prediction Market Kelly Criterion & Expected Value (EV) Guide",
+              "url": "https://anubispulse.com/en/products/polymarket-odds/kelly-sizing-guide/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         },
         {
           "@type": "WebApplication",
@@ -190,7 +684,58 @@
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
-          }
+          },
+          "hasPart": [
+            {
+              "@type": "WebApplication",
+              "name": "Top 10 Mega-Cap Crypto Bubble Heatmap",
+              "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/top-10-mega-caps/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Major Crypto 7D Momentum Full-Market Bubble Heatmap",
+              "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/top-50-majors/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "DeFi Protocols 7D Performance Bubble Heatmap",
+              "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/defi-heatmap/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "AI Agent & DePIN Compute Crypto Bubble Heatmap",
+              "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/ai-agent-heatmap/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Meme Coin 24H Volume & Volatility Bubble Map",
+              "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/meme-volatility-map/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Ethereum Layer 2 Rotation Bubble Heatmap (ARB / OP / Base)",
+              "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/l2-rotation-map/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            },
+            {
+              "@type": "WebApplication",
+              "name": "Anubis Chain (6714) Core Assets TVL Bubble Heatmap",
+              "url": "https://anubispulse.com/en/products/cryptobubbles-heatmap/anubis-assets-map/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web"
+            }
+          ]
         }
       ]
     }

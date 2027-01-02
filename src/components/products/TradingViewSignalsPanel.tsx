@@ -4,6 +4,7 @@ import { useState } from "react";
 import { ArrowUpRight, LineChart } from "lucide-react";
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 type PivotMethod = "classic" | "fibonacci" | "woodie" | "camarilla";
 
@@ -25,7 +26,15 @@ function fmtPx(v: number): string {
   return v.toFixed(6);
 }
 
-export function TradingViewSignalsPanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function TradingViewSignalsPanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const btc = snap.macro_crypto?.BTC?.price_usd || 96400;
   const eth = snap.macro_crypto?.ETH?.price_usd || 3480;
   const sol = snap.macro_crypto?.SOL?.price_usd || 215;
@@ -56,14 +65,17 @@ export function TradingViewSignalsPanel({ lang, snap }: { lang: Lang; snap: Live
     },
   ];
 
-  const [high, setHigh] = useState(presets[0].high);
-  const [low, setLow] = useState(presets[0].low);
-  const [close, setClose] = useState(presets[0].close);
-  const [method, setMethod] = useState<PivotMethod>("classic");
-  const [rsi, setRsi] = useState(presets[0].rsi);
-  const [macdHist, setMacdHist] = useState(presets[0].macdHist);
-  const [bbPct, setBbPct] = useState(presets[0].bbPct);
-  const [emaAbove, setEmaAbove] = useState(presets[0].emaAbove);
+  const initAsset =
+    presets.find((p) => p.sym === preset?.tvAssetSym) ?? presets[0];
+
+  const [high, setHigh] = useState(initAsset.high);
+  const [low, setLow] = useState(initAsset.low);
+  const [close, setClose] = useState(initAsset.close);
+  const [method, setMethod] = useState<PivotMethod>(preset?.tvMethod ?? "classic");
+  const [rsi, setRsi] = useState(preset?.tvRsi ?? initAsset.rsi);
+  const [macdHist, setMacdHist] = useState(preset?.tvMacdHist ?? initAsset.macdHist);
+  const [bbPct, setBbPct] = useState(preset?.tvBbPct ?? initAsset.bbPct);
+  const [emaAbove, setEmaAbove] = useState(preset?.tvEmaAbove ?? initAsset.emaAbove);
 
   function applyPreset(p: AssetPreset) {
     setHigh(p.high);

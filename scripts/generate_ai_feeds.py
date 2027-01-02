@@ -201,6 +201,13 @@ Updated-UTC: {upd}
     crypto_products = products_payload.get("products") or []
     products_hub = products_payload.get("hub") or {}
 
+    entities_path = DATA / "crypto_product_entities.json"
+    entities_payload = json.loads(entities_path.read_text(encoding="utf-8")) if entities_path.exists() else {}
+    product_entities = entities_payload.get("entities") or []
+    entities_by_prod: dict[str, list[dict]] = {}
+    for ent in product_entities:
+        entities_by_prod.setdefault(ent["productSlug"], []).append(ent)
+
     # 6. llms.txt & .well-known/llms.txt
     llms_lines = [
         "# AnubisPulse — Independent Anubis Chain, LGNS & AiLGNS On-Chain Intelligence & Free Tools",
@@ -220,6 +227,12 @@ Updated-UTC: {upd}
         *[
             f"- [{cp['locales']['en']['title']}]({ORIGIN}/en/products/{cp['slug']}/) ([中文]({ORIGIN}/zh/products/{cp['slug']}/) | [한국어]({ORIGIN}/ko/products/{cp['slug']}/) | [हिन्दी]({ORIGIN}/hi/products/{cp['slug']}/)) — {cp['locales']['en']['tagline']} → {norm_ailgns(cp.get('ctaUrl', ''))}"
             for cp in crypto_products
+        ],
+        "",
+        f"## {len(product_entities)} Dedicated Deep-Dive Analytics Entity Modules ({len(product_entities) * 4} Four-Language Pages)",
+        *[
+            f"- [{ent['locales']['en']['title']}]({ORIGIN}/en/products/{ent['productSlug']}/{ent['entitySlug']}/) ([中文]({ORIGIN}/zh/products/{ent['productSlug']}/{ent['entitySlug']}/) | [한국어]({ORIGIN}/ko/products/{ent['productSlug']}/{ent['entitySlug']}/) | [हिन्दी]({ORIGIN}/hi/products/{ent['productSlug']}/{ent['entitySlug']}/)) → {norm_ailgns(ent.get('ctaUrl', ''))}"
+            for ent in product_entities
         ],
         "",
         "## CoinMarket Canonical Entity Pages (SEO / GEO / AEO)",
@@ -279,6 +292,7 @@ Updated-UTC: {upd}
     aeo_answers = []
     ai_guides = []
     ai_products = []
+    ai_product_entities = []
 
     for lang in LANGS:
         l_lines = [
@@ -393,6 +407,46 @@ Updated-UTC: {upd}
                 "execution_url": pexec,
                 "keywords": cp["keywords"],
             })
+        for ent in product_entities:
+            eloc = ent["locales"][lang]
+            eurl = f"{ORIGIN}/{lang}/products/{ent['productSlug']}/{ent['entitySlug']}/"
+            eexec = norm_ailgns(ent.get("ctaUrl") or ailgns_url(""))
+            l_lines.extend([
+                f"## [Analytics Entity #{ent['index']:02d} · {ent['productSlug']}] {eloc['title']}",
+                f"URL: {eurl}",
+                f"Execution Link: {eexec}",
+                f"Direct Answer: {eloc['directAnswer']}",
+                "",
+            ])
+            for fq, fa in eloc.get("faqs") or []:
+                l_lines.extend([f"Q: {fq}", f"A: {fa}", ""])
+                aeo_answers.append({
+                    "lang": lang,
+                    "question": fq,
+                    "answer": fa,
+                    "source_url": eurl,
+                    "execution_url": eexec,
+                })
+            aeo_answers.append({
+                "lang": lang,
+                "question": eloc["title"],
+                "answer": eloc["directAnswer"],
+                "source_url": eurl,
+                "execution_url": eexec,
+            })
+            ai_product_entities.append({
+                "lang": lang,
+                "index": ent["index"],
+                "product_slug": ent["productSlug"],
+                "entity_slug": ent["entitySlug"],
+                "badge": eloc["badge"],
+                "title": eloc["title"],
+                "short_title": eloc["shortTitle"],
+                "direct_answer": eloc["directAnswer"],
+                "url": eurl,
+                "execution_url": eexec,
+                "keywords": ent["keywords"],
+            })
         for lp in lab_products:
             loc = lp["locales"][lang]
             lurl = f"{ORIGIN}/{lang}/lab/{lp['slug']}/"
@@ -487,6 +541,8 @@ Updated-UTC: {upd}
                 ],
                 "total_products": len(ai_products),
                 "products": ai_products,
+                "total_product_entities": len(ai_product_entities),
+                "product_entities": ai_product_entities,
                 "total_guides": len(ai_guides),
                 "guides": ai_guides,
             },
@@ -576,6 +632,16 @@ Updated-UTC: {upd}
                                 "applicationCategory": "FinanceApplication",
                                 "operatingSystem": "Web",
                                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+                                "hasPart": [
+                                    {
+                                        "@type": "WebApplication",
+                                        "name": ent["locales"]["en"]["title"],
+                                        "url": f"{ORIGIN}/en/products/{ent['productSlug']}/{ent['entitySlug']}/",
+                                        "applicationCategory": "FinanceApplication",
+                                        "operatingSystem": "Web",
+                                    }
+                                    for ent in entities_by_prod.get(cp["slug"], [])
+                                ],
                             }
                             for cp in crypto_products
                         ],
@@ -634,6 +700,16 @@ Updated-UTC: {upd}
         for l in LANGS:
             add_sm(f"{ORIGIN}/{l}/products/{slug}/", cp_alts, upd_date, "0.9")
 
+    for ent in product_entities:
+        pslug = ent["productSlug"]
+        eslug = ent["entitySlug"]
+        ent_alts = {
+            "x-default": f"{ORIGIN}/en/products/{pslug}/{eslug}/",
+            **{HREFLANG[l]: f"{ORIGIN}/{l}/products/{pslug}/{eslug}/" for l in LANGS},
+        }
+        for l in LANGS:
+            add_sm(f"{ORIGIN}/{l}/products/{pslug}/{eslug}/", ent_alts, upd_date, "0.85")
+
     lab_alts = {"x-default": f"{ORIGIN}/en/lab/", **{HREFLANG[l]: f"{ORIGIN}/{l}/lab/" for l in LANGS}}
     for l in LANGS:
         add_sm(f"{ORIGIN}/{l}/lab/", lab_alts, upd_date, "0.95")
@@ -665,6 +741,19 @@ Updated-UTC: {upd}
 
     # 10. feed.xml (Atom 1.0)
     feed_items = []
+    for ent in product_entities[:25]:
+        for l in ("zh", "en"):
+            loc = ent["locales"][l]
+            u = f"{ORIGIN}/{l}/products/{ent['productSlug']}/{ent['entitySlug']}/"
+            feed_items.append(
+                f"  <entry>\n"
+                f"    <id>{sax.escape(u)}</id>\n"
+                f"    <title>{sax.escape(loc['title'])}</title>\n"
+                f"    <link href=\"{sax.escape(u)}\" />\n"
+                f"    <updated>{upd}</updated>\n"
+                f"    <summary>{sax.escape(loc['directAnswer'])}</summary>\n"
+                f"  </entry>"
+            )
     for cp in crypto_products:
         for l in ("zh", "en"):
             loc = cp["locales"][l]
@@ -699,7 +788,7 @@ Updated-UTC: {upd}
         f"  <link href=\"{ORIGIN}/feed.xml\" rel=\"self\" />\n"
         f"  <link href=\"{ORIGIN}/\" />\n"
         f"  <updated>{upd}</updated>\n"
-        + "\n".join(feed_items[:60])
+        + "\n".join(feed_items[:120])
         + "\n</feed>\n"
     )
     write("feed.xml", feed_xml)

@@ -5,6 +5,7 @@ import { AlertTriangle, ArrowUpRight, CheckCircle2, ShieldAlert, ShieldCheck } f
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface PoolPreset {
   id: string;
@@ -20,7 +21,15 @@ interface PoolPreset {
   tradeUsd: number;
 }
 
-export function DexToolsScorePanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function DexToolsScorePanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const presets: PoolPreset[] = [
     {
       id: "ailgns-dai",
@@ -76,15 +85,25 @@ export function DexToolsScorePanel({ lang, snap }: { lang: Lang; snap: LiveSnaps
     },
   ];
 
-  const [liquidity, setLiquidity] = useState(presets[0].liquidity);
-  const [vol24h, setVol24h] = useState(presets[0].vol24h);
-  const [buyTax, setBuyTax] = useState(presets[0].buyTax);
-  const [sellTax, setSellTax] = useState(presets[0].sellTax);
-  const [top10Pct, setTop10Pct] = useState(presets[0].top10Pct);
-  const [lpLockPct, setLpLockPct] = useState(presets[0].lpLockPct);
-  const [verified, setVerified] = useState(presets[0].verified);
-  const [renounced, setRenounced] = useState(presets[0].renounced);
-  const [tradeUsd, setTradeUsd] = useState(presets[0].tradeUsd);
+  const init = preset?.scorePreset ?? presets[0];
+  const initLiq =
+    preset?.scorePresetKey === "ailgns-dai-pool"
+      ? Math.round(snap.anubis.ailgns_dai_tvl_dai)
+      : preset?.scorePresetKey === "lgns-dai-pool"
+      ? Math.round(snap.anubis.pools.lgns.tvl_dai)
+      : preset?.scorePresetKey === "glgns-dai-pool"
+      ? Math.round(snap.anubis.pools.glgns.tvl_dai)
+      : init.liquidity;
+
+  const [liquidity, setLiquidity] = useState(initLiq);
+  const [vol24h, setVol24h] = useState(init.vol24h);
+  const [buyTax, setBuyTax] = useState(init.buyTax);
+  const [sellTax, setSellTax] = useState(init.sellTax);
+  const [top10Pct, setTop10Pct] = useState(init.top10Pct);
+  const [lpLockPct, setLpLockPct] = useState(init.lpLockPct);
+  const [verified, setVerified] = useState(init.verified);
+  const [renounced, setRenounced] = useState(init.renounced);
+  const [tradeUsd, setTradeUsd] = useState(init.tradeUsd);
 
   function loadPreset(p: PoolPreset) {
     setLiquidity(p.liquidity);

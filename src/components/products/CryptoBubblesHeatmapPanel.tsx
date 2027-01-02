@@ -5,12 +5,13 @@ import { ArrowUpRight, Database, Wifi } from "lucide-react";
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd, fmtMarketPrice } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface BubbleCoin {
   id: string;
   symbol: string;
   name: string;
-  sector: "Anubis 6714" | "L1" | "DeFi" | "AI";
+  sector: "Anubis 6714" | "L1" | "L2" | "DeFi" | "AI" | "Meme";
   price: number;
   chg24h: number;
   chg7d: number;
@@ -42,8 +43,12 @@ function buildBubbles(snap: LiveSnapshot): BubbleCoin[] {
     { id: "render-token", symbol: "RENDER", name: "Render", sector: "AI", price: 8.15, chg24h: 4.88, chg7d: 10.4, mcap: 4210000000, vol24h: 390000000, route: "stocks" },
     { id: "fetch-ai", symbol: "FET", name: "Artificial Superintel", sector: "AI", price: 1.54, chg24h: -2.35, chg7d: -3.8, mcap: 3820000000, vol24h: 310000000, route: "stocks" },
     { id: "avalanche-2", symbol: "AVAX", name: "Avalanche", sector: "L1", price: 41.2, chg24h: -1.92, chg7d: -2.4, mcap: 16900000000, vol24h: 720000000, route: "stocks" },
-    { id: "arbitrum", symbol: "ARB", name: "Arbitrum", sector: "DeFi", price: 0.94, chg24h: -3.14, chg7d: -5.1, mcap: 3980000000, vol24h: 485000000, route: "stocks" },
-    { id: "dogecoin", symbol: "DOGE", name: "Dogecoin", sector: "L1", price: 0.34, chg24h: -2.75, chg7d: 4.5, mcap: 49800000000, vol24h: 3420000000, route: "stocks" },
+    { id: "arbitrum", symbol: "ARB", name: "Arbitrum", sector: "L2", price: 0.94, chg24h: -3.14, chg7d: -5.1, mcap: 3980000000, vol24h: 485000000, route: "stocks" },
+    { id: "optimism", symbol: "OP", name: "Optimism", sector: "L2", price: 2.12, chg24h: 2.34, chg7d: 5.8, mcap: 2860000000, vol24h: 312000000, route: "stocks" },
+    { id: "aerodrome-finance", symbol: "AERO", name: "Aerodrome (Base)", sector: "L2", price: 1.48, chg24h: 4.62, chg7d: 11.4, mcap: 1150000000, vol24h: 195000000, route: "stocks" },
+    { id: "dogecoin", symbol: "DOGE", name: "Dogecoin", sector: "Meme", price: 0.34, chg24h: -2.75, chg7d: 4.5, mcap: 49800000000, vol24h: 3420000000, route: "stocks" },
+    { id: "pepe", symbol: "PEPE", name: "Pepe", sector: "Meme", price: 0.0000184, chg24h: 5.42, chg7d: 11.2, mcap: 7740000000, vol24h: 1980000000, route: "stocks" },
+    { id: "dogwifcoin", symbol: "WIF", name: "dogwifhat", sector: "Meme", price: 2.38, chg24h: -4.15, chg7d: 8.6, mcap: 2380000000, vol24h: 690000000, route: "stocks" },
     { id: "near", symbol: "NEAR", name: "NEAR Protocol", sector: "AI", price: 5.62, chg24h: 3.15, chg7d: 8.3, mcap: 6580000000, vol24h: 440000000, route: "stocks" },
   ];
 }
@@ -56,14 +61,23 @@ function bubbleColors(chg: number): { fill: string; stroke: string; text: string
   return { fill: "#b91c1c", stroke: "#7f1d1d", text: "#ffffff" };
 }
 
-export function CryptoBubblesHeatmapPanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function CryptoBubblesHeatmapPanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const initial = useMemo(() => buildBubbles(snap), [snap]);
   const [coins, setCoins] = useState<BubbleCoin[]>(initial);
   const [live, setLive] = useState(false);
-  const [sizeBy, setSizeBy] = useState<"change" | "mcap" | "vol24h">("change");
-  const [tf, setTf] = useState<"24h" | "7d">("24h");
-  const [sector, setSector] = useState<string>("all");
-  const [selectedId, setSelectedId] = useState<string>("ailgns");
+  const [sizeBy, setSizeBy] = useState<"change" | "mcap" | "vol24h">(preset?.bubbleSizeBy ?? "change");
+  const [tf, setTf] = useState<"24h" | "7d">(preset?.bubbleTf ?? "24h");
+  const [sector, setSector] = useState<string>(preset?.bubbleSector ?? "all");
+  const [selectedId, setSelectedId] = useState<string>(preset?.bubbleSelectedId ?? "ailgns");
+  const limitCount = preset?.bubbleLimit;
 
   useEffect(() => {
     const ctrl = new AbortController();
@@ -108,8 +122,12 @@ export function CryptoBubblesHeatmapPanel({ lang, snap }: { lang: Lang; snap: Li
   }, [initial]);
 
   const filtered = useMemo(() => {
-    return coins.filter((c) => sector === "all" || c.sector === sector);
-  }, [coins, sector]);
+    const base = coins.filter((c) => sector === "all" || c.sector === sector);
+    if (limitCount && sector === "all" && limitCount < base.length) {
+      return [...base].sort((a, b) => b.mcap - a.mcap).slice(0, limitCount);
+    }
+    return base;
+  }, [coins, sector, limitCount]);
 
   // Deterministic non-overlapping packed grid/spiral SVG coordinates (viewBox 760 x 430)
   const laidOut = useMemo(() => {
@@ -182,7 +200,7 @@ export function CryptoBubblesHeatmapPanel({ lang, snap }: { lang: Lang; snap: Li
       {/* Toolbar */}
       <div className="ap-card flex flex-wrap items-center justify-between gap-3 p-4">
         <div className="flex flex-wrap gap-1.5">
-          {["all", "Anubis 6714", "L1", "DeFi", "AI"].map((s) => (
+          {["all", "Anubis 6714", "L1", "L2", "DeFi", "AI", "Meme"].map((s) => (
             <button
               key={s}
               type="button"
@@ -193,7 +211,7 @@ export function CryptoBubblesHeatmapPanel({ lang, snap }: { lang: Lang; snap: Li
                   : "border border-[var(--ap-border)] bg-white text-[var(--ap-ink-muted)]"
               }`}
             >
-              {s === "all" ? (lang === "zh" ? "全部 20 币" : "All 20") : s}
+              {s === "all" ? (lang === "zh" ? "全部" : "All") : s}
             </button>
           ))}
         </div>

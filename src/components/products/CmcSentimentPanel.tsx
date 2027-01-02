@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Database, Flame, TrendingUp, Wifi } from "lucide-react";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface FngEntry {
   value: number;
@@ -156,10 +157,17 @@ function classifyZone(val: number, lang: Lang): { name: string; color: string; a
   };
 }
 
-export function CmcSentimentPanel({ lang }: { lang: Lang }) {
+export function CmcSentimentPanel({
+  lang,
+  preset,
+}: {
+  lang: Lang;
+  preset?: EntityPresetConfig;
+}) {
   const [fng, setFng] = useState<FngEntry[]>(FALLBACK_FNG);
   const [live, setLive] = useState(false);
-  const [tf, setTf] = useState<"24h" | "7d" | "30d">("7d");
+  const [tf, setTf] = useState<"24h" | "7d" | "30d">(preset?.sentimentTf ?? "7d");
+  const highlightId = preset?.sentimentHighlightSector;
 
   useEffect(() => {
     const ctrl = new AbortController();
@@ -276,6 +284,11 @@ export function CmcSentimentPanel({ lang }: { lang: Lang }) {
             <div className="mt-2 flex items-center gap-4 text-xs text-[var(--ap-ink-muted)] font-mono-num">
               <span>{lang === "zh" ? "昨日" : "Yesterday"}: {prev.value}</span>
               <span>{lang === "zh" ? "7日前" : "7d Ago"}: {weekAgo.value}</span>
+              {preset?.sentimentFocusRange ? (
+                <span className="rounded bg-[var(--ap-emerald-bg)] px-2 py-0.5 font-semibold text-[var(--ap-emerald)]">
+                  {preset.sentimentFocusRange}
+                </span>
+              ) : null}
             </div>
           </div>
 
@@ -345,7 +358,11 @@ export function CmcSentimentPanel({ lang }: { lang: Lang }) {
               return (
                 <div
                   key={sec.id}
-                  className="rounded-xl border border-[var(--ap-border)] bg-[var(--ap-bg)]/50 p-3"
+                  className={`rounded-xl border p-3 ${
+                    highlightId === sec.id
+                      ? "border-[var(--ap-emerald-border)] bg-[var(--ap-emerald-bg)]/45"
+                      : "border-[var(--ap-border)] bg-[var(--ap-bg)]/50"
+                  }`}
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                     <div className="flex items-center gap-2">

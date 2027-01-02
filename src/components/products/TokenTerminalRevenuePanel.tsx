@@ -5,8 +5,9 @@ import { ArrowUpDown, ArrowUpRight, BarChart3 } from "lucide-react";
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
-type Sector = "L1/L2" | "DEX" | "Lending" | "Perps" | "Anubis DeFi";
+type Sector = "L1/L2" | "DEX" | "Lending" | "Perps" | "Stablecoin" | "Staking" | "Anubis DeFi";
 
 interface ProtocolRow {
   id: string;
@@ -28,11 +29,15 @@ function buildProtocols(snap: LiveSnapshot): ProtocolRow[] {
       (snap.anubis.pools.glgns.tvl_dai || 0)) /
     1e6;
   return [
+    { id: "tether", name: "Tether", ticker: "USDT", sector: "Stablecoin", fees30dM: 570, rev30dM: 542, fdvM: 142100 },
+    { id: "circle", name: "Circle", ticker: "USDC", sector: "Stablecoin", fees30dM: 165, rev30dM: 82.5, fdvM: 46900 },
     { id: "ethereum", name: "Ethereum", ticker: "ETH", sector: "L1/L2", fees30dM: 182, rev30dM: 134, fdvM: 418000 },
     { id: "solana", name: "Solana", ticker: "SOL", sector: "L1/L2", fees30dM: 148, rev30dM: 74, fdvM: 126000 },
-    { id: "hyperliquid", name: "Hyperliquid", ticker: "HYPE", sector: "Perps", fees30dM: 78, rev30dM: 72, fdvM: 21400 },
     { id: "uniswap", name: "Uniswap", ticker: "UNI", sector: "DEX", fees30dM: 94, rev30dM: 16, fdvM: 13900 },
     { id: "raydium", name: "Raydium", ticker: "RAY", sector: "DEX", fees30dM: 86, rev30dM: 14, fdvM: 2850 },
+    { id: "lido", name: "Lido", ticker: "LDO", sector: "Staking", fees30dM: 81.7, rev30dM: 8.2, fdvM: 1850 },
+    { id: "hyperliquid", name: "Hyperliquid", ticker: "HYPE", sector: "Perps", fees30dM: 78, rev30dM: 72, fdvM: 21400 },
+    { id: "jito", name: "Jito MEV", ticker: "JTO", sector: "Staking", fees30dM: 72, rev30dM: 10.8, fdvM: 3100 },
     { id: "aave", name: "Aave", ticker: "AAVE", sector: "Lending", fees30dM: 54, rev30dM: 18, fdvM: 5100 },
     { id: "aerodrome", name: "Aerodrome", ticker: "AERO", sector: "DEX", fees30dM: 32, rev30dM: 31, fdvM: 2180 },
     { id: "gmx", name: "GMX", ticker: "GMX", sector: "Perps", fees30dM: 18, rev30dM: 6.5, fdvM: 340 },
@@ -50,17 +55,26 @@ function buildProtocols(snap: LiveSnapshot): ProtocolRow[] {
   ];
 }
 
-export function TokenTerminalRevenuePanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function TokenTerminalRevenuePanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const base = useMemo(() => buildProtocols(snap), [snap]);
-  const [sector, setSector] = useState<string>("all");
+  const [sector, setSector] = useState<string>(preset?.ttSector ?? "all");
   const [sortBy, setSortBy] = useState<ProtoSort>("fees30dM");
   const [asc, setAsc] = useState(false);
 
   // Interactive P/F & P/S Real-Yield Valuation Calculator
-  const [calcFdvM, setCalcFdvM] = useState(1200);
-  const [calcAnnFeesM, setCalcAnnFeesM] = useState(180);
-  const [takeRatePct, setTakeRatePct] = useState(35);
-  const [holderSharePct, setHolderSharePct] = useState(50);
+  const [calcFdvM, setCalcFdvM] = useState(preset?.ttFdvM ?? 1200);
+  const [calcAnnFeesM, setCalcAnnFeesM] = useState(preset?.ttAnnFeesM ?? 180);
+  const [takeRatePct, setTakeRatePct] = useState(preset?.ttTakeRatePct ?? 35);
+  const [holderSharePct, setHolderSharePct] = useState(preset?.ttHolderSharePct ?? 50);
+  const focusPid = preset?.ttProtocolId;
 
   const enriched = useMemo(() => {
     return base.map((p) => {
@@ -107,7 +121,7 @@ export function TokenTerminalRevenuePanel({ lang, snap }: { lang: Lang; snap: Li
       <div className="ap-card p-5">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap gap-1.5">
-            {["all", "L1/L2", "DEX", "Lending", "Perps", "Anubis DeFi"].map((s) => (
+            {["all", "Stablecoin", "L1/L2", "DEX", "Lending", "Staking", "Perps", "Anubis DeFi"].map((s) => (
               <button
                 key={s}
                 type="button"
@@ -170,7 +184,7 @@ export function TokenTerminalRevenuePanel({ lang, snap }: { lang: Lang; snap: Li
                     setTakeRatePct(Math.round(p.capturePct));
                   }}
                   className={`cursor-pointer transition-colors hover:bg-[var(--ap-bg)] ${
-                    p.isAnubis ? "bg-[var(--ap-emerald-bg)]/35" : ""
+                    focusPid === p.id || (!focusPid && p.isAnubis) ? "bg-[var(--ap-emerald-bg)]/45" : ""
                   }`}
                 >
                   <td className="px-3.5 py-3">

@@ -5,6 +5,7 @@ import { ArrowUpRight, Database, Flame, Wifi } from "lucide-react";
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface DerivRow {
   symbol: string;
@@ -29,19 +30,29 @@ function makeBaseDerivs(snap: LiveSnapshot): DerivRow[] {
     { symbol: "SUIUSDT", markPrice: 4.18, funding8hPct: 0.0165, openInterestUsd: 1380000000, liq24hLongUsd: 8400000, liq24hShortUsd: 9700000, longRatioPct: 52.1 },
     { symbol: "LINKUSDT", markPrice: 22.8, funding8hPct: -0.0045, openInterestUsd: 920000000, liq24hLongUsd: 3900000, liq24hShortUsd: 6800000, longRatioPct: 44.8 },
     { symbol: "BNBUSDT", markPrice: 648.2, funding8hPct: 0.0095, openInterestUsd: 1150000000, liq24hLongUsd: 4200000, liq24hShortUsd: 4100000, longRatioPct: 53.0 },
+    { symbol: "HYPEUSDT", markPrice: 24.6, funding8hPct: 0.028, openInterestUsd: 1950000000, liq24hLongUsd: 13800000, liq24hShortUsd: 8600000, longRatioPct: 64.2 },
   ];
 }
 
-export function CoinglassDerivativesPanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function CoinglassDerivativesPanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const [rows, setRows] = useState<DerivRow[]>(() => makeBaseDerivs(snap));
   const [live, setLive] = useState(false);
 
   // Funding Rate Annualizer & Crowding Calculator
-  const [notional, setNotional] = useState(10000);
-  const [leverage, setLeverage] = useState(10);
-  const [funding8h, setFunding8h] = useState(0.015);
+  const [notional, setNotional] = useState(preset?.derivNotional ?? 10000);
+  const [leverage, setLeverage] = useState(preset?.derivLeverage ?? 10);
+  const [funding8h, setFunding8h] = useState(preset?.derivFunding8h ?? 0.015);
   const [holdDays, setHoldDays] = useState(30);
   const [side, setSide] = useState<"long" | "short">("long");
+  const focusSym = preset?.derivSymbol;
 
   useEffect(() => {
     const ctrl = new AbortController();
@@ -301,7 +312,9 @@ export function CoinglassDerivativesPanel({ lang, snap }: { lang: Lang; snap: Li
                 <tr
                   key={r.symbol}
                   onClick={() => setFunding8h(r.funding8hPct)}
-                  className="cursor-pointer transition-colors hover:bg-[var(--ap-bg)]"
+                  className={`cursor-pointer transition-colors hover:bg-[var(--ap-bg)] ${
+                    focusSym === r.symbol ? "bg-[var(--ap-emerald-bg)]/45" : ""
+                  }`}
                   title="Click to load rate into calculator"
                 >
                   <td className="px-4 py-3 font-mono-num font-bold text-[var(--ap-ink)]">{r.symbol}</td>

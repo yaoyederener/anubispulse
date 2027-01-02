@@ -4,6 +4,7 @@ import { ArrowUpRight, CheckCircle2, Sparkles } from "lucide-react";
 import { getSnapshot } from "@/lib/data";
 import { LANGS, LANG_META, SITE_ORIGIN, ailgnsUrl, type Lang } from "@/lib/i18n";
 import { getCryptoProducts, getProductsHubCopy } from "@/lib/products";
+import { getLocalizedEntitySummaries } from "@/lib/productEntities";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { LiveTickerStrip } from "@/components/LiveTickerStrip";
@@ -48,6 +49,7 @@ export default async function ProductsHubPage({
   const l = lang as Lang;
   const copy = getProductsHubCopy(l);
   const products = getCryptoProducts();
+  const entities = getLocalizedEntitySummaries(l);
   const snap = getSnapshot();
   const canonical = `${SITE_ORIGIN}/${l}/products/`;
 
@@ -130,9 +132,14 @@ export default async function ProductsHubPage({
           </p>
         </section>
 
-        {/* Filterable 10-Product Interactive Grid */}
+        {/* Filterable 10-Product + 75-Entity Interactive Catalog */}
         <section className="mt-8">
-          <ProductsCatalogClient lang={l} products={products} openLabel={copy.openProduct} />
+          <ProductsCatalogClient
+            lang={l}
+            products={products}
+            entities={entities}
+            openLabel={copy.openProduct}
+          />
         </section>
 
         {/* Main AiLGNS Conversion Banner */}

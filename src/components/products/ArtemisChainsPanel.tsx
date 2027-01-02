@@ -5,6 +5,7 @@ import { ArrowUpDown, ArrowUpRight, Layers } from "lucide-react";
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface ChainMetric {
   id: string;
@@ -149,17 +150,43 @@ function buildChains(snap: LiveSnapshot): ChainMetric[] {
         hi: "उच्च रिटेल वॉल्यूम और डायरेक्ट USDT एक्सचेंज ऑन-रैंप",
       },
     },
+    {
+      id: "tron",
+      name: "Tron (TRC-20)",
+      arch: "Non-EVM",
+      daa: 2350000,
+      tps: 95,
+      gasUsd: 0.35,
+      stableFlow30d: 2150000000,
+      tvlUsd: 7800000000,
+      finalitySec: 3.0,
+      highlight: {
+        zh: "全球 TRC-20 USDT 稳定币最大跨境结算网络，日转账额领跑全网",
+        en: "Global TRC-20 USDT cross-border payment rail leading stablecoin transfer volume",
+        ko: "글로벌 TRC-20 USDT 해외 결제 최대 규모 스테이블코인 전송망",
+        hi: "वैश्विक TRC-20 USDT क्रॉस-बॉर्डर पेमेंट नेटवर्क में शीर्ष",
+      },
+    },
   ];
 }
 
-export function ArtemisChainsPanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function ArtemisChainsPanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const chains = useMemo(() => buildChains(snap), [snap]);
-  const [arch, setArch] = useState<string>("all");
-  const [sortBy, setSortBy] = useState<ChainSort>("tvlUsd");
-  const [asc, setAsc] = useState(false);
-  const [chainA, setChainA] = useState("anubis");
-  const [chainB, setChainB] = useState("ethereum");
+  const [arch, setArch] = useState<string>(preset?.chainArch ?? "all");
+  const [sortBy, setSortBy] = useState<ChainSort>(preset?.chainSortBy ?? "tvlUsd");
+  const [asc, setAsc] = useState(preset?.chainSortBy === "gasUsd");
+  const [chainA, setChainA] = useState(preset?.chainA ?? "anubis");
+  const [chainB, setChainB] = useState(preset?.chainB ?? "ethereum");
   const [txCount, setTxCount] = useState(100);
+  const focusChain = preset?.chainA;
 
   function handleSort(k: ChainSort) {
     if (sortBy === k) {
@@ -324,7 +351,14 @@ export function ArtemisChainsPanel({ lang, snap }: { lang: Lang; snap: LiveSnaps
             </thead>
             <tbody className="divide-y divide-[var(--ap-border)] bg-white">
               {visible.map((c) => (
-                <tr key={c.id} className={c.isAnubis ? "bg-[var(--ap-emerald-bg)]/35" : "hover:bg-[var(--ap-bg)]/60"}>
+                <tr
+                  key={c.id}
+                  className={
+                    focusChain === c.id || (!focusChain && c.isAnubis)
+                      ? "bg-[var(--ap-emerald-bg)]/45"
+                      : "hover:bg-[var(--ap-bg)]/60"
+                  }
+                >
                   <td className="px-3.5 py-3">
                     <div className="flex items-center gap-2">
                       <span className="font-bold text-[var(--ap-ink)]">{c.name}</span>

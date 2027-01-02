@@ -5,6 +5,7 @@ import { ArrowUpRight, Check, Copy, Database, Search, Wifi } from "lucide-react"
 import type { LiveSnapshot } from "@/lib/data";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd, fmtMarketPrice } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface PoolEntry {
   id: string;
@@ -128,15 +129,67 @@ function buildDefaultPools(snap: LiveSnapshot): PoolEntry[] {
       buys24h: 7420,
       sells24h: 6890,
     },
+    {
+      id: "bsc-wbnb-usdt",
+      pairName: "WBNB / USDT",
+      dex: "PancakeSwap V3",
+      chain: "BSC",
+      pairAddress: "0x36696169c63e42cd08ce11f5deebbcebae652050",
+      priceUsd: 648.2,
+      chg24h: 1.54,
+      liquidityUsd: 98000000,
+      vol24hUsd: 165000000,
+      fdvUsd: 93340000000,
+      buys24h: 24180,
+      sells24h: 21450,
+    },
+    {
+      id: "poly-lgns-dai",
+      pairName: "Origin LGNS / DAI",
+      dex: "QuickSwap V2",
+      chain: "Polygon",
+      pairAddress: "0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01",
+      priceUsd: an.lgns_price_dai,
+      chg24h: 0.92,
+      liquidityUsd: 26800000,
+      vol24hUsd: 5400000,
+      fdvUsd: 58200000,
+      buys24h: 3120,
+      sells24h: 2640,
+    },
+    {
+      id: "hl-hype-usdc",
+      pairName: "HYPE / USDC",
+      dex: "Hyperliquid CLOB",
+      chain: "Hyperliquid",
+      pairAddress: "0x0d01dc56dcaaca66ad901c959b4011ec",
+      priceUsd: 24.6,
+      chg24h: 7.4,
+      liquidityUsd: 118000000,
+      vol24hUsd: 490000000,
+      fdvUsd: 24600000000,
+      buys24h: 68400,
+      sells24h: 59200,
+    },
   ];
 }
 
-export function DexScreenerPoolsPanel({ lang, snap }: { lang: Lang; snap: LiveSnapshot }) {
+export function DexScreenerPoolsPanel({
+  lang,
+  snap,
+  preset,
+}: {
+  lang: Lang;
+  snap: LiveSnapshot;
+  preset?: EntityPresetConfig;
+}) {
   const defaults = useMemo(() => buildDefaultPools(snap), [snap]);
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(preset?.dexInitialQuery ?? "");
   const [pools, setPools] = useState<PoolEntry[]>(defaults);
-  const [chainFilter, setChainFilter] = useState("all");
-  const [sortBy, setSortBy] = useState<"liquidityUsd" | "vol24hUsd" | "chg24h">("liquidityUsd");
+  const [chainFilter, setChainFilter] = useState(preset?.dexChainFilter ?? "all");
+  const [sortBy, setSortBy] = useState<"liquidityUsd" | "vol24hUsd" | "chg24h">(
+    preset?.dexSortBy ?? "liquidityUsd"
+  );
   const [status, setStatus] = useState<"default" | "loading" | "live" | "fallback">("default");
   const [copiedId, setCopiedId] = useState("");
 

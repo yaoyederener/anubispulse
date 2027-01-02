@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { ArrowUpRight, Database, Scale, Wifi } from "lucide-react";
 import { ailgnsUrl, type Lang } from "@/lib/i18n";
 import { fmtCompactUsd } from "@/lib/market";
+import type { EntityPresetConfig } from "@/lib/productEntities";
 
 interface PredictionMarket {
   id: string;
@@ -93,19 +94,54 @@ const CURATED_MARKETS: PredictionMarket[] = [
     volumeUsd: 9800000,
     endDate: "2027-09-30",
   },
+  {
+    id: "us-crypto-reg",
+    category: "Macro",
+    question: {
+      zh: "美国国会年内是否正式签署全面稳定币与加密市场结构法案？",
+      en: "Will the US Congress enact a federal stablecoin & crypto market-structure bill this year?",
+      ko: "미국 의회가 연내 연방 스테이블코인·암호화폐 시장구조 법안을 통과시킬까요?",
+      hi: "क्या अमेरिकी कांग्रेस इस वर्ष फेडरल स्टेबलकॉइन और क्रिप्टो कानून पारित करेगी?",
+    },
+    yesPrice: 0.56,
+    volumeUsd: 12600000,
+    endDate: "2027-11-30",
+  },
+  {
+    id: "stablecoin-300b",
+    category: "DeFi & AI",
+    question: {
+      zh: "全球链上稳定币总市值年内是否突破 $300B 历史里程碑？",
+      en: "Will total global stablecoin market cap surpass $300B this year?",
+      ko: "글로벌 스테이블코인 총 시가총액이 연내 $300B를 돌파할까요?",
+      hi: "क्या वैश्विक स्टेबलकॉइन मार्केट कैप इस वर्ष $300B पार करेगा?",
+    },
+    yesPrice: 0.53,
+    volumeUsd: 8400000,
+    endDate: "2027-12-31",
+  },
 ];
 
-export function PolymarketOddsPanel({ lang }: { lang: Lang }) {
+export function PolymarketOddsPanel({
+  lang,
+  preset,
+}: {
+  lang: Lang;
+  preset?: EntityPresetConfig;
+}) {
   const [markets, setMarkets] = useState<PredictionMarket[]>(CURATED_MARKETS);
   const [live, setLive] = useState(false);
-  const [cat, setCat] = useState<string>("all");
+  const [cat, setCat] = useState<string>(preset?.pmCategory ?? "all");
+
+  const initMarket =
+    CURATED_MARKETS.find((m) => m.id === preset?.pmMarketId) ?? CURATED_MARKETS[0];
 
   // Kelly & Implied Probability Calculator
-  const [selectedTitle, setSelectedTitle] = useState(CURATED_MARKETS[0].question[lang]);
-  const [yesCents, setYesCents] = useState(44); // 1 - 99
-  const [myProbPct, setMyProbPct] = useState(55); // 1 - 99
+  const [selectedTitle, setSelectedTitle] = useState(initMarket.question[lang]);
+  const [yesCents, setYesCents] = useState(preset?.pmYesCents ?? Math.round(initMarket.yesPrice * 100));
+  const [myProbPct, setMyProbPct] = useState(preset?.pmMyProbPct ?? 55);
   const [bankroll, setBankroll] = useState(2000);
-  const [kellyFrac, setKellyFrac] = useState<0.25 | 0.5 | 1>(0.5);
+  const [kellyFrac, setKellyFrac] = useState<0.25 | 0.5 | 1>(preset?.pmKellyFrac ?? 0.5);
 
   useEffect(() => {
     const ctrl = new AbortController();
@@ -141,7 +177,7 @@ export function PolymarketOddsPanel({ lang }: { lang: Lang }) {
           }
         }
         if (parsed.length > 0) {
-          setMarkets([...CURATED_MARKETS.slice(0, 3), ...parsed.slice(0, 5)]);
+          setMarkets([...CURATED_MARKETS, ...parsed.slice(0, 4)]);
           setLive(true);
         }
       })
